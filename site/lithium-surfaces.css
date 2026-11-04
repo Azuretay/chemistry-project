@@ -1,0 +1,26 @@
+/* Change only paints: existing grid tracks, sizes, spacing, and text stay intact. */
+body[data-element-atmosphere="lithium"] :is(.element-header, .atom-panel, .properties-panel, .isotopes-panel, .detail-panel) {
+    background: linear-gradient(135deg, #10263b66, #09182780);
+    border-color: #56b9ee99;
+    box-shadow: 0 0 16px #66bce71a, inset 0 1px 0 #b4e5ff12;
+}
+body[data-element-atmosphere="lithium"] :is(.isotope-card, .quick-facts-list li, .use-card) {
+    background: #10263b;
+    border-color: #56b9ee66;
+    box-shadow: 0 0 9px #66bce712;
+}
+body[data-element-atmosphere="lithium"] :is(.isotope-card:hover, .isotope-card:focus-visible, .quick-facts-list li:hover, .use-card:hover) {
+    background: #183750;
+    border-color: #91d4ffb3;
+    box-shadow: 0 0 12px #6ab4ea1c;
+}
+body[data-element-atmosphere="lithium"] .information-panels .property-card { background: #10263b; }
+body[data-element-atmosphere="lithium"] .information-panels .property-card:nth-child(even) { background: #142c42; }
+body[data-element-atmosphere="lithium"] .information-panels .property-card:hover { background: #183750; }
+body[data-element-atmosphere="lithium"] .properties-grid { border-color: #56b9ee66; }
+
+/* Keep foreground text rows opaque over the translucent outer sections. */
+body[data-element-atmosphere="lithium"] .appearance-item,
+body[data-element-atmosphere="lithium"] .occurrence-details > div { background: #10263b; }
+body[data-element-atmosphere="lithium"] .appearance-item:hover,
+body[data-element-atmosphere="lithium"] .occurrence-details > div:hover { background: #183750; }

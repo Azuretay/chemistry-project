@@ -1,0 +1,121 @@
+/* Shared state controls and accents; element identity/artwork is never recolored. */
+.temperature-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 16px 0; padding: 12px 14px; border: 1px solid #666; border-radius: 10px; background: #1c1c1c; color: #eee; font: 14px/1.4 system-ui, sans-serif; }
+.temperature-controls label { font-weight: 500; }
+.temperature-controls input[type="range"] { flex: 1 1 220px; min-width: 100px; min-height: 32px; margin: 0; accent-color: var(--selected-phase-accent, #8cbbef); }
+.temperature-controls output { min-width: 76px; font-variant-numeric: tabular-nums; }
+.temperature-controls button { min-height: 36px; padding: 6px 12px; border: 1px solid #888; border-radius: 8px; background: #303030; color: #fff; font: inherit; cursor: pointer; }
+.temperature-controls button:hover { background: #404040; }
+.temperature-controls :is(input, button):focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.temperature-help { flex-basis: 100%; margin: 0; color: #ccc; font-size: 12px; }
+.temperature-state-indicator[data-state] { display: inline-block; width: fit-content; padding: 6px 10px; border: 1px solid var(--selected-phase-accent, #a5a5a5); border-radius: 999px; background: var(--selected-phase-color, #505050); color: white; font: 500 13px/1.4 system-ui, sans-serif; }
+.element-labels .temperature-state-indicator[data-state] { background: var(--selected-phase-color, #505050); color: white; border-color: var(--selected-phase-accent, #a5a5a5); }
+body[data-element-number] .element-tile { border-color: var(--selected-phase-accent); }
+body[data-element-number] > main:not(.dashboard-main) { border-color: var(--selected-phase-accent); }
+@media (max-width: 600px) { .temperature-controls { gap: 8px; padding: 10px; } .temperature-controls label { flex-basis: 100%; } }
+
+/* Reusable landing-page theme. Only interface paints follow bulk state;
+   atmosphere layers, illustrations, atoms and isotope stability badges do not. */
+body[data-element-number][data-physical-state] {
+    --phase-border: color-mix(in srgb, var(--selected-phase-accent) 55%, #202020);
+    --phase-surface: color-mix(in srgb, var(--selected-phase-color) 30%, #101318);
+    --phase-hover: color-mix(in srgb, var(--selected-phase-color) 50%, #101318);
+    --phase-glow: color-mix(in srgb, var(--selected-phase-accent) 20%, transparent);
+}
+body[data-element-number][data-physical-state] :is(.element-header, .atom-panel, .properties-panel, .isotopes-panel, .detail-panel) {
+    border-color: var(--phase-border);
+    background: color-mix(in srgb, var(--phase-surface) 68%, transparent);
+    box-shadow: 0 0 16px var(--phase-glow), inset 0 1px 0 #ffffff0d;
+}
+body[data-element-number][data-physical-state] :is(.element-labels li:where(:not([data-stability], [data-phase-indicator])), .atom-counts li, .isotope-card, .quick-facts-list li, .use-card, .use-icon, .navigation-button, .learn-more-action, .editor-button) {
+    border-color: var(--phase-border);
+    background: var(--phase-surface);
+    color: #f0f4f8;
+}
+body[data-element-number][data-physical-state] .element-tile {
+    border-color: var(--selected-phase-accent);
+    background: var(--selected-phase-color);
+    box-shadow: 0 0 24px var(--phase-glow), inset 0 0 20px #ffffff08;
+}
+body[data-element-number][data-physical-state] .information-panels .property-card,
+body[data-element-number][data-physical-state] .lower-information-panels .appearance-item,
+body[data-element-number][data-physical-state] .lower-information-panels .occurrence-details > div {
+    background: var(--phase-surface);
+    border-color: var(--phase-border);
+}
+body[data-element-number][data-physical-state] :is(.properties-grid, .property-card, .appearance-item, .occurrence-details > div) { border-color: var(--phase-border); }
+body[data-element-number][data-physical-state] :is(.property-card dt, .isotope-arrow, .use-icon, .appearance-item dt, .occurrence-details dt, .editor-indicator),
+body[data-element-number][data-physical-state] .quick-facts-list li::before { color: var(--selected-phase-accent); }
+/* Small tile text needs normal-text contrast, including between phase colors.
+   Keep phase fills, decorative accents and nuclear classifications unchanged. */
+body[data-element-number] .element-tile :is(.tile-number, .tile-mass),
+#periodic-table .element :is(.atomic-number, .element-name) { color: #fff; }
+/* An opaque one-pixel text halo protects small text over the two hover artworks.
+   Only the glyphs change; the image layers, opacity and physical-state fills do not. */
+#periodic-table .element[data-atmosphere] :is(.atomic-number, .element-name) {
+    text-shadow: -1px -1px 0 #121212, 0 -1px 0 #121212, 1px -1px 0 #121212,
+        -1px 0 0 #121212, 1px 0 0 #121212, -1px 1px 0 #121212,
+        0 1px 0 #121212, 1px 1px 0 #121212;
+}
+body[data-element-number][data-physical-state] .information-panels .property-card:hover,
+body[data-element-number][data-physical-state] .lower-information-panels .appearance-item:hover,
+body[data-element-number][data-physical-state] .lower-information-panels .occurrence-details > div:hover,
+body[data-element-number][data-physical-state] :is(.isotope-card, .quick-facts-list li, .use-card, .navigation-button, .learn-more-action, .editor-button):is(:hover, :focus-visible) {
+    border-color: var(--selected-phase-accent);
+    background: var(--phase-hover);
+    box-shadow: 0 0 14px var(--phase-glow);
+}
+@media (prefers-reduced-motion: no-preference) {
+    body[data-element-number][data-physical-state] :is(.element-header, .element-tile, .element-labels li, .atom-panel, .properties-panel, .isotopes-panel, .detail-panel, .property-card, .appearance-item, .occurrence-details > div, .isotope-card, .quick-facts-list li, .use-card, .use-icon, .navigation-button, .learn-more-action, .editor-button) {
+        transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease, box-shadow 200ms ease, transform 200ms ease, opacity 160ms ease;
+    }
+}
+
+body[data-element-number][data-physical-state] .element-labels .temperature-state-indicator {
+    background: var(--selected-phase-color);
+    border-color: var(--selected-phase-accent);
+}
+body[data-element-number][data-physical-state] :is(.sidebar-link, .nav-control):is(:hover, :focus-visible) {
+    color: var(--selected-phase-accent);
+    border-color: var(--selected-phase-accent);
+    box-shadow: 0 0 12px var(--phase-glow);
+}
+
+/* Authored listing geometry, artwork and classified cards stay intact.
+   Only unclassified card surfaces follow the shared parent-element state. */
+body[data-isotope-listing="authored"][data-physical-state] :is(.hydrogen-isotope-card, .lithium-isotope-card, .bromine-isotope-card):not(.radioactive, .unknown):not(:has(.isotope-badge.radioactive)) {
+    background: var(--phase-surface);
+    border-color: var(--phase-border);
+}
+body[data-isotope-listing="authored"][data-physical-state] :is(.hydrogen-isotope-card, .lithium-isotope-card, .bromine-isotope-card):not(.radioactive, .unknown):not(:has(.isotope-badge.radioactive)):is(:hover, :focus-visible) {
+    background: var(--phase-hover);
+    border-color: var(--selected-phase-accent);
+}
+body[data-isotope-listing="authored"][data-physical-state] :is(.hydrogen-isotope-card, .lithium-isotope-card, .bromine-isotope-card):not(.radioactive, .unknown):not(:has(.isotope-badge.radioactive)):is(:hover, :focus-visible) .mini-atom {
+    box-shadow: 0 0 16px var(--phase-glow);
+}
+
+/* Main and authored listing atom diagrams use the same phase palette.
+   Radioactive/unknown Bromine listing atoms retain their classification paints.
+   Neutrons retain their scientific particle identity, independent of phase. */
+body[data-element-number][data-physical-state] :is(.atom-panel, .mini-atom) :is(.element-atom, .lithium-atom) .nucleus-proton,
+body[data-isotope-listing="authored"][data-physical-state] .mini-atom .atom-proton,
+body[data-isotope-listing="authored"][data-physical-state] .bromine-isotope-card:not(.radioactive, .unknown) .nucleus-proton {
+    fill: var(--selected-phase-color);
+    stroke: var(--selected-phase-accent);
+}
+body[data-element-number][data-physical-state] :is(.atom-panel, .mini-atom) :is(.element-atom, .lithium-atom) :is(.model-electron, .lithium-electron),
+body[data-isotope-listing="authored"][data-physical-state] .mini-atom .atom-electron,
+body[data-isotope-listing="authored"][data-physical-state] .bromine-isotope-card:not(.radioactive, .unknown) .bromine-electron {
+    fill: var(--selected-phase-accent);
+    stroke: color-mix(in srgb, var(--selected-phase-accent) 70%, white);
+}
+body[data-element-number][data-physical-state] :is(.atom-panel, .mini-atom) :is(.element-atom, .lithium-atom) :is(.model-shell, .lithium-shell),
+body[data-isotope-listing="authored"][data-physical-state] .mini-atom .atom-orbit,
+body[data-isotope-listing="authored"][data-physical-state] .bromine-isotope-card:not(.radioactive, .unknown) .bromine-shell {
+    stroke: color-mix(in srgb, var(--selected-phase-accent) 36%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+    body[data-element-number][data-physical-state] .atom-panel :is(.element-atom, .lithium-atom) :is(.nucleus-proton, .nucleus-neutron, .model-electron, .lithium-electron, .model-shell, .lithium-shell) {
+        transition: fill 200ms ease, stroke 200ms ease;
+    }
+}

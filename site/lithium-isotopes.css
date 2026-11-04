@@ -1,0 +1,52 @@
+/* Hydrogen palette and card treatments shared with the existing element page. */
+body { margin: 0; background: #121212; color: #f0f7ff; font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+a { color: #a9cfff; }
+.dashboard-topbar { display: flex; align-items: center; gap: 12px; min-height: 56px; box-sizing: border-box; padding: 8px 16px; border-bottom: 1px solid #3b5b80; background: #0c1621; font-size: 14px; }
+.lab-logo { display: flex; align-items: center; gap: 8px; color: #e8f3ff; text-decoration: none; font-weight: 600; }
+.nav-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.dashboard-topbar > a:last-child { margin-left: auto; }
+main { max-width: 1120px; margin: 0 auto; padding: 20px; }
+.element-header { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; padding: 16px 20px; border: 1px solid #3b5b80; border-radius: 24px; background: radial-gradient(ellipse at top right, #1f3f64 0%, transparent 65%), linear-gradient(135deg, #122132, #0c1621); }
+.element-tile { display: grid; flex: 0 0 64px; box-sizing: border-box; padding: 6px 10px; border: 1px solid #6ba3e3; border-radius: 12px; background: linear-gradient(145deg, #29486c, #14283f); color: #e8f3ff; }
+.tile-number { color: #b5d5fa; font-size: 12px; }
+.tile-symbol { text-align: center; font-size: 40px; line-height: 1.1; font-weight: 600; }
+h1 { margin: 0 0 6px; font-size: clamp(24px, 4vw, 34px); line-height: 1.2; }
+.header-copy { min-width: 0; }
+.model-note { margin: 0 0 16px; color: #bed0e5; font-size: 13px; }
+.isotope-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.lithium-isotope-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(100px, 140px); align-items: center; gap: 12px; padding: 14px; border: 1px solid #476587; border-radius: 16px; background: #192c42; color: #e8f3ff; text-decoration: none; transition: border-color 180ms ease, background-color 180ms ease; }
+.lithium-isotope-card:hover, .lithium-isotope-card:focus-visible { border-color: #6ba3e3; background: #213750; }
+a:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+/* Retain lithium’s blue identity with a subtle violet tint for radioactive isotopes. */
+.lithium-isotope-card:has(.isotope-badge.radioactive) { background: #29253e; border-color: #71618d; }
+.lithium-isotope-card:has(.isotope-badge.radioactive):hover,
+.lithium-isotope-card:has(.isotope-badge.radioactive):focus-visible { background: #37314e; border-color: #afa0d5; }
+.lithium-isotope-card h2 { margin: 0 0 4px; font-size: 17px; line-height: 1.4; }
+.isotope-notation { display: block; margin-bottom: 6px; font-size: 30px; line-height: 1.2; font-weight: 600; }
+.composition { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; font-size: 14px; }
+.composition dt { color: #bed0e5; }
+.composition dd { margin: 0; }
+.natural-abundance { margin: 4px 0 0; font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+.natural-abundance > span { color: #bed0e5; }
+.abundance-note { margin: 12px 0 18px; color: #bed0e5; font-size: 13px; }
+.isotope-badge { display: inline-block; margin-top: 8px; padding: 3px 8px; border: 1px solid #426ca5; border-radius: 999px; background: #182f50; color: #b8d8ff; font-size: 12px; }
+.isotope-badge.radioactive { border-color: #8053aa; background: #39234f; color: #e0baff; }
+.mini-atom { width: 100%; aspect-ratio: 1; border-radius: 50%; transition: box-shadow 250ms ease; }
+.mini-atom svg { display: block; width: 100%; height: 100%; }
+.atom-orbit { fill: none; stroke: #74b5ff40; stroke-width: 1; }
+.atom-proton { fill: #4d95e8; stroke: #b5d8ff; stroke-width: 1; }
+.atom-neutron { fill: #5e7187; stroke: #bed0e5; stroke-width: 1; }
+.atom-electron { fill: #b5d8ff; stroke: #79b8ff; stroke-width: 1; }
+.atom-electron-track { transform-origin: 90px 90px; }
+.figure-legend, footer { color: #bed0e5; font-size: 13px; }
+.figure-legend { margin: 14px 0 8px; }
+footer p { margin: 8px 0; }
+@keyframes lithium-isotope-orbit { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: no-preference) {
+    .atom-electron-track { animation: lithium-isotope-orbit 6s linear infinite paused; }
+    .lithium-isotope-card:hover .atom-electron-track, .lithium-isotope-card:focus-visible .atom-electron-track { animation-play-state: running; }
+    .lithium-isotope-card:hover .mini-atom, .lithium-isotope-card:focus-visible .mini-atom { box-shadow: 0 0 16px #74b5ff24, inset 0 0 16px #74b5ff14; }
+}
+@media (prefers-reduced-motion: reduce) { .lithium-isotope-card, .mini-atom { transition: none; } }
+@media (max-width: 640px) { main { padding: 12px; } .isotope-grid { grid-template-columns: minmax(0, 1fr); } .element-header { padding: 14px; gap: 12px; } }
+@media (max-width: 380px) { .lithium-isotope-card { padding: 12px; gap: 8px; grid-template-columns: minmax(0, 1fr) 100px; } }

@@ -1,0 +1,3552 @@
+{
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+  "sourceSha256": "ff0f75976583b8a6493b18d0b42e83e1b68bd6e112b45d33578d98494ed5d321",
+  "reviewed": "2026-11-01",
+  "elements": {
+    "1": {
+      "number": 1,
+      "symbol": "H",
+      "name": "Hydrogen",
+      "page": "hydrogen.html",
+      "period": 1,
+      "family": "Nonmetal",
+      "customPage": true,
+      "properties": {
+        "AtomicMass": "1.0080",
+        "ElectronConfiguration": "1s1",
+        "Electronegativity": "2.2",
+        "AtomicRadius": "120",
+        "IonizationEnergy": "13.598",
+        "Density": "0.00008988"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/1"
+      ],
+      "summary": null,
+      "isotopeListing": "hydrogen-isotopes.html"
+    },
+    "2": {
+      "number": 2,
+      "symbol": "He",
+      "name": "Helium",
+      "page": "helium.html",
+      "period": 1,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "4.00260",
+        "ElectronConfiguration": "1s2",
+        "Electronegativity": null,
+        "AtomicRadius": "140",
+        "IonizationEnergy": "24.587",
+        "Density": "0.0001785"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/2"
+      ],
+      "summary": {
+        "appearance": "Transparent, odorless and chemically unreactive gas.",
+        "occurrence": "Present in stars; terrestrial supplies are recovered from helium-bearing natural gas.",
+        "uses": "Cryogenic cooling, protective atmospheres and balloons.",
+        "source": "https://periodic-table.rsc.org/element/2"
+      },
+      "isotopeListing": "helium-isotopes.html"
+    },
+    "3": {
+      "number": 3,
+      "symbol": "Li",
+      "name": "Lithium",
+      "page": "lithium.html",
+      "period": 2,
+      "family": "Alkali metal",
+      "customPage": true,
+      "properties": {
+        "AtomicMass": "7.0",
+        "ElectronConfiguration": "[He]2s1",
+        "Electronegativity": "0.98",
+        "AtomicRadius": "182",
+        "IonizationEnergy": "5.392",
+        "Density": "0.534"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/3"
+      ],
+      "summary": null,
+      "isotopeListing": "lithium-isotopes.html"
+    },
+    "4": {
+      "number": 4,
+      "symbol": "Be",
+      "name": "Beryllium",
+      "page": "beryllium.html",
+      "period": 2,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "9.012183",
+        "ElectronConfiguration": "[He]2s2",
+        "Electronegativity": "1.57",
+        "AtomicRadius": "153",
+        "IonizationEnergy": "9.323",
+        "Density": "1.85"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/4"
+      ],
+      "summary": {
+        "appearance": "Lightweight metal with a pale silver surface.",
+        "occurrence": "Beryl and bertrandite are important source minerals.",
+        "uses": "Copper alloys, aerospace structures and X-ray windows.",
+        "source": "https://periodic-table.rsc.org/element/4"
+      },
+      "isotopeListing": "beryllium-isotopes.html"
+    },
+    "5": {
+      "number": 5,
+      "symbol": "B",
+      "name": "Boron",
+      "page": "boron.html",
+      "period": 2,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "10.81",
+        "ElectronConfiguration": "[He]2s2 2p1",
+        "Electronegativity": "2.04",
+        "AtomicRadius": "192",
+        "IonizationEnergy": "8.298",
+        "Density": "2.37"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/5"
+      ],
+      "summary": {
+        "appearance": "Amorphous material is dark and powdery.",
+        "occurrence": "Borate deposits include borax and colemanite.",
+        "uses": "Borosilicate glass, borate products and neutron absorption by boron-10.",
+        "source": "https://periodic-table.rsc.org/element/5"
+      },
+      "isotopeListing": "boron-isotopes.html"
+    },
+    "6": {
+      "number": 6,
+      "symbol": "C",
+      "name": "Carbon",
+      "page": "carbon.html",
+      "period": 2,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "12.011",
+        "ElectronConfiguration": "[He]2s2 2p2",
+        "Electronegativity": "2.55",
+        "AtomicRadius": "170",
+        "IonizationEnergy": "11.260",
+        "Density": "2.2670"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/6"
+      ],
+      "summary": {
+        "appearance": "Appearance depends on allotrope: transparent diamond, dark graphite and other forms.",
+        "occurrence": "Found in graphite and diamond deposits, carbonates and organic compounds.",
+        "uses": "Graphite electrodes, diamond cutting tools and carbon-based materials.",
+        "source": "https://periodic-table.rsc.org/element/6"
+      },
+      "isotopeListing": "carbon-isotopes.html"
+    },
+    "7": {
+      "number": 7,
+      "symbol": "N",
+      "name": "Nitrogen",
+      "page": "nitrogen.html",
+      "period": 2,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "14.007",
+        "ElectronConfiguration": "[He] 2s2 2p3",
+        "Electronegativity": "3.04",
+        "AtomicRadius": "155",
+        "IonizationEnergy": "14.534",
+        "Density": "0.0012506"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/7"
+      ],
+      "summary": {
+        "appearance": "Transparent gas without an odor.",
+        "occurrence": "About 78% of air by volume; also present in biological compounds.",
+        "uses": "Ammonia manufacture, protective atmospheres and cryogenic refrigeration.",
+        "source": "https://periodic-table.rsc.org/element/7"
+      },
+      "isotopeListing": "nitrogen-isotopes.html"
+    },
+    "8": {
+      "number": 8,
+      "symbol": "O",
+      "name": "Oxygen",
+      "page": "oxygen.html",
+      "period": 2,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "15.999",
+        "ElectronConfiguration": "[He]2s2 2p4",
+        "Electronegativity": "3.44",
+        "AtomicRadius": "152",
+        "IonizationEnergy": "13.618",
+        "Density": "0.001429"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/8"
+      ],
+      "summary": {
+        "appearance": "Transparent gas without an odor.",
+        "occurrence": "About 21% of air by volume; abundant in water and crustal minerals.",
+        "uses": "Steel production, chemical manufacture and metal cutting.",
+        "source": "https://periodic-table.rsc.org/element/8"
+      },
+      "isotopeListing": "oxygen-isotopes.html"
+    },
+    "9": {
+      "number": 9,
+      "symbol": "F",
+      "name": "Fluorine",
+      "page": "fluorine.html",
+      "period": 2,
+      "family": "Halogen",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "18.99840316",
+        "ElectronConfiguration": "[He]2s2 2p5",
+        "Electronegativity": "3.98",
+        "AtomicRadius": "135",
+        "IonizationEnergy": "17.423",
+        "Density": "0.001696"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/9"
+      ],
+      "summary": {
+        "appearance": "Pale greenish-yellow gas with extreme chemical reactivity.",
+        "occurrence": "Fluoride minerals include fluorite and cryolite.",
+        "uses": "Fluorine chemistry, including production of uranium hexafluoride.",
+        "source": "https://periodic-table.rsc.org/element/9"
+      },
+      "isotopeListing": "fluorine-isotopes.html"
+    },
+    "10": {
+      "number": 10,
+      "symbol": "Ne",
+      "name": "Neon",
+      "page": "neon.html",
+      "period": 2,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "20.180",
+        "ElectronConfiguration": "[He]2s2 2p6",
+        "Electronegativity": null,
+        "AtomicRadius": "154",
+        "IonizationEnergy": "21.565",
+        "Density": "0.0008999"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/10"
+      ],
+      "summary": {
+        "appearance": "Transparent, odorless noble gas.",
+        "occurrence": "A trace constituent of air, separated by distilling liquefied air.",
+        "uses": "Illuminated signs and discharge lamps.",
+        "source": "https://periodic-table.rsc.org/element/10"
+      },
+      "isotopeListing": "neon-isotopes.html"
+    },
+    "11": {
+      "number": 11,
+      "symbol": "Na",
+      "name": "Sodium",
+      "page": "sodium.html",
+      "period": 3,
+      "family": "Alkali metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "22.9897693",
+        "ElectronConfiguration": "[Ne]3s1",
+        "Electronegativity": "0.93",
+        "AtomicRadius": "227",
+        "IonizationEnergy": "5.139",
+        "Density": "0.97"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/11"
+      ],
+      "summary": {
+        "appearance": "Freshly cut metal is soft and rapidly tarnishes.",
+        "occurrence": "Occurs as compounds, including sodium chloride in seawater and salt deposits.",
+        "uses": "Chemical reagents and heat-transfer applications; sodium salts have many uses.",
+        "source": "https://periodic-table.rsc.org/element/11"
+      },
+      "isotopeListing": "sodium-isotopes.html"
+    },
+    "12": {
+      "number": 12,
+      "symbol": "Mg",
+      "name": "Magnesium",
+      "page": "magnesium.html",
+      "period": 3,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "24.305",
+        "ElectronConfiguration": "[Ne]3s2",
+        "Electronegativity": "1.31",
+        "AtomicRadius": "173",
+        "IonizationEnergy": "7.646",
+        "Density": "1.74"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/12"
+      ],
+      "summary": {
+        "appearance": "Pale silver metal that burns with intense white light.",
+        "occurrence": "Magnesite, dolomite and seawater provide magnesium compounds.",
+        "uses": "Lightweight alloys and bright-burning pyrotechnic compositions.",
+        "source": "https://periodic-table.rsc.org/element/12"
+      },
+      "isotopeListing": "magnesium-isotopes.html"
+    },
+    "13": {
+      "number": 13,
+      "symbol": "Al",
+      "name": "Aluminium",
+      "page": "aluminium.html",
+      "period": 3,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "26.981538",
+        "ElectronConfiguration": "[Ne]3s2 3p1",
+        "Electronegativity": "1.61",
+        "AtomicRadius": "184",
+        "IonizationEnergy": "5.986",
+        "Density": "2.70"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/13"
+      ],
+      "summary": {
+        "appearance": "Light, malleable metal with a pale silver surface.",
+        "occurrence": "Bauxite is the principal commercial source.",
+        "uses": "Packaging, structural alloys and aircraft components.",
+        "source": "https://periodic-table.rsc.org/element/13"
+      },
+      "isotopeListing": "aluminium-isotopes.html"
+    },
+    "14": {
+      "number": 14,
+      "symbol": "Si",
+      "name": "Silicon",
+      "page": "silicon.html",
+      "period": 3,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "28.085",
+        "ElectronConfiguration": "[Ne]3s2 3p2",
+        "Electronegativity": "1.9",
+        "AtomicRadius": "210",
+        "IonizationEnergy": "8.152",
+        "Density": "2.3296"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/14"
+      ],
+      "summary": {
+        "appearance": "Purified material has a gray-blue metallic luster.",
+        "occurrence": "Common in silica and silicate minerals, including quartz.",
+        "uses": "Semiconductors, solar cells and metal alloys.",
+        "source": "https://periodic-table.rsc.org/element/14"
+      },
+      "isotopeListing": "silicon-isotopes.html"
+    },
+    "15": {
+      "number": 15,
+      "symbol": "P",
+      "name": "Phosphorus",
+      "page": "phosphorus.html",
+      "period": 3,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "30.97376200",
+        "ElectronConfiguration": "[Ne]3s2 3p3",
+        "Electronegativity": "2.19",
+        "AtomicRadius": "180",
+        "IonizationEnergy": "10.487",
+        "Density": "1.82"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/15"
+      ],
+      "summary": {
+        "appearance": "Different allotropes include white and red phosphorus.",
+        "occurrence": "Occurs in phosphate minerals, especially apatite-bearing phosphate rock.",
+        "uses": "Phosphate products; red phosphorus is used on matchbox striking surfaces.",
+        "source": "https://periodic-table.rsc.org/element/15"
+      },
+      "isotopeListing": "phosphorus-isotopes.html"
+    },
+    "16": {
+      "number": 16,
+      "symbol": "S",
+      "name": "Sulfur",
+      "page": "sulfur.html",
+      "period": 3,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "32.07",
+        "ElectronConfiguration": "[Ne]3s2 3p4",
+        "Electronegativity": "2.58",
+        "AtomicRadius": "180",
+        "IonizationEnergy": "10.360",
+        "Density": "2.067"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/16"
+      ],
+      "summary": {
+        "appearance": "Common forms are yellow, crystalline or powdery.",
+        "occurrence": "Found near volcanoes and combined in sulfide and sulfate minerals.",
+        "uses": "Sulfuric acid manufacture and rubber vulcanization.",
+        "source": "https://periodic-table.rsc.org/element/16"
+      },
+      "isotopeListing": "sulfur-isotopes.html"
+    },
+    "17": {
+      "number": 17,
+      "symbol": "Cl",
+      "name": "Chlorine",
+      "page": "chlorine.html",
+      "period": 3,
+      "family": "Halogen",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "35.45",
+        "ElectronConfiguration": "[Ne]3s2 3p5",
+        "Electronegativity": "3.16",
+        "AtomicRadius": "175",
+        "IonizationEnergy": "12.968",
+        "Density": "0.003214"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/17"
+      ],
+      "summary": {
+        "appearance": "Dense green-yellow gas with a strong irritating odor.",
+        "occurrence": "Chloride in seawater and halite deposits is a major source.",
+        "uses": "Water disinfection and manufacture of chlorinated chemicals.",
+        "source": "https://periodic-table.rsc.org/element/17"
+      },
+      "isotopeListing": "chlorine-isotopes.html"
+    },
+    "18": {
+      "number": 18,
+      "symbol": "Ar",
+      "name": "Argon",
+      "page": "argon.html",
+      "period": 3,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "39.9",
+        "ElectronConfiguration": "[Ne]3s2 3p6",
+        "Electronegativity": null,
+        "AtomicRadius": "188",
+        "IonizationEnergy": "15.760",
+        "Density": "0.0017837"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/18"
+      ],
+      "summary": {
+        "appearance": "Transparent and odorless noble gas.",
+        "occurrence": "Recovered from air; naturally replenished by potassium-40 decay.",
+        "uses": "Protective atmospheres for welding and reactive-metal processing.",
+        "source": "https://periodic-table.rsc.org/element/18"
+      },
+      "isotopeListing": "argon-isotopes.html"
+    },
+    "19": {
+      "number": 19,
+      "symbol": "K",
+      "name": "Potassium",
+      "page": "potassium.html",
+      "period": 4,
+      "family": "Alkali metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "39.0983",
+        "ElectronConfiguration": "[Ar]4s1",
+        "Electronegativity": "0.82",
+        "AtomicRadius": "275",
+        "IonizationEnergy": "4.341",
+        "Density": "0.89"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/19"
+      ],
+      "summary": {
+        "appearance": "Fresh metal is soft and silver-colored, but tarnishes rapidly.",
+        "occurrence": "Potassium compounds occur in mineral deposits, including chloride salts.",
+        "uses": "Potassium compounds are major fertilizer ingredients.",
+        "source": "https://periodic-table.rsc.org/element/19"
+      },
+      "isotopeListing": "potassium-isotopes.html"
+    },
+    "20": {
+      "number": 20,
+      "symbol": "Ca",
+      "name": "Calcium",
+      "page": "calcium.html",
+      "period": 4,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "40.08",
+        "ElectronConfiguration": "[Ar]4s2",
+        "Electronegativity": "1",
+        "AtomicRadius": "231",
+        "IonizationEnergy": "6.113",
+        "Density": "1.54"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/20"
+      ],
+      "summary": {
+        "appearance": "Soft, pale silver metal that reacts with water.",
+        "occurrence": "Occurs in limestone, gypsum, fluorite and apatite.",
+        "uses": "Reducing agent in metallurgy and an alloy constituent.",
+        "source": "https://periodic-table.rsc.org/element/20"
+      },
+      "isotopeListing": "calcium-isotopes.html"
+    },
+    "21": {
+      "number": 21,
+      "symbol": "Sc",
+      "name": "Scandium",
+      "page": "scandium.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "44.95591",
+        "ElectronConfiguration": "[Ar]4s2 3d1",
+        "Electronegativity": "1.36",
+        "AtomicRadius": "211",
+        "IonizationEnergy": "6.561",
+        "Density": "2.99"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/21"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal that oxidizes readily.",
+        "occurrence": "Dispersed through many minerals; thortveitite is a concentrated source.",
+        "uses": "Research and lightweight aluminum alloys.",
+        "source": "https://periodic-table.rsc.org/element/21"
+      },
+      "isotopeListing": "scandium-isotopes.html"
+    },
+    "22": {
+      "number": 22,
+      "symbol": "Ti",
+      "name": "Titanium",
+      "page": "titanium.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "47.867",
+        "ElectronConfiguration": "[Ar]4s2 3d2",
+        "Electronegativity": "1.54",
+        "AtomicRadius": "187",
+        "IonizationEnergy": "6.828",
+        "Density": "4.5"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/22"
+      ],
+      "summary": {
+        "appearance": "Strong metal with a lustrous surface.",
+        "occurrence": "Ilmenite and rutile are important ores.",
+        "uses": "Strong lightweight alloys and titanium dioxide pigments.",
+        "source": "https://periodic-table.rsc.org/element/22"
+      },
+      "isotopeListing": "titanium-isotopes.html"
+    },
+    "23": {
+      "number": 23,
+      "symbol": "V",
+      "name": "Vanadium",
+      "page": "vanadium.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "50.9415",
+        "ElectronConfiguration": "[Ar]4s2 3d3",
+        "Electronegativity": "1.63",
+        "AtomicRadius": "179",
+        "IonizationEnergy": "6.746",
+        "Density": "6.0"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/23"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal resistant to corrosion.",
+        "occurrence": "Sources include vanadinite, carnotite and patronite.",
+        "uses": "Steel strengthening and specialized alloys.",
+        "source": "https://periodic-table.rsc.org/element/23"
+      },
+      "isotopeListing": "vanadium-isotopes.html"
+    },
+    "24": {
+      "number": 24,
+      "symbol": "Cr",
+      "name": "Chromium",
+      "page": "chromium.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "51.996",
+        "ElectronConfiguration": "[Ar]3d5 4s1",
+        "Electronegativity": "1.66",
+        "AtomicRadius": "189",
+        "IonizationEnergy": "6.767",
+        "Density": "7.15"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/24"
+      ],
+      "summary": {
+        "appearance": "Hard metal with a bluish silver appearance.",
+        "occurrence": "Chromite is the main source ore.",
+        "uses": "Stainless steel, other alloys and chromium plating.",
+        "source": "https://periodic-table.rsc.org/element/24"
+      },
+      "isotopeListing": "chromium-isotopes.html"
+    },
+    "25": {
+      "number": 25,
+      "symbol": "Mn",
+      "name": "Manganese",
+      "page": "manganese.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "54.93804",
+        "ElectronConfiguration": "[Ar]4s2 3d5",
+        "Electronegativity": "1.55",
+        "AtomicRadius": "197",
+        "IonizationEnergy": "7.434",
+        "Density": "7.3"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/25"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal that is hard and brittle.",
+        "occurrence": "Pyrolusite and rhodochrosite are common source minerals.",
+        "uses": "Steelmaking and other metallurgical alloys.",
+        "source": "https://periodic-table.rsc.org/element/25"
+      },
+      "isotopeListing": "manganese-isotopes.html"
+    },
+    "26": {
+      "number": 26,
+      "symbol": "Fe",
+      "name": "Iron",
+      "page": "iron.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "55.84",
+        "ElectronConfiguration": "[Ar]4s2 3d6",
+        "Electronegativity": "1.83",
+        "AtomicRadius": "194",
+        "IonizationEnergy": "7.902",
+        "Density": "7.874"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/26"
+      ],
+      "summary": {
+        "appearance": "Lustrous gray metal that corrodes in moist air.",
+        "occurrence": "Hematite and magnetite are important iron ores.",
+        "uses": "Steel production, construction and machinery.",
+        "source": "https://periodic-table.rsc.org/element/26"
+      },
+      "isotopeListing": "iron-isotopes.html"
+    },
+    "27": {
+      "number": 27,
+      "symbol": "Co",
+      "name": "Cobalt",
+      "page": "cobalt.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "58.93319",
+        "ElectronConfiguration": "[Ar]4s2 3d7",
+        "Electronegativity": "1.88",
+        "AtomicRadius": "192",
+        "IonizationEnergy": "7.881",
+        "Density": "8.86"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/27"
+      ],
+      "summary": {
+        "appearance": "Magnetic metal with a silver-blue luster.",
+        "occurrence": "Occurs in cobaltite and other minerals, often recovered during nickel processing.",
+        "uses": "Permanent magnets, heat-resistant alloys and cobalt compounds for pigments.",
+        "source": "https://periodic-table.rsc.org/element/27"
+      },
+      "isotopeListing": "cobalt-isotopes.html"
+    },
+    "28": {
+      "number": 28,
+      "symbol": "Ni",
+      "name": "Nickel",
+      "page": "nickel.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "58.693",
+        "ElectronConfiguration": "[Ar]4s2 3d8",
+        "Electronegativity": "1.91",
+        "AtomicRadius": "163",
+        "IonizationEnergy": "7.640",
+        "Density": "8.912"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/28"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal with good corrosion resistance.",
+        "occurrence": "Nickel-bearing sulfides such as pentlandite are major ores.",
+        "uses": "Stainless steel, protective plating and rechargeable batteries.",
+        "source": "https://periodic-table.rsc.org/element/28"
+      },
+      "isotopeListing": "nickel-isotopes.html"
+    },
+    "29": {
+      "number": 29,
+      "symbol": "Cu",
+      "name": "Copper",
+      "page": "copper.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "63.55",
+        "ElectronConfiguration": "[Ar]4s1 3d10",
+        "Electronegativity": "1.9",
+        "AtomicRadius": "140",
+        "IonizationEnergy": "7.726",
+        "Density": "8.933"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/29"
+      ],
+      "summary": {
+        "appearance": "Ductile metal with a distinctive reddish metallic surface.",
+        "occurrence": "Occurs as native copper and in minerals including chalcopyrite and bornite.",
+        "uses": "Electrical wiring, motors, plumbing and heat exchangers.",
+        "source": "https://periodic-table.rsc.org/element/29"
+      },
+      "isotopeListing": "copper-isotopes.html"
+    },
+    "30": {
+      "number": 30,
+      "symbol": "Zn",
+      "name": "Zinc",
+      "page": "zinc.html",
+      "period": 4,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "65.4",
+        "ElectronConfiguration": "[Ar]4s2 3d10",
+        "Electronegativity": "1.65",
+        "AtomicRadius": "139",
+        "IonizationEnergy": "9.394",
+        "Density": "7.134"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/30"
+      ],
+      "summary": {
+        "appearance": "Pale silver metal that develops a surface tarnish.",
+        "occurrence": "Sphalerite is a principal source; zinc also occurs in silicate ores.",
+        "uses": "Galvanizing steel and making alloys such as brass.",
+        "source": "https://periodic-table.rsc.org/element/30"
+      },
+      "isotopeListing": "zinc-isotopes.html"
+    },
+    "31": {
+      "number": 31,
+      "symbol": "Ga",
+      "name": "Gallium",
+      "page": "gallium.html",
+      "period": 4,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "69.723",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p1",
+        "Electronegativity": "1.81",
+        "AtomicRadius": "187",
+        "IonizationEnergy": "5.999",
+        "Density": "5.91"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/31"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a pale silver appearance.",
+        "occurrence": "Recovered from other mineral processing, including zinc refining.",
+        "uses": "Gallium compounds are used in semiconductor devices.",
+        "source": "https://periodic-table.rsc.org/element/31"
+      },
+      "isotopeListing": "gallium-isotopes.html"
+    },
+    "32": {
+      "number": 32,
+      "symbol": "Ge",
+      "name": "Germanium",
+      "page": "germanium.html",
+      "period": 4,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "72.63",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p2",
+        "Electronegativity": "2.01",
+        "AtomicRadius": "211",
+        "IonizationEnergy": "7.900",
+        "Density": "5.323"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/32"
+      ],
+      "summary": {
+        "appearance": "Brittle material with a silver-colored metallic surface.",
+        "occurrence": "Associated with zinc ores; germanite and argyrodite are germanium minerals.",
+        "uses": "Semiconductor and optical applications.",
+        "source": "https://periodic-table.rsc.org/element/32"
+      },
+      "isotopeListing": "germanium-isotopes.html"
+    },
+    "33": {
+      "number": 33,
+      "symbol": "As",
+      "name": "Arsenic",
+      "page": "arsenic.html",
+      "period": 4,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "74.92159",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p3",
+        "Electronegativity": "2.18",
+        "AtomicRadius": "185",
+        "IonizationEnergy": "9.815",
+        "Density": "5.776"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/33"
+      ],
+      "summary": {
+        "appearance": "Gray arsenic has a brittle, lustrous metallic surface.",
+        "occurrence": "Arsenopyrite is a common ore; realgar and orpiment are other sources.",
+        "uses": "Specialized semiconductor materials and controlled chemical applications.",
+        "source": "https://periodic-table.rsc.org/element/33"
+      },
+      "isotopeListing": "arsenic-isotopes.html"
+    },
+    "34": {
+      "number": 34,
+      "symbol": "Se",
+      "name": "Selenium",
+      "page": "selenium.html",
+      "period": 4,
+      "family": "Nonmetal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "78.97",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p4",
+        "Electronegativity": "2.55",
+        "AtomicRadius": "190",
+        "IonizationEnergy": "9.752",
+        "Density": "4.809"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/34"
+      ],
+      "summary": {
+        "appearance": "Forms include gray metallic-looking material and red powder.",
+        "occurrence": "Often recovered from residues of electrolytic copper refining.",
+        "uses": "Glass additives and specialized electronic applications.",
+        "source": "https://periodic-table.rsc.org/element/34"
+      },
+      "isotopeListing": "selenium-isotopes.html"
+    },
+    "35": {
+      "number": 35,
+      "symbol": "Br",
+      "name": "Bromine",
+      "page": "bromine.html",
+      "period": 4,
+      "family": "Halogen",
+      "customPage": true,
+      "properties": {
+        "AtomicMass": "79.90",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p5",
+        "Electronegativity": "2.96",
+        "AtomicRadius": "183",
+        "IonizationEnergy": "11.814",
+        "Density": "3.11"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/35"
+      ],
+      "summary": null,
+      "isotopeListing": "bromine-isotopes.html"
+    },
+    "36": {
+      "number": 36,
+      "symbol": "Kr",
+      "name": "Krypton",
+      "page": "krypton.html",
+      "period": 4,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "83.80",
+        "ElectronConfiguration": "[Ar]4s2 3d10 4p6",
+        "Electronegativity": "3",
+        "AtomicRadius": "202",
+        "IonizationEnergy": "14.000",
+        "Density": "0.003733"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/36"
+      ],
+      "summary": {
+        "appearance": "Transparent and odorless noble gas.",
+        "occurrence": "A trace constituent of air, recovered by liquefaction and distillation.",
+        "uses": "Specialized lighting and photographic flash lamps.",
+        "source": "https://periodic-table.rsc.org/element/36"
+      },
+      "isotopeListing": "krypton-isotopes.html"
+    },
+    "37": {
+      "number": 37,
+      "symbol": "Rb",
+      "name": "Rubidium",
+      "page": "rubidium.html",
+      "period": 5,
+      "family": "Alkali metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "85.468",
+        "ElectronConfiguration": "[Kr]5s1",
+        "Electronegativity": "0.82",
+        "AtomicRadius": "303",
+        "IonizationEnergy": "4.177",
+        "Density": "1.53"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/37"
+      ],
+      "summary": {
+        "appearance": "Soft metal that reacts strongly with air and water.",
+        "occurrence": "Occurs in lepidolite, pollucite and potassium-bearing deposits.",
+        "uses": "Research, photocells and specialized vacuum applications.",
+        "source": "https://periodic-table.rsc.org/element/37"
+      },
+      "isotopeListing": "rubidium-isotopes.html"
+    },
+    "38": {
+      "number": 38,
+      "symbol": "Sr",
+      "name": "Strontium",
+      "page": "strontium.html",
+      "period": 5,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "87.62",
+        "ElectronConfiguration": "[Kr]5s2",
+        "Electronegativity": "0.95",
+        "AtomicRadius": "249",
+        "IonizationEnergy": "5.695",
+        "Density": "2.64"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/38"
+      ],
+      "summary": {
+        "appearance": "Soft silver-colored metal, reactive toward water and air.",
+        "occurrence": "Celestite and strontianite are its principal minerals.",
+        "uses": "Strontium compounds color fireworks red and are used in ferrite magnets.",
+        "source": "https://periodic-table.rsc.org/element/38"
+      },
+      "isotopeListing": "strontium-isotopes.html"
+    },
+    "39": {
+      "number": 39,
+      "symbol": "Y",
+      "name": "Yttrium",
+      "page": "yttrium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "88.90584",
+        "ElectronConfiguration": "[Kr]5s2 4d1",
+        "Electronegativity": "1.22",
+        "AtomicRadius": "219",
+        "IonizationEnergy": "6.217",
+        "Density": "4.47"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/39"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a silver-colored surface.",
+        "occurrence": "Xenotime, monazite and bastnaesite contain yttrium.",
+        "uses": "Alloy additives and yttrium-containing materials.",
+        "source": "https://periodic-table.rsc.org/element/39"
+      },
+      "isotopeListing": "yttrium-isotopes.html"
+    },
+    "40": {
+      "number": 40,
+      "symbol": "Zr",
+      "name": "Zirconium",
+      "page": "zirconium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "91.22",
+        "ElectronConfiguration": "[Kr]5s2 4d2",
+        "Electronegativity": "1.33",
+        "AtomicRadius": "186",
+        "IonizationEnergy": "6.634",
+        "Density": "6.52"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/40"
+      ],
+      "summary": {
+        "appearance": "Hard silver-colored metal with strong corrosion resistance.",
+        "occurrence": "Zircon and baddeleyite are principal source minerals.",
+        "uses": "Nuclear-reactor components, including fuel cladding.",
+        "source": "https://periodic-table.rsc.org/element/40"
+      },
+      "isotopeListing": "zirconium-isotopes.html"
+    },
+    "41": {
+      "number": 41,
+      "symbol": "Nb",
+      "name": "Niobium",
+      "page": "niobium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "92.90637",
+        "ElectronConfiguration": "[Kr]5s1 4d4",
+        "Electronegativity": "1.6",
+        "AtomicRadius": "207",
+        "IonizationEnergy": "6.759",
+        "Density": "8.57"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/41"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal protected by a surface oxide.",
+        "occurrence": "Columbite-bearing ores often contain both niobium and tantalum.",
+        "uses": "Strong alloys and superconducting materials.",
+        "source": "https://periodic-table.rsc.org/element/41"
+      },
+      "isotopeListing": "niobium-isotopes.html"
+    },
+    "42": {
+      "number": 42,
+      "symbol": "Mo",
+      "name": "Molybdenum",
+      "page": "molybdenum.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "95.95",
+        "ElectronConfiguration": "[Kr]5s1 4d5",
+        "Electronegativity": "2.16",
+        "AtomicRadius": "209",
+        "IonizationEnergy": "7.092",
+        "Density": "10.2"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/42"
+      ],
+      "summary": {
+        "appearance": "Lustrous metal with a silver-colored surface.",
+        "occurrence": "Molybdenite is the main ore; some production accompanies copper processing.",
+        "uses": "Heat-resistant materials and steel alloys.",
+        "source": "https://periodic-table.rsc.org/element/42"
+      },
+      "isotopeListing": "molybdenum-isotopes.html"
+    },
+    "43": {
+      "number": 43,
+      "symbol": "Tc",
+      "name": "Technetium",
+      "page": "technetium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "96.90636",
+        "ElectronConfiguration": "[Kr]5s2 4d5",
+        "Electronegativity": "1.9",
+        "AtomicRadius": "209",
+        "IonizationEnergy": "7.28",
+        "Density": "11"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/43"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal, commonly obtained as a gray powder.",
+        "occurrence": "Recovered from uranium-fission products in irradiated nuclear fuel.",
+        "uses": "Technetium-99m is used in diagnostic imaging; it is a metastable nuclear state.",
+        "source": "https://periodic-table.rsc.org/element/43"
+      },
+      "isotopeListing": "technetium-isotopes.html"
+    },
+    "44": {
+      "number": 44,
+      "symbol": "Ru",
+      "name": "Ruthenium",
+      "page": "ruthenium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "101.1",
+        "ElectronConfiguration": "[Kr]5s1 4d7",
+        "Electronegativity": "2.2",
+        "AtomicRadius": "207",
+        "IonizationEnergy": "7.361",
+        "Density": "12.1"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/44"
+      ],
+      "summary": {
+        "appearance": "Lustrous metal with a silver-colored surface.",
+        "occurrence": "Occurs with platinum-group metals and is recovered during nickel refining.",
+        "uses": "Electronic resistors and electrical contacts.",
+        "source": "https://periodic-table.rsc.org/element/44"
+      },
+      "isotopeListing": "ruthenium-isotopes.html"
+    },
+    "45": {
+      "number": 45,
+      "symbol": "Rh",
+      "name": "Rhodium",
+      "page": "rhodium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "102.9055",
+        "ElectronConfiguration": "[Kr]5s1 4d8",
+        "Electronegativity": "2.28",
+        "AtomicRadius": "195",
+        "IonizationEnergy": "7.459",
+        "Density": "12.4"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/45"
+      ],
+      "summary": {
+        "appearance": "Hard metal with a bright silver luster.",
+        "occurrence": "Found with other platinum-group metals and in nickel-copper ores.",
+        "uses": "Vehicle exhaust catalysts and other catalytic applications.",
+        "source": "https://periodic-table.rsc.org/element/45"
+      },
+      "isotopeListing": "rhodium-isotopes.html"
+    },
+    "46": {
+      "number": 46,
+      "symbol": "Pd",
+      "name": "Palladium",
+      "page": "palladium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "106.42",
+        "ElectronConfiguration": "[Kr]4d10",
+        "Electronegativity": "2.2",
+        "AtomicRadius": "202",
+        "IonizationEnergy": "8.337",
+        "Density": "12.0"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/46"
+      ],
+      "summary": {
+        "appearance": "Pale silver metal with strong corrosion resistance.",
+        "occurrence": "Occurs in sulfide minerals and is recovered during other metal refining.",
+        "uses": "Catalytic converters, jewelry and dental alloys.",
+        "source": "https://periodic-table.rsc.org/element/46"
+      },
+      "isotopeListing": "palladium-isotopes.html"
+    },
+    "47": {
+      "number": 47,
+      "symbol": "Ag",
+      "name": "Silver",
+      "page": "silver.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "107.868",
+        "ElectronConfiguration": "[Kr]5s1 4d10",
+        "Electronegativity": "1.93",
+        "AtomicRadius": "172",
+        "IonizationEnergy": "7.576",
+        "Density": "10.501"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/47"
+      ],
+      "summary": {
+        "appearance": "Lustrous, relatively soft metal that tarnishes in sulfur-containing air.",
+        "occurrence": "Found as native silver and in ores such as argentite.",
+        "uses": "Jewelry, tableware and electrical applications.",
+        "source": "https://periodic-table.rsc.org/element/47"
+      },
+      "isotopeListing": "silver-isotopes.html"
+    },
+    "48": {
+      "number": 48,
+      "symbol": "Cd",
+      "name": "Cadmium",
+      "page": "cadmium.html",
+      "period": 5,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "112.41",
+        "ElectronConfiguration": "[Kr]5s2 4d10",
+        "Electronegativity": "1.69",
+        "AtomicRadius": "158",
+        "IonizationEnergy": "8.994",
+        "Density": "8.69"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/48"
+      ],
+      "summary": {
+        "appearance": "Silver-colored metal with a slight blue cast.",
+        "occurrence": "Associated with zinc ores; greenockite contains cadmium sulfide.",
+        "uses": "Specialized batteries and compounds; toxicity restricts applications.",
+        "source": "https://periodic-table.rsc.org/element/48"
+      },
+      "isotopeListing": "cadmium-isotopes.html"
+    },
+    "49": {
+      "number": 49,
+      "symbol": "In",
+      "name": "Indium",
+      "page": "indium.html",
+      "period": 5,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "114.818",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p1",
+        "Electronegativity": "1.78",
+        "AtomicRadius": "193",
+        "IonizationEnergy": "5.786",
+        "Density": "7.31"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/49"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a silver-colored appearance.",
+        "occurrence": "Usually recovered as a by-product of zinc refining.",
+        "uses": "Indium tin oxide coatings in displays and touchscreens.",
+        "source": "https://periodic-table.rsc.org/element/49"
+      },
+      "isotopeListing": "indium-isotopes.html"
+    },
+    "50": {
+      "number": 50,
+      "symbol": "Sn",
+      "name": "Tin",
+      "page": "tin.html",
+      "period": 5,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "118.71",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p2",
+        "Electronegativity": "1.96",
+        "AtomicRadius": "217",
+        "IonizationEnergy": "7.344",
+        "Density": "7.287"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/50"
+      ],
+      "summary": {
+        "appearance": "Soft, workable metal; different allotropes have different appearances.",
+        "occurrence": "Cassiterite is the main tin ore.",
+        "uses": "Protective coatings, solder and other alloys.",
+        "source": "https://periodic-table.rsc.org/element/50"
+      },
+      "isotopeListing": "tin-isotopes.html"
+    },
+    "51": {
+      "number": 51,
+      "symbol": "Sb",
+      "name": "Antimony",
+      "page": "antimony.html",
+      "period": 5,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "121.760",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p3",
+        "Electronegativity": "2.05",
+        "AtomicRadius": "206",
+        "IonizationEnergy": "8.64",
+        "Density": "6.685"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/51"
+      ],
+      "summary": {
+        "appearance": "Metallic antimony is hard, brittle and silver-colored.",
+        "occurrence": "Occurs chiefly in sulfide ores, including antimony(III) sulfide.",
+        "uses": "Semiconductor devices and metal alloys.",
+        "source": "https://periodic-table.rsc.org/element/51"
+      },
+      "isotopeListing": "antimony-isotopes.html"
+    },
+    "52": {
+      "number": 52,
+      "symbol": "Te",
+      "name": "Tellurium",
+      "page": "tellurium.html",
+      "period": 5,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "127.6",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p4",
+        "Electronegativity": "2.1",
+        "AtomicRadius": "206",
+        "IonizationEnergy": "9.010",
+        "Density": "6.232"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/52"
+      ],
+      "summary": {
+        "appearance": "Often supplied as a gray powder with metalloid character.",
+        "occurrence": "Found in telluride minerals and recovered from copper-refining residues.",
+        "uses": "Alloy additives that improve machinability.",
+        "source": "https://periodic-table.rsc.org/element/52"
+      },
+      "isotopeListing": "tellurium-isotopes.html"
+    },
+    "53": {
+      "number": 53,
+      "symbol": "I",
+      "name": "Iodine",
+      "page": "iodine.html",
+      "period": 5,
+      "family": "Halogen",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "126.9045",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p5",
+        "Electronegativity": "2.66",
+        "AtomicRadius": "198",
+        "IonizationEnergy": "10.451",
+        "Density": "4.93"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/53"
+      ],
+      "summary": {
+        "appearance": "Dark lustrous crystals; its vapor is violet.",
+        "occurrence": "Obtained from iodine-bearing brines and iodate deposits.",
+        "uses": "Iodine compounds have photographic and chemical applications.",
+        "source": "https://periodic-table.rsc.org/element/53"
+      },
+      "isotopeListing": "iodine-isotopes.html"
+    },
+    "54": {
+      "number": 54,
+      "symbol": "Xe",
+      "name": "Xenon",
+      "page": "xenon.html",
+      "period": 5,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "131.29",
+        "ElectronConfiguration": "[Kr]5s2 4d10 5p6",
+        "Electronegativity": "2.6",
+        "AtomicRadius": "216",
+        "IonizationEnergy": "12.130",
+        "Density": "0.005887"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/54"
+      ],
+      "summary": {
+        "appearance": "Transparent, odorless and weakly reactive gas.",
+        "occurrence": "A very small fraction of air; recovered from liquefied air.",
+        "uses": "Specialized lamps and other discharge light sources.",
+        "source": "https://periodic-table.rsc.org/element/54"
+      },
+      "isotopeListing": "xenon-isotopes.html"
+    },
+    "55": {
+      "number": 55,
+      "symbol": "Cs",
+      "name": "Caesium",
+      "page": "caesium.html",
+      "period": 6,
+      "family": "Alkali metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "132.9054520",
+        "ElectronConfiguration": "[Xe]6s1",
+        "Electronegativity": "0.79",
+        "AtomicRadius": "343",
+        "IonizationEnergy": "3.894",
+        "Density": "1.93"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/55"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a golden surface, strongly reactive in air and water.",
+        "occurrence": "Pollucite and lepidolite are source minerals.",
+        "uses": "Cesium compounds are used in drilling fluids and specialized glass.",
+        "source": "https://periodic-table.rsc.org/element/55"
+      },
+      "isotopeListing": "caesium-isotopes.html"
+    },
+    "56": {
+      "number": 56,
+      "symbol": "Ba",
+      "name": "Barium",
+      "page": "barium.html",
+      "period": 6,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "137.33",
+        "ElectronConfiguration": "[Xe]6s2",
+        "Electronegativity": "0.89",
+        "AtomicRadius": "268",
+        "IonizationEnergy": "5.212",
+        "Density": "3.62"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/56"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a silver surface that tarnishes quickly.",
+        "occurrence": "Barite and witherite are the major ores.",
+        "uses": "Barium compounds are used in drilling fluids and glassmaking.",
+        "source": "https://periodic-table.rsc.org/element/56"
+      },
+      "isotopeListing": "barium-isotopes.html"
+    },
+    "57": {
+      "number": 57,
+      "symbol": "La",
+      "name": "Lanthanum",
+      "page": "lanthanum.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "138.9055",
+        "ElectronConfiguration": "[Xe]6s2 5d1",
+        "Electronegativity": "1.1",
+        "AtomicRadius": "240",
+        "IonizationEnergy": "5.577",
+        "Density": "6.15"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/57"
+      ],
+      "summary": {
+        "appearance": "Soft pale silver metal that oxidizes readily.",
+        "occurrence": "Found in monazite and bastnaesite with other rare-earth elements.",
+        "uses": "Lanthanum-containing alloys and hydrogen-storage materials.",
+        "source": "https://periodic-table.rsc.org/element/57"
+      },
+      "isotopeListing": "lanthanum-isotopes.html"
+    },
+    "58": {
+      "number": 58,
+      "symbol": "Ce",
+      "name": "Cerium",
+      "page": "cerium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "140.116",
+        "ElectronConfiguration": "[Xe]6s2 4f1 5d1",
+        "Electronegativity": "1.12",
+        "AtomicRadius": "235",
+        "IonizationEnergy": "5.539",
+        "Density": "6.770"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/58"
+      ],
+      "summary": {
+        "appearance": "Gray metal that reacts readily with air and water.",
+        "occurrence": "Bastnaesite and monazite are important source minerals.",
+        "uses": "Lighter flint alloys and cerium-containing materials.",
+        "source": "https://periodic-table.rsc.org/element/58"
+      },
+      "isotopeListing": "cerium-isotopes.html"
+    },
+    "59": {
+      "number": 59,
+      "symbol": "Pr",
+      "name": "Praseodymium",
+      "page": "praseodymium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "140.90766",
+        "ElectronConfiguration": "[Xe]6s2 4f3",
+        "Electronegativity": "1.13",
+        "AtomicRadius": "239",
+        "IonizationEnergy": "5.464",
+        "Density": "6.77"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/59"
+      ],
+      "summary": {
+        "appearance": "Soft silver-colored metal.",
+        "occurrence": "Occurs alongside other lanthanides in monazite and bastnaesite.",
+        "uses": "Magnesium alloys and specialized magnetic materials.",
+        "source": "https://periodic-table.rsc.org/element/59"
+      },
+      "isotopeListing": "praseodymium-isotopes.html"
+    },
+    "60": {
+      "number": 60,
+      "symbol": "Nd",
+      "name": "Neodymium",
+      "page": "neodymium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "144.24",
+        "ElectronConfiguration": "[Xe]6s2 4f4",
+        "Electronegativity": "1.14",
+        "AtomicRadius": "229",
+        "IonizationEnergy": "5.525",
+        "Density": "7.01"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/60"
+      ],
+      "summary": {
+        "appearance": "Pale silver metal that rapidly oxidizes in air.",
+        "occurrence": "Recovered from rare-earth minerals including monazite and bastnaesite.",
+        "uses": "Strong neodymium-iron-boron permanent magnets.",
+        "source": "https://periodic-table.rsc.org/element/60"
+      },
+      "isotopeListing": "neodymium-isotopes.html"
+    },
+    "61": {
+      "number": 61,
+      "symbol": "Pm",
+      "name": "Promethium",
+      "page": "promethium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "144.91276",
+        "ElectronConfiguration": "[Xe]6s2 4f5",
+        "Electronegativity": null,
+        "AtomicRadius": "236",
+        "IonizationEnergy": "5.55",
+        "Density": "7.26"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/61"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal; practical supplies are produced artificially.",
+        "occurrence": "Produced by nuclear irradiation or separated from reactor products.",
+        "uses": "Research and specialized radioisotope batteries.",
+        "source": "https://periodic-table.rsc.org/element/61"
+      },
+      "isotopeListing": "promethium-isotopes.html"
+    },
+    "62": {
+      "number": 62,
+      "symbol": "Sm",
+      "name": "Samarium",
+      "page": "samarium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "150.4",
+        "ElectronConfiguration": "[Xe]6s2 4f6",
+        "Electronegativity": "1.17",
+        "AtomicRadius": "229",
+        "IonizationEnergy": "5.644",
+        "Density": "7.52"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/62"
+      ],
+      "summary": {
+        "appearance": "Pale silver metal.",
+        "occurrence": "Occurs with other rare-earth elements in monazite and bastnaesite.",
+        "uses": "Samarium-cobalt permanent magnets for high-temperature applications.",
+        "source": "https://periodic-table.rsc.org/element/62"
+      },
+      "isotopeListing": "samarium-isotopes.html"
+    },
+    "63": {
+      "number": 63,
+      "symbol": "Eu",
+      "name": "Europium",
+      "page": "europium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "151.964",
+        "ElectronConfiguration": "[Xe]6s2 4f7",
+        "Electronegativity": null,
+        "AtomicRadius": "233",
+        "IonizationEnergy": "5.670",
+        "Density": "5.24"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/63"
+      ],
+      "summary": {
+        "appearance": "Soft silver-colored metal that reacts readily with air and water.",
+        "occurrence": "Found in rare-earth ores such as monazite and bastnaesite.",
+        "uses": "Luminescent materials, including security features in banknotes.",
+        "source": "https://periodic-table.rsc.org/element/63"
+      },
+      "isotopeListing": "europium-isotopes.html"
+    },
+    "64": {
+      "number": 64,
+      "symbol": "Gd",
+      "name": "Gadolinium",
+      "page": "gadolinium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "157.25",
+        "ElectronConfiguration": "[Xe]6s2 4f7 5d1",
+        "Electronegativity": "1.2",
+        "AtomicRadius": "237",
+        "IonizationEnergy": "6.150",
+        "Density": "7.90"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/64"
+      ],
+      "summary": {
+        "appearance": "Soft silver-colored metal reactive toward air and water.",
+        "occurrence": "Recovered from monazite and bastnaesite.",
+        "uses": "Specialized alloys and gadolinium-containing materials.",
+        "source": "https://periodic-table.rsc.org/element/64"
+      },
+      "isotopeListing": "gadolinium-isotopes.html"
+    },
+    "65": {
+      "number": 65,
+      "symbol": "Tb",
+      "name": "Terbium",
+      "page": "terbium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "158.92535",
+        "ElectronConfiguration": "[Xe]6s2 4f9",
+        "Electronegativity": null,
+        "AtomicRadius": "221",
+        "IonizationEnergy": "5.864",
+        "Density": "8.23"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/65"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a silver-colored appearance.",
+        "occurrence": "Occurs in monazite, bastnaesite and euxenite.",
+        "uses": "Dopants in solid-state materials and specialized lighting.",
+        "source": "https://periodic-table.rsc.org/element/65"
+      },
+      "isotopeListing": "terbium-isotopes.html"
+    },
+    "66": {
+      "number": 66,
+      "symbol": "Dy",
+      "name": "Dysprosium",
+      "page": "dysprosium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "162.500",
+        "ElectronConfiguration": "[Xe]6s2 4f10",
+        "Electronegativity": "1.22",
+        "AtomicRadius": "229",
+        "IonizationEnergy": "5.939",
+        "Density": "8.55"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/66"
+      ],
+      "summary": {
+        "appearance": "Lustrous metal with a silver-colored surface.",
+        "occurrence": "Found in monazite, bastnaesite and xenotime.",
+        "uses": "Additives for neodymium-based permanent magnets.",
+        "source": "https://periodic-table.rsc.org/element/66"
+      },
+      "isotopeListing": "dysprosium-isotopes.html"
+    },
+    "67": {
+      "number": 67,
+      "symbol": "Ho",
+      "name": "Holmium",
+      "page": "holmium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "164.93033",
+        "ElectronConfiguration": "[Xe]6s2 4f11",
+        "Electronegativity": "1.23",
+        "AtomicRadius": "216",
+        "IonizationEnergy": "6.022",
+        "Density": "8.80"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/67"
+      ],
+      "summary": {
+        "appearance": "Lustrous silver-colored metal.",
+        "occurrence": "A minor constituent of monazite and bastnaesite.",
+        "uses": "Neutron absorption and specialized magnetic alloys.",
+        "source": "https://periodic-table.rsc.org/element/67"
+      },
+      "isotopeListing": "holmium-isotopes.html"
+    },
+    "68": {
+      "number": 68,
+      "symbol": "Er",
+      "name": "Erbium",
+      "page": "erbium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "167.26",
+        "ElectronConfiguration": "[Xe]6s2 4f12",
+        "Electronegativity": "1.24",
+        "AtomicRadius": "235",
+        "IonizationEnergy": "6.108",
+        "Density": "9.07"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/68"
+      ],
+      "summary": {
+        "appearance": "Soft metal with a silver-colored appearance.",
+        "occurrence": "Found with other rare-earth elements in monazite and bastnaesite.",
+        "uses": "Specialized alloys and erbium-containing optical materials.",
+        "source": "https://periodic-table.rsc.org/element/68"
+      },
+      "isotopeListing": "erbium-isotopes.html"
+    },
+    "69": {
+      "number": 69,
+      "symbol": "Tm",
+      "name": "Thulium",
+      "page": "thulium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "168.93422",
+        "ElectronConfiguration": "[Xe]6s2 4f13",
+        "Electronegativity": "1.25",
+        "AtomicRadius": "227",
+        "IonizationEnergy": "6.184",
+        "Density": "9.32"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/69"
+      ],
+      "summary": {
+        "appearance": "Lustrous silver-colored metal.",
+        "occurrence": "Monazite is an important source mineral.",
+        "uses": "Irradiated thulium provides compact X-ray sources.",
+        "source": "https://periodic-table.rsc.org/element/69"
+      },
+      "isotopeListing": "thulium-isotopes.html"
+    },
+    "70": {
+      "number": 70,
+      "symbol": "Yb",
+      "name": "Ytterbium",
+      "page": "ytterbium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "173.05",
+        "ElectronConfiguration": "[Xe]6s2 4f14",
+        "Electronegativity": null,
+        "AtomicRadius": "242",
+        "IonizationEnergy": "6.254",
+        "Density": "6.90"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/70"
+      ],
+      "summary": {
+        "appearance": "Soft silver-colored metal that gradually forms an oxide layer.",
+        "occurrence": "Recovered principally from monazite.",
+        "uses": "Specialized lasers, materials research and catalysts.",
+        "source": "https://periodic-table.rsc.org/element/70"
+      },
+      "isotopeListing": "ytterbium-isotopes.html"
+    },
+    "71": {
+      "number": 71,
+      "symbol": "Lu",
+      "name": "Lutetium",
+      "page": "lutetium.html",
+      "period": 6,
+      "family": "Lanthanide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "174.9667",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d1",
+        "Electronegativity": "1.27",
+        "AtomicRadius": "221",
+        "IonizationEnergy": "5.426",
+        "Density": "9.84"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/71"
+      ],
+      "summary": {
+        "appearance": "Dense, hard metal with a pale silver surface.",
+        "occurrence": "Monazite contains small quantities of lutetium.",
+        "uses": "Research and catalysts used in petroleum processing.",
+        "source": "https://periodic-table.rsc.org/element/71"
+      },
+      "isotopeListing": "lutetium-isotopes.html"
+    },
+    "72": {
+      "number": 72,
+      "symbol": "Hf",
+      "name": "Hafnium",
+      "page": "hafnium.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "178.49",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d2",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "212",
+        "IonizationEnergy": "6.825",
+        "Density": "13.3"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/72"
+      ],
+      "summary": {
+        "appearance": "Ductile metal with a shiny silver surface.",
+        "occurrence": "Occurs alongside zirconium in zirconium ores.",
+        "uses": "Neutron-absorbing control rods and high-temperature materials.",
+        "source": "https://periodic-table.rsc.org/element/72"
+      },
+      "isotopeListing": "hafnium-isotopes.html"
+    },
+    "73": {
+      "number": 73,
+      "symbol": "Ta",
+      "name": "Tantalum",
+      "page": "tantalum.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "180.9479",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d3",
+        "Electronegativity": "1.5",
+        "AtomicRadius": "217",
+        "IonizationEnergy": "7.89",
+        "Density": "16.4"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/73"
+      ],
+      "summary": {
+        "appearance": "Lustrous silver-colored metal with strong corrosion resistance.",
+        "occurrence": "Columbite-tantalite ores contain tantalum and niobium.",
+        "uses": "Electronic capacitors and corrosion-resistant components.",
+        "source": "https://periodic-table.rsc.org/element/73"
+      },
+      "isotopeListing": "tantalum-isotopes.html"
+    },
+    "74": {
+      "number": 74,
+      "symbol": "W",
+      "name": "Tungsten",
+      "page": "tungsten.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "183.84",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d4",
+        "Electronegativity": "2.36",
+        "AtomicRadius": "210",
+        "IonizationEnergy": "7.98",
+        "Density": "19.3"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/74"
+      ],
+      "summary": {
+        "appearance": "Lustrous metal with a pale silver surface.",
+        "occurrence": "Scheelite and wolframite are important ores.",
+        "uses": "Heat-resistant components and hard cutting materials.",
+        "source": "https://periodic-table.rsc.org/element/74"
+      },
+      "isotopeListing": "tungsten-isotopes.html"
+    },
+    "75": {
+      "number": 75,
+      "symbol": "Re",
+      "name": "Rhenium",
+      "page": "rhenium.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "186.207",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d5",
+        "Electronegativity": "1.9",
+        "AtomicRadius": "217",
+        "IonizationEnergy": "7.88",
+        "Density": "20.8"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/75"
+      ],
+      "summary": {
+        "appearance": "Refractory metal with a very high melting point.",
+        "occurrence": "Recovered mainly from residues of molybdenum processing.",
+        "uses": "High-temperature tungsten and molybdenum alloys.",
+        "source": "https://periodic-table.rsc.org/element/75"
+      },
+      "isotopeListing": "rhenium-isotopes.html"
+    },
+    "76": {
+      "number": 76,
+      "symbol": "Os",
+      "name": "Osmium",
+      "page": "osmium.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "190.2",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d6",
+        "Electronegativity": "2.2",
+        "AtomicRadius": "216",
+        "IonizationEnergy": "8.7",
+        "Density": "22.57"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/76"
+      ],
+      "summary": {
+        "appearance": "Very dense metal with a lustrous silver surface.",
+        "occurrence": "Occurs in platinum-group deposits and is recovered during nickel refining.",
+        "uses": "Hard, wear-resistant alloys and electrical contacts.",
+        "source": "https://periodic-table.rsc.org/element/76"
+      },
+      "isotopeListing": "osmium-isotopes.html"
+    },
+    "77": {
+      "number": 77,
+      "symbol": "Ir",
+      "name": "Iridium",
+      "page": "iridium.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "192.22",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d7",
+        "Electronegativity": "2.2",
+        "AtomicRadius": "202",
+        "IonizationEnergy": "9.1",
+        "Density": "22.42"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/77"
+      ],
+      "summary": {
+        "appearance": "Dense, hard metal with a silver-colored surface.",
+        "occurrence": "Occurs in native deposits and accompanies nickel and platinum-group ores.",
+        "uses": "Corrosion-resistant alloys and specialized components.",
+        "source": "https://periodic-table.rsc.org/element/77"
+      },
+      "isotopeListing": "iridium-isotopes.html"
+    },
+    "78": {
+      "number": 78,
+      "symbol": "Pt",
+      "name": "Platinum",
+      "page": "platinum.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "195.08",
+        "ElectronConfiguration": "[Xe]6s1 4f14 5d9",
+        "Electronegativity": "2.28",
+        "AtomicRadius": "209",
+        "IonizationEnergy": "9",
+        "Density": "21.46"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/78"
+      ],
+      "summary": {
+        "appearance": "Lustrous pale silver metal resistant to corrosion.",
+        "occurrence": "Found in native deposits and minerals such as cooperite.",
+        "uses": "Catalytic converters, other catalysts and jewelry.",
+        "source": "https://periodic-table.rsc.org/element/78"
+      },
+      "isotopeListing": "platinum-isotopes.html"
+    },
+    "79": {
+      "number": 79,
+      "symbol": "Au",
+      "name": "Gold",
+      "page": "gold.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "196.96657",
+        "ElectronConfiguration": "[Xe]6s1 4f14 5d10",
+        "Electronegativity": "2.54",
+        "AtomicRadius": "166",
+        "IonizationEnergy": "9.226",
+        "Density": "19.282"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/79"
+      ],
+      "summary": {
+        "appearance": "Soft yellow metal that resists many chemical reactions.",
+        "occurrence": "Found as native metal in veins and alluvial deposits.",
+        "uses": "Jewelry, stored bullion and specialized components.",
+        "source": "https://periodic-table.rsc.org/element/79"
+      },
+      "isotopeListing": "gold-isotopes.html"
+    },
+    "80": {
+      "number": 80,
+      "symbol": "Hg",
+      "name": "Mercury",
+      "page": "mercury.html",
+      "period": 6,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "200.59",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10",
+        "Electronegativity": "2",
+        "AtomicRadius": "209",
+        "IonizationEnergy": "10.438",
+        "Density": "13.5336"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/80"
+      ],
+      "summary": {
+        "appearance": "Silver-colored liquid metal under ordinary room conditions.",
+        "occurrence": "Cinnabar, a mercury sulfide mineral, is the main ore.",
+        "uses": "Specialized industrial applications; toxicity has curtailed many historical uses.",
+        "source": "https://periodic-table.rsc.org/element/80"
+      },
+      "isotopeListing": "mercury-isotopes.html"
+    },
+    "81": {
+      "number": 81,
+      "symbol": "Tl",
+      "name": "Thallium",
+      "page": "thallium.html",
+      "period": 6,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "204.383",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p1",
+        "Electronegativity": "1.62",
+        "AtomicRadius": "196",
+        "IonizationEnergy": "6.108",
+        "Density": "11.8"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/81"
+      ],
+      "summary": {
+        "appearance": "Soft pale silver metal that tarnishes readily.",
+        "occurrence": "Recovered during processing of copper, zinc and lead ores.",
+        "uses": "Limited specialized applications because of its toxicity.",
+        "source": "https://periodic-table.rsc.org/element/81"
+      },
+      "isotopeListing": "thallium-isotopes.html"
+    },
+    "82": {
+      "number": 82,
+      "symbol": "Pb",
+      "name": "Lead",
+      "page": "lead.html",
+      "period": 6,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "207",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p2",
+        "Electronegativity": "2.33",
+        "AtomicRadius": "202",
+        "IonizationEnergy": "7.417",
+        "Density": "11.342"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/82"
+      ],
+      "summary": {
+        "appearance": "Soft gray metal, easily shaped into sheets.",
+        "occurrence": "Galena is its principal ore; recycling is also an important source.",
+        "uses": "Lead-acid batteries and radiation shielding.",
+        "source": "https://periodic-table.rsc.org/element/82"
+      },
+      "isotopeListing": "lead-isotopes.html"
+    },
+    "83": {
+      "number": 83,
+      "symbol": "Bi",
+      "name": "Bismuth",
+      "page": "bismuth.html",
+      "period": 6,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "208.98040",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p3",
+        "Electronegativity": "2.02",
+        "AtomicRadius": "207",
+        "IonizationEnergy": "7.289",
+        "Density": "9.807"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/83"
+      ],
+      "summary": {
+        "appearance": "Dense metal with a pinkish silver surface.",
+        "occurrence": "Occurs native and in bismuth minerals; also recovered during other metal refining.",
+        "uses": "Low-melting alloys and bismuth compounds.",
+        "source": "https://periodic-table.rsc.org/element/83"
+      },
+      "isotopeListing": "bismuth-isotopes.html"
+    },
+    "84": {
+      "number": 84,
+      "symbol": "Po",
+      "name": "Polonium",
+      "page": "polonium.html",
+      "period": 6,
+      "family": "Metalloid",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "208.98243",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p4",
+        "Electronegativity": "2",
+        "AtomicRadius": "197",
+        "IonizationEnergy": "8.417",
+        "Density": "9.32"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/84"
+      ],
+      "summary": {
+        "appearance": "Gray, radioactive material with metallic character.",
+        "occurrence": "Present in uranium ores; prepared by neutron irradiation of bismuth.",
+        "uses": "Specialized alpha-particle sources.",
+        "source": "https://periodic-table.rsc.org/element/84"
+      },
+      "isotopeListing": "polonium-isotopes.html"
+    },
+    "85": {
+      "number": 85,
+      "symbol": "At",
+      "name": "Astatine",
+      "page": "astatine.html",
+      "period": 6,
+      "family": "Halogen",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "209.98715",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p5",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [
+        "Density",
+        "Electronegativity",
+        "AtomicRadius",
+        "IonizationEnergy"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/85"
+      ],
+      "summary": {
+        "appearance": "Bulk visual appearance is not experimentally established.",
+        "occurrence": "Prepared in extremely small quantities for research.",
+        "uses": "Research only; bulk practical applications are not established.",
+        "source": "https://periodic-table.rsc.org/element/85"
+      },
+      "isotopeListing": "astatine-isotopes.html"
+    },
+    "86": {
+      "number": 86,
+      "symbol": "Rn",
+      "name": "Radon",
+      "page": "radon.html",
+      "period": 6,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "222.01758",
+        "ElectronConfiguration": "[Xe]6s2 4f14 5d10 6p6",
+        "Electronegativity": null,
+        "AtomicRadius": "220",
+        "IonizationEnergy": "10.745",
+        "Density": "0.00973"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/86"
+      ],
+      "summary": {
+        "appearance": "Transparent, odorless radioactive noble gas.",
+        "occurrence": "Formed naturally by radium decay in rocks and minerals.",
+        "uses": "Research; historical radiotherapy applications have largely been superseded.",
+        "source": "https://periodic-table.rsc.org/element/86"
+      },
+      "isotopeListing": "radon-isotopes.html"
+    },
+    "87": {
+      "number": 87,
+      "symbol": "Fr",
+      "name": "Francium",
+      "page": "francium.html",
+      "period": 7,
+      "family": "Alkali metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "223.01973",
+        "ElectronConfiguration": "[Rn]7s1",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [
+        "Electronegativity",
+        "AtomicRadius",
+        "IonizationEnergy"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/87"
+      ],
+      "summary": {
+        "appearance": "Too short-lived and scarce for an established bulk appearance.",
+        "occurrence": "Prepared by nuclear irradiation for research.",
+        "uses": "Research only.",
+        "source": "https://periodic-table.rsc.org/element/87"
+      },
+      "isotopeListing": "francium-isotopes.html"
+    },
+    "88": {
+      "number": 88,
+      "symbol": "Ra",
+      "name": "Radium",
+      "page": "radium.html",
+      "period": 7,
+      "family": "Alkaline earth metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "226.02541",
+        "ElectronConfiguration": "[Rn]7s2",
+        "Electronegativity": "0.9",
+        "AtomicRadius": "283",
+        "IonizationEnergy": "5.279",
+        "Density": "5"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/88"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a shiny silver surface.",
+        "occurrence": "Occurs in uranium ores and can be separated from nuclear materials.",
+        "uses": "Selected radium isotopes have specialized medical uses.",
+        "source": "https://periodic-table.rsc.org/element/88"
+      },
+      "isotopeListing": "radium-isotopes.html"
+    },
+    "89": {
+      "number": 89,
+      "symbol": "Ac",
+      "name": "Actinium",
+      "page": "actinium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "227.02775",
+        "ElectronConfiguration": "[Rn]7s2 6d1",
+        "Electronegativity": "1.1",
+        "AtomicRadius": "260",
+        "IonizationEnergy": "5.17",
+        "Density": "10.07"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/89"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a pale silver surface.",
+        "occurrence": "Found in uranium ores; research supplies can be produced from radium.",
+        "uses": "Radioactivity and nuclear-chemistry research.",
+        "source": "https://periodic-table.rsc.org/element/89"
+      },
+      "isotopeListing": "actinium-isotopes.html"
+    },
+    "90": {
+      "number": 90,
+      "symbol": "Th",
+      "name": "Thorium",
+      "page": "thorium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "232.038",
+        "ElectronConfiguration": "[Rn]7s2 6d2",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "237",
+        "IonizationEnergy": "6.08",
+        "Density": "11.72"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/90"
+      ],
+      "summary": {
+        "appearance": "Silver-colored, weakly radioactive metal.",
+        "occurrence": "Thorite, thorianite and monazite are sources.",
+        "uses": "Specialized alloys and thorium-containing materials.",
+        "source": "https://periodic-table.rsc.org/element/90"
+      },
+      "isotopeListing": "thorium-isotopes.html"
+    },
+    "91": {
+      "number": 91,
+      "symbol": "Pa",
+      "name": "Protactinium",
+      "page": "protactinium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "231.03588",
+        "ElectronConfiguration": "[Rn]7s2 5f2 6d1",
+        "Electronegativity": "1.5",
+        "AtomicRadius": "243",
+        "IonizationEnergy": "5.89",
+        "Density": "15.37"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/91"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a silver-colored appearance.",
+        "occurrence": "Small amounts occur in uranium ores and irradiated nuclear fuel.",
+        "uses": "Primarily scientific research.",
+        "source": "https://periodic-table.rsc.org/element/91"
+      },
+      "isotopeListing": "protactinium-isotopes.html"
+    },
+    "92": {
+      "number": 92,
+      "symbol": "U",
+      "name": "Uranium",
+      "page": "uranium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "238.0289",
+        "ElectronConfiguration": "[Rn]7s2 5f3 6d1",
+        "Electronegativity": "1.38",
+        "AtomicRadius": "240",
+        "IonizationEnergy": "6.194",
+        "Density": "18.95"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/92"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a silver-colored appearance.",
+        "occurrence": "Occurs in minerals including uraninite and carnotite.",
+        "uses": "Nuclear fuel and other specialized applications.",
+        "source": "https://periodic-table.rsc.org/element/92"
+      },
+      "isotopeListing": "uranium-isotopes.html"
+    },
+    "93": {
+      "number": 93,
+      "symbol": "Np",
+      "name": "Neptunium",
+      "page": "neptunium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "237.048172",
+        "ElectronConfiguration": "[Rn]7s2 5f4 6d1",
+        "Electronegativity": "1.36",
+        "AtomicRadius": "221",
+        "IonizationEnergy": "6.266",
+        "Density": "20.25"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/93"
+      ],
+      "summary": {
+        "appearance": "Radioactive metallic element.",
+        "occurrence": "Recovered from irradiated uranium fuel; trace amounts occur in uranium ores.",
+        "uses": "Research and specialized neutron-detection applications.",
+        "source": "https://periodic-table.rsc.org/element/93"
+      },
+      "isotopeListing": "neptunium-isotopes.html"
+    },
+    "94": {
+      "number": 94,
+      "symbol": "Pu",
+      "name": "Plutonium",
+      "page": "plutonium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "244.06420",
+        "ElectronConfiguration": "[Rn]7s2 5f6",
+        "Electronegativity": "1.28",
+        "AtomicRadius": "243",
+        "IonizationEnergy": "6.06",
+        "Density": "19.84"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/94"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a silver-colored surface.",
+        "occurrence": "Mainly produced through uranium irradiation in nuclear reactors.",
+        "uses": "Nuclear fuel and isotope-specific power applications.",
+        "source": "https://periodic-table.rsc.org/element/94"
+      },
+      "isotopeListing": "plutonium-isotopes.html"
+    },
+    "95": {
+      "number": 95,
+      "symbol": "Am",
+      "name": "Americium",
+      "page": "americium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "243.061380",
+        "ElectronConfiguration": "[Rn]7s2 5f7",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "244",
+        "IonizationEnergy": "5.993",
+        "Density": "13.69"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/95"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a lustrous silver appearance.",
+        "occurrence": "Mainly produced by neutron irradiation of plutonium.",
+        "uses": "Americium-241 sources are used in some smoke detectors.",
+        "source": "https://periodic-table.rsc.org/element/95"
+      },
+      "isotopeListing": "americium-isotopes.html"
+    },
+    "96": {
+      "number": 96,
+      "symbol": "Cm",
+      "name": "Curium",
+      "page": "curium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "247.07035",
+        "ElectronConfiguration": "[Rn]7s2 5f7 6d1",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "245",
+        "IonizationEnergy": "6.02",
+        "Density": "13.51"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/96"
+      ],
+      "summary": {
+        "appearance": "Silver-colored radioactive metal that oxidizes readily.",
+        "occurrence": "Produced in small amounts by irradiating plutonium with neutrons.",
+        "uses": "Scientific research and isotope power-source studies.",
+        "source": "https://periodic-table.rsc.org/element/96"
+      },
+      "isotopeListing": "curium-isotopes.html"
+    },
+    "97": {
+      "number": 97,
+      "symbol": "Bk",
+      "name": "Berkelium",
+      "page": "berkelium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "247.07031",
+        "ElectronConfiguration": "[Rn]7s2 5f9",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "244",
+        "IonizationEnergy": "6.23",
+        "Density": "14"
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/97"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal with a silver-colored surface.",
+        "occurrence": "Made through neutron irradiation in nuclear reactors.",
+        "uses": "Research; no established commercial use.",
+        "source": "https://periodic-table.rsc.org/element/97"
+      },
+      "isotopeListing": "berkelium-isotopes.html"
+    },
+    "98": {
+      "number": 98,
+      "symbol": "Cf",
+      "name": "Californium",
+      "page": "californium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "251.07959",
+        "ElectronConfiguration": "[Rn]7s2 5f10",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "245",
+        "IonizationEnergy": "6.30",
+        "Density": null
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/98"
+      ],
+      "summary": {
+        "appearance": "Radioactive metallic element.",
+        "occurrence": "Produced in small quantities by neutron irradiation of heavy nuclei.",
+        "uses": "Californium neutron sources have analytical applications.",
+        "source": "https://periodic-table.rsc.org/element/98"
+      },
+      "isotopeListing": "californium-isotopes.html"
+    },
+    "99": {
+      "number": 99,
+      "symbol": "Es",
+      "name": "Einsteinium",
+      "page": "einsteinium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "252.0830",
+        "ElectronConfiguration": "[Rn]7s2 5f11",
+        "Electronegativity": "1.3",
+        "AtomicRadius": "245",
+        "IonizationEnergy": "6.42",
+        "Density": null
+      },
+      "configurationNote": "Tabulated ground-state configuration.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/99"
+      ],
+      "summary": {
+        "appearance": "Radioactive metal available only in very small quantities.",
+        "occurrence": "Produced by neutron irradiation of plutonium.",
+        "uses": "Scientific research.",
+        "source": "https://periodic-table.rsc.org/element/99"
+      },
+      "isotopeListing": "einsteinium-isotopes.html"
+    },
+    "100": {
+      "number": 100,
+      "symbol": "Fm",
+      "name": "Fermium",
+      "page": "fermium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "257.09511",
+        "ElectronConfiguration": "[Rn] 5f12 7s2",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [
+        "Electronegativity",
+        "IonizationEnergy"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/100"
+      ],
+      "summary": {
+        "appearance": "Radioactive element produced in extremely small quantities; bulk appearance is not established here.",
+        "occurrence": "Produced by neutron irradiation of heavy nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/100"
+      },
+      "isotopeListing": "fermium-isotopes.html"
+    },
+    "101": {
+      "number": 101,
+      "symbol": "Md",
+      "name": "Mendelevium",
+      "page": "mendelevium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "258.09843",
+        "ElectronConfiguration": "[Rn]7s2 5f13",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [
+        "Electronegativity",
+        "IonizationEnergy"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/101"
+      ],
+      "summary": {
+        "appearance": "Only small numbers of atoms have been made; bulk appearance is not established.",
+        "occurrence": "Produced by bombarding einsteinium with helium nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/101"
+      },
+      "isotopeListing": "mendelevium-isotopes.html"
+    },
+    "102": {
+      "number": 102,
+      "symbol": "No",
+      "name": "Nobelium",
+      "page": "nobelium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "259.10100",
+        "ElectronConfiguration": "[Rn]7s2 5f14",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [
+        "Electronegativity",
+        "IonizationEnergy"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/102"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established from the small quantities produced.",
+        "occurrence": "Produced through nuclear reactions, including curium bombardment with carbon nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/102"
+      },
+      "isotopeListing": "nobelium-isotopes.html"
+    },
+    "103": {
+      "number": 103,
+      "symbol": "Lr",
+      "name": "Lawrencium",
+      "page": "lawrencium.html",
+      "period": 7,
+      "family": "Actinide",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "266.120",
+        "ElectronConfiguration": "[Rn]5f14 7s2 7p1",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Revised configuration from RSC; based on relativistic calculations.",
+      "excludedUnverifiedProperties": [
+        "Electronegativity"
+      ],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/103"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established from the small quantities produced.",
+        "occurrence": "Synthesized in nuclear reactions involving heavy-element targets.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/103"
+      },
+      "isotopeListing": "lawrencium-isotopes.html"
+    },
+    "104": {
+      "number": 104,
+      "symbol": "Rf",
+      "name": "Rutherfordium",
+      "page": "rutherfordium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "267.122",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d2",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/104"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced in accelerator reactions involving heavy nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/104"
+      },
+      "isotopeListing": "rutherfordium-isotopes.html"
+    },
+    "105": {
+      "number": 105,
+      "symbol": "Db",
+      "name": "Dubnium",
+      "page": "dubnium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "268.126",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d3",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/105"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including californium and nitrogen nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/105"
+      },
+      "isotopeListing": "dubnium-isotopes.html"
+    },
+    "106": {
+      "number": 106,
+      "symbol": "Sg",
+      "name": "Seaborgium",
+      "page": "seaborgium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "269.128",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d4",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/106"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including californium and oxygen nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/106"
+      },
+      "isotopeListing": "seaborgium-isotopes.html"
+    },
+    "107": {
+      "number": 107,
+      "symbol": "Bh",
+      "name": "Bohrium",
+      "page": "bohrium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "270.133",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d5",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/107"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including bismuth and chromium nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/107"
+      },
+      "isotopeListing": "bohrium-isotopes.html"
+    },
+    "108": {
+      "number": 108,
+      "symbol": "Hs",
+      "name": "Hassium",
+      "page": "hassium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "269.1336",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d6",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/108"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including lead and iron nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/108"
+      },
+      "isotopeListing": "hassium-isotopes.html"
+    },
+    "109": {
+      "number": 109,
+      "symbol": "Mt",
+      "name": "Meitnerium",
+      "page": "meitnerium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "277.154",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d7 (calculated)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/109"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including bismuth and iron nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/109"
+      },
+      "isotopeListing": "meitnerium-isotopes.html"
+    },
+    "110": {
+      "number": 110,
+      "symbol": "Ds",
+      "name": "Darmstadtium",
+      "page": "darmstadtium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "282.166",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d8 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/110"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced by fusing heavy nuclei, including nickel and lead.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/110"
+      },
+      "isotopeListing": "darmstadtium-isotopes.html"
+    },
+    "111": {
+      "number": 111,
+      "symbol": "Rg",
+      "name": "Roentgenium",
+      "page": "roentgenium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "282.169",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d9 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/111"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced by fusing heavy nuclei, including nickel and bismuth.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/111"
+      },
+      "isotopeListing": "roentgenium-isotopes.html"
+    },
+    "112": {
+      "number": 112,
+      "symbol": "Cn",
+      "name": "Copernicium",
+      "page": "copernicium.html",
+      "period": 7,
+      "family": "Transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "286.179",
+        "ElectronConfiguration": "[Rn]7s2 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/112"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced by fusing heavy nuclei, including zinc and lead.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/112"
+      },
+      "isotopeListing": "copernicium-isotopes.html"
+    },
+    "113": {
+      "number": 113,
+      "symbol": "Nh",
+      "name": "Nihonium",
+      "page": "nihonium.html",
+      "period": 7,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "286.182",
+        "ElectronConfiguration": "[Rn]5f14 6d10 7s2 7p1 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/113"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/113"
+      },
+      "isotopeListing": "nihonium-isotopes.html"
+    },
+    "114": {
+      "number": 114,
+      "symbol": "Fl",
+      "name": "Flerovium",
+      "page": "flerovium.html",
+      "period": 7,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "290.192",
+        "ElectronConfiguration": "[Rn]7s2 7p2 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/114"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/114"
+      },
+      "isotopeListing": "flerovium-isotopes.html"
+    },
+    "115": {
+      "number": 115,
+      "symbol": "Mc",
+      "name": "Moscovium",
+      "page": "moscovium.html",
+      "period": 7,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "290.196",
+        "ElectronConfiguration": "[Rn]7s2 7p3 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/115"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/115"
+      },
+      "isotopeListing": "moscovium-isotopes.html"
+    },
+    "116": {
+      "number": 116,
+      "symbol": "Lv",
+      "name": "Livermorium",
+      "page": "livermorium.html",
+      "period": 7,
+      "family": "Post-transition metal",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "293.205",
+        "ElectronConfiguration": "[Rn]7s2 7p4 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/116"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Produced through nuclear reactions, including curium and calcium nuclei.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/116"
+      },
+      "isotopeListing": "livermorium-isotopes.html"
+    },
+    "117": {
+      "number": 117,
+      "symbol": "Ts",
+      "name": "Tennessine",
+      "page": "tennessine.html",
+      "period": 7,
+      "family": "Halogen",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "294.211",
+        "ElectronConfiguration": "[Rn]7s2 7p5 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/117"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/117"
+      },
+      "isotopeListing": "tennessine-isotopes.html"
+    },
+    "118": {
+      "number": 118,
+      "symbol": "Og",
+      "name": "Oganesson",
+      "page": "oganesson.html",
+      "period": 7,
+      "family": "Noble gas",
+      "customPage": false,
+      "properties": {
+        "AtomicMass": "295.216",
+        "ElectronConfiguration": "[Rn]7s2 7p6 5f14 6d10 (predicted)",
+        "Electronegativity": null,
+        "AtomicRadius": null,
+        "IonizationEnergy": null,
+        "Density": null
+      },
+      "configurationNote": "Tabulated / theoretical configuration; experimental orbital occupancy is not established here.",
+      "excludedUnverifiedProperties": [],
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/JSON",
+        "https://periodic-table.rsc.org/element/118"
+      ],
+      "summary": {
+        "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+        "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+        "uses": "Scientific research only.",
+        "source": "https://periodic-table.rsc.org/element/118"
+      },
+      "isotopeListing": "oganesson-isotopes.html"
+    }
+  }
+}

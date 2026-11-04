@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Periodic Table Explorer</title>
+    <link rel="icon" type="image/svg+xml" href="assets/periodic-table-icon.svg">
+    <style>
+        :root {
+            --solid: #305080;
+            --liquid: #236440;
+            --gas: #943535;
+            --unknown: #505050;
+        }
+
+        body {
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 24px;
+        }
+
+        h1 { margin-top: 0; }
+        p { line-height: 1.5; }
+        a { color: #a9cfff; }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px 24px;
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .legend li { display: flex; align-items: center; gap: 8px; }
+        .swatch {
+            width: 18px;
+            height: 18px;
+            border: 1px solid white;
+            border-radius: 4px;
+            background-color: var(--solid);
+        }
+        .liquid { background-color: var(--liquid); }
+        .gas { background-color: var(--gas); }
+        .unknown { background-color: var(--unknown); }
+
+        .table-scroll {
+            /* Size the entire 18-group layout against its available width. */
+            container-type: inline-size;
+            width: 100%;
+            max-width: 1972px;
+            padding-bottom: 16px;
+        }
+        .table-scroll:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+
+        .periodic-table {
+            --gap: 0.4cqw;
+            --axis-width: 1.8cqw;
+            --tile-size: calc((100cqw - var(--axis-width) - 18 * var(--gap)) / 18);
+            display: grid;
+            grid-template-columns: var(--axis-width) repeat(18, minmax(0, 1fr));
+            grid-template-rows: calc(var(--tile-size) * 0.28) repeat(7, var(--tile-size)) calc(var(--tile-size) * 0.2) repeat(2, var(--tile-size));
+            gap: var(--gap);
+            width: 100%;
+        }
+
+        .axis-label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #d0d0d0;
+            font-size: calc(var(--tile-size) * 0.16);
+        }
+
+        .element {
+            width: 100%;
+            height: var(--tile-size);
+            min-width: 0;
+            background-color: var(--solid);
+            border: 2px solid white;
+            border-radius: 8px;
+            box-sizing: border-box;
+            position: relative;
+            z-index: 0;
+            transform: scale(1);
+            transform-origin: center;
+            transition: transform 200ms ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .element:hover {
+            transform: scale(1.50);
+            z-index: 1;
+            transition-delay: 0s;
+        }
+        .element {
+            transition: transform 200ms ease, background-color 200ms ease;
+        }
+        .element.expanded {
+            transform: scale(2);
+            z-index: 2;
+            transition-delay: 0s;
+            border-bottom-left-radius: 0;
+            border-bottom-right-radius: 0;
+        }
+        .element.expanded:hover:not(:has(.hydrogen-isotopes:hover)) {
+            transform: scale(2);
+            background-color: #a63e3e;
+        }
+        .element:not(.expanded):active {
+            transform: scale(1.40);
+        }
+        .element.expanded:active:not(:has(.hydrogen-isotopes:active)) {
+            transform: scale(1.90);
+        }
+        .hydrogen-isotopes {
+            position: absolute;
+            top: calc(100% + 2px);
+            left: -2px;
+            width: calc(100% + 4px);
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            font-size: calc(var(--tile-size) * 0.13);
+            line-height: 1.4;
+            color: white;
+            background-color: var(--gas);
+            border: 2px solid white;
+            border-top: 0;
+            border-radius: 0 0 8px 8px;
+        }
+        .hydrogen-isotopes li {
+            text-align: center;
+            font-weight: bold;
+            position: relative;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            padding: 0.4em 0.3em;
+            overflow-wrap: anywhere;
+        }
+        .hydrogen-isotopes li:hover {
+            background-color: #a63e3e;
+            transform: scale(1.1);
+            z-index: 1;
+        }
+        .element.expanded:hover:not(:has(.hydrogen-isotopes:hover)) .hydrogen-isotopes li {
+            background-color: #a63e3e;
+        }
+        .hydrogen-isotopes li + li {
+            border-top: 1px solid white;
+        }
+        .element.liquid { background-color: var(--liquid); }
+        .element.gas { background-color: var(--gas); }
+        .element.unknown { background-color: var(--unknown); }
+
+        .atomic-number {
+            position: absolute;
+            top: calc(var(--tile-size) * 0.04);
+            left: calc(var(--tile-size) * 0.06);
+            font-size: calc(var(--tile-size) * 0.14);
+        }
+        .element strong { font-size: calc(var(--tile-size) * 0.36); line-height: 1.1; }
+        .element-name { font-size: calc(var(--tile-size) * 0.13); line-height: 1.3; white-space: nowrap; }
+
+        .series-marker {
+            border: 2px dashed #a0a0a0;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-width: 0;
+            gap: calc(var(--tile-size) * 0.06);
+            font-size: calc(var(--tile-size) * 0.13);
+        }
+        .series-marker strong { font-size: calc(var(--tile-size) * 0.2); }
+        .series-label {
+            grid-column: 1 / 4;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: calc(var(--tile-size) * 0.12);
+            font-size: calc(var(--tile-size) * 0.16);
+        }
+        .notes { max-width: 900px; color: #d0d0d0; font-size: 14px; }
+
+        @media (max-width: 600px) {
+            body { padding: 16px; }
+            h1 { font-size: 26px; }
+        }
+        /* Reuse the Hydrogen dropdown palette and borders without scaling its text. */
+        .element { cursor: pointer; }
+        .element:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; z-index: 3; }
+        .element.expanded { z-index: 4; }
+        .element.expanded:hover:not(:has(.hydrogen-isotopes:hover)) { background-color: var(--element-hover, #3b6194); }
+        .element.gas { --element-hover: #a63e3e; }
+        .element.liquid { --element-hover: #2c784e; }
+        .element.unknown { --element-hover: #606060; }
+        .isotope-dropdown {
+            position: absolute; z-index: 10;
+            max-height: min(60vh, 480px); overflow-y: auto;
+            overscroll-behavior: contain;
+            background: var(--dropdown-color, var(--solid));
+            border-top: 0;
+            border-radius: 0 0 8px 8px;
+        }
+        .isotope-dropdown[hidden] { display: none; }
+        .isotope-options { margin: 0; padding: 0; list-style: none; }
+        .isotope-dropdown li { padding: 0; }
+        .isotope-dropdown li:hover { transform: none; background: #ffffff18; }
+        .isotope-options a {
+            display: block; padding: 0.4em 0.3em;
+            color: white; text-decoration: none; overflow-wrap: anywhere;
+        }
+        .isotope-dropdown a:focus-visible, .view-isotopes:focus-visible { outline: 2px solid #a9cfff; outline-offset: -3px; }
+        .view-isotopes {
+            display: block; box-sizing: border-box; width: 100%; padding: 0.4em 0.3em;
+            border: 0; border-top: 1px solid white; background: transparent;
+            color: white; font: inherit; font-weight: bold; text-align: center; text-decoration: none; cursor: pointer;
+        }
+        .view-isotopes:hover { background: #ffffff18; }
+        @media (prefers-reduced-motion: reduce) { .element, .hydrogen-isotopes li { transition: none; } }
+    </style>
+    <link rel="stylesheet" href="element-tile-atmosphere.css">
+    <link rel="stylesheet" href="temperature.css">
+    <link rel="stylesheet" href="temperature-navigation.css">
+    <script src="table-navigation.js" defer></script>
+    <link rel="stylesheet" href="animation-controls.css">
+    <script src="animation-controls.js" defer></script>
+</head>
+<body>
+    <header class="dashboard-topbar table-topbar">
+        <a class="lab-logo" href="chem%20table.html">Periodic Table</a>
+        <form class="dashboard-search" data-table-search role="search">
+            <label class="temperature-navigation-help" for="element-search">Find an element by name, symbol or atomic number</label>
+            <input id="element-search" type="search" placeholder="Find an element…" autocomplete="off">
+            <button class="nav-control" type="submit">Find</button>
+        </form>
+<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Temperature control">
+    <label for="temperature-slider">Temperature (≈1 atm)</label>
+    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
+    <output data-temperature-output for="temperature-slider">25°C</output>
+    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+</section>
+        <span class="temperature-navigation-help" data-table-search-status role="status"></span>
+    </header>
+    <main>
+        <h1>Periodic Table of Elements</h1>
+        <p>All 118 elements, arranged by group and period. Physical states at <span data-temperature-display>25°C</span> and approximately 1 atmosphere.</p>
+        <ul class="legend" aria-label="Physical state color key">
+            <li><span class="swatch" aria-hidden="true"></span>Solid</li>
+            <li><span class="swatch liquid" aria-hidden="true"></span>Liquid</li>
+            <li><span class="swatch gas" aria-hidden="true"></span>Gas</li>
+            <li><span class="swatch unknown" aria-hidden="true"></span>Unknown or uncertain</li>
+        </ul>
+        <p class="notes">Click an element to see isotopes; click it again to open its page. Use Enter or Space on a focused element, or Escape to close its dropdown.</p>
+        <p id="scroll-help">Groups 1–18 run across the top; periods 1–7 run down the left. The complete table scales to fit your window.</p>
+        <div class="table-scroll" role="region" aria-label="Complete periodic table" aria-describedby="scroll-help state-note" tabindex="0">
+            <div class="periodic-table" id="periodic-table"></div>
+        </div>
+        <noscript><p>Enable JavaScript to display the periodic table.</p></noscript>
+        <div class="notes">
+            <p id="state-note">Colors reflect the selected temperature at approximately 1 atm. Carbon and arsenic use sublimation; helium has no solid phase in this pressure model. Astatine, francium, and elements 100–118 remain unknown; phosphorus and some actinides become uncertain where transition data are insufficient. Element artwork is independent of state colors.</p>
+            <p>The two detached rows contain elements 57–71 (lanthanides) and 89–103 (actinides); the dashed boxes show their positions in periods 6 and 7.</p>
+            <p>Isotopes: <a href="https://www-nds.iaea.org/amdc/ame2020/NUBASE2020.pdf">NUBASE2020 evaluation</a>, covering data through October 30, 2020. Complete lists include estimated/unobserved entries identified on their isotope pages and exclude excited isomers; they do not include later discoveries. <a href="data/README.md">Dataset scope and provenance</a>.</p>
+            <p>References: <a href="https://iupac.org/what-we-do/periodic-table-of-elements/">IUPAC element names and periodic table</a>, <a href="https://periodic-table.rsc.org/">Royal Society of Chemistry element properties</a>, and <a href="https://pdg.lbl.gov/2022/AtomicNuclearProperties/HTML/francium_Fr.html">Particle Data Group francium data</a>.</p>
+        </div>
+    </main>
+    <script src="data/phase-data.js"></script>
+    <script src="temperature.js"></script>
+    <script src="data/isotope-routes.js"></script>
+    <script src="isotope-explorer.js"></script>
+    <script>
+        // Atomic numbers follow array order. Keep element data separate from rendering.
+        // Names use IUPAC spellings. No masses or other unrequested properties are inferred.
+        const elementData = [
+            ['H', 'Hydrogen'], ['He', 'Helium'],
+            ['Li', 'Lithium'], ['Be', 'Beryllium'], ['B', 'Boron'], ['C', 'Carbon'],
+            ['N', 'Nitrogen'], ['O', 'Oxygen'], ['F', 'Fluorine'], ['Ne', 'Neon'],
+            ['Na', 'Sodium'], ['Mg', 'Magnesium'], ['Al', 'Aluminium'], ['Si', 'Silicon'],
+            ['P', 'Phosphorus'], ['S', 'Sulfur'], ['Cl', 'Chlorine'], ['Ar', 'Argon'],
+            ['K', 'Potassium'], ['Ca', 'Calcium'], ['Sc', 'Scandium'], ['Ti', 'Titanium'],
+            ['V', 'Vanadium'], ['Cr', 'Chromium'], ['Mn', 'Manganese'], ['Fe', 'Iron'],
+            ['Co', 'Cobalt'], ['Ni', 'Nickel'], ['Cu', 'Copper'], ['Zn', 'Zinc'],
+            ['Ga', 'Gallium'], ['Ge', 'Germanium'], ['As', 'Arsenic'], ['Se', 'Selenium'],
+            ['Br', 'Bromine'], ['Kr', 'Krypton'], ['Rb', 'Rubidium'], ['Sr', 'Strontium'],
+            ['Y', 'Yttrium'], ['Zr', 'Zirconium'], ['Nb', 'Niobium'], ['Mo', 'Molybdenum'],
+            ['Tc', 'Technetium'], ['Ru', 'Ruthenium'], ['Rh', 'Rhodium'], ['Pd', 'Palladium'],
+            ['Ag', 'Silver'], ['Cd', 'Cadmium'], ['In', 'Indium'], ['Sn', 'Tin'],
+            ['Sb', 'Antimony'], ['Te', 'Tellurium'], ['I', 'Iodine'], ['Xe', 'Xenon'],
+            ['Cs', 'Caesium'], ['Ba', 'Barium'], ['La', 'Lanthanum'], ['Ce', 'Cerium'],
+            ['Pr', 'Praseodymium'], ['Nd', 'Neodymium'], ['Pm', 'Promethium'], ['Sm', 'Samarium'],
+            ['Eu', 'Europium'], ['Gd', 'Gadolinium'], ['Tb', 'Terbium'], ['Dy', 'Dysprosium'],
+            ['Ho', 'Holmium'], ['Er', 'Erbium'], ['Tm', 'Thulium'], ['Yb', 'Ytterbium'],
+            ['Lu', 'Lutetium'], ['Hf', 'Hafnium'], ['Ta', 'Tantalum'], ['W', 'Tungsten'],
+            ['Re', 'Rhenium'], ['Os', 'Osmium'], ['Ir', 'Iridium'], ['Pt', 'Platinum'],
+            ['Au', 'Gold'], ['Hg', 'Mercury'], ['Tl', 'Thallium'], ['Pb', 'Lead'],
+            ['Bi', 'Bismuth'], ['Po', 'Polonium'], ['At', 'Astatine'], ['Rn', 'Radon'],
+            ['Fr', 'Francium'], ['Ra', 'Radium'], ['Ac', 'Actinium'], ['Th', 'Thorium'],
+            ['Pa', 'Protactinium'], ['U', 'Uranium'], ['Np', 'Neptunium'], ['Pu', 'Plutonium'],
+            ['Am', 'Americium'], ['Cm', 'Curium'], ['Bk', 'Berkelium'], ['Cf', 'Californium'],
+            ['Es', 'Einsteinium'], ['Fm', 'Fermium'], ['Md', 'Mendelevium'], ['No', 'Nobelium'],
+            ['Lr', 'Lawrencium'], ['Rf', 'Rutherfordium'], ['Db', 'Dubnium'], ['Sg', 'Seaborgium'],
+            ['Bh', 'Bohrium'], ['Hs', 'Hassium'], ['Mt', 'Meitnerium'], ['Ds', 'Darmstadtium'],
+            ['Rg', 'Roentgenium'], ['Cn', 'Copernicium'], ['Nh', 'Nihonium'], ['Fl', 'Flerovium'],
+            ['Mc', 'Moscovium'], ['Lv', 'Livermorium'], ['Ts', 'Tennessine'], ['Og', 'Oganesson']
+        ];
+
+        // Each index is a group (1–18); null reserves a gap or detached-series slot.
+        const periodLayout = [
+            [1, ...Array(16).fill(null), 2],
+            [3, 4, ...Array(10).fill(null), 5, 6, 7, 8, 9, 10],
+            [11, 12, ...Array(10).fill(null), 13, 14, 15, 16, 17, 18],
+            Array.from({ length: 18 }, (_, i) => i + 19),
+            Array.from({ length: 18 }, (_, i) => i + 37),
+            [55, 56, null, ...Array.from({ length: 15 }, (_, i) => i + 72)],
+            [87, 88, null, ...Array.from({ length: 15 }, (_, i) => i + 104)]
+        ];
+        const initialTemperature = ChemistryTemperature.readTemperature();
+        function physicalState(number) {
+            return ChemistryTemperature.determinePhysicalState(number, initialTemperature);
+        }
+        const elements = elementData.map(([symbol, name], index) => ({
+            number: index + 1, symbol, name, state: physicalState(index + 1)
+        }));
+
+        function place(node, column, row) {
+            node.style.gridColumn = column;
+            node.style.gridRow = row;
+            return node;
+        }
+
+        function createElementCard(element, column, row) {
+            const card = document.createElement('div');
+            card.className = `element ${element.state}`;
+            card.dataset.atomicNumber = element.number;
+            if (element.number === 1) card.dataset.atmosphere = 'hydrogen';
+            if (element.number === 3) card.dataset.atmosphere = 'lithium';
+            const stateLabel = element.state === 'unknown' ? 'unknown or uncertain' : element.state;
+            card.setAttribute('aria-label', `${element.number}, ${element.name}, ${element.symbol}, ${stateLabel} at ${initialTemperature}°C and approximately 1 atmosphere`);
+            for (const [tag, className, text] of [
+                ['span', 'atomic-number', element.number],
+                ['strong', 'element-symbol', element.symbol],
+                ['span', 'element-name', element.name]
+            ]) {
+                const part = document.createElement(tag);
+                part.className = className;
+                part.textContent = text;
+                card.append(part);
+            }
+            return place(card, column, row);
+        }
+
+        function createLabel(text, column, row, className = 'axis-label') {
+            const label = document.createElement('div');
+            label.className = className;
+            label.textContent = text;
+            return place(label, column, row);
+        }
+
+        function renderTable() {
+            const fragment = document.createDocumentFragment();
+            for (let group = 1; group <= 18; group++) {
+                fragment.append(createLabel(group, group + 1, 1));
+            }
+            periodLayout.forEach((period, index) => {
+                fragment.append(createLabel(index + 1, 1, index + 2));
+                period.forEach((number, groupIndex) => {
+                    if (number !== null) {
+                        fragment.append(createElementCard(elements[number - 1], groupIndex + 2, index + 2));
+                    }
+                });
+            });
+            for (const series of [
+                { name: 'Lanthanides', first: 57, last: 71, period: 6, row: 10 },
+                { name: 'Actinides', first: 89, last: 103, period: 7, row: 11 }
+            ]) {
+                const marker = document.createElement('div');
+                marker.className = 'series-marker';
+                const range = document.createElement('strong');
+                range.textContent = `${series.first}–${series.last}`;
+                const label = document.createElement('span');
+                label.textContent = series.name;
+                marker.append(range, label);
+                fragment.append(place(marker, 4, series.period + 1));
+                fragment.append(createLabel(series.name, '1 / 4', series.row, 'series-label'));
+                for (let number = series.first; number <= series.last; number++) {
+                    fragment.append(createElementCard(elements[number - 1], number - series.first + 4, series.row));
+                }
+            }
+            document.getElementById('periodic-table').replaceChildren(fragment);
+        }
+
+        renderTable();
+        installIsotopeExplorer(elements);
+    </script>
+</body>
+</html>

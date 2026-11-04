@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bromine (Br)</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 24px;
+        }
+        h1 { margin-top: 0; }
+        p { line-height: 1.5; }
+        a { color: #a9ffd0; }
+        .element-header {
+            display: flex;
+            align-items: center;
+            gap: clamp(24px, 5vw, 64px);
+            padding: clamp(24px, 5vw, 56px);
+            margin-bottom: 28px;
+            border: 1px solid #3b805a;
+            border-radius: 24px;
+            background: radial-gradient(ellipse at top right, #1f643e38 0%, transparent 65%),
+                linear-gradient(135deg, #12322080, #0c211566);
+            box-shadow: 0 0 24px #40ff9614, inset 0 1px 0 #89ffbe14;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .element-tile {
+            flex: 0 0 180px;
+            box-sizing: border-box;
+            padding: 18px 22px;
+            border: 1px solid #6be3a1;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #296c47, #143f27);
+            box-shadow: 0 0 24px #40ff9626, inset 0 0 20px #66ffab0d;
+            color: #e8fff2;
+        }
+        .tile-number {
+            display: block;
+            color: #b5fad4;
+            font-size: 16px;
+        }
+        .tile-symbol {
+            display: block;
+            text-align: center;
+            font-size: 88px;
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -4px;
+        }
+        .tile-name, .tile-mass { display: block; text-align: center; }
+        .tile-name { margin-top: 6px; font-size: 16px; font-weight: 500; }
+        .tile-mass { margin-top: 8px; color: #b5fad4; font-size: 14px; }
+        .header-copy { min-width: 0; }
+        .element-header h1 {
+            margin: 0;
+            color: #f0fff7;
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 650;
+            line-height: 1.1;
+            letter-spacing: -0.04em;
+            overflow-wrap: anywhere;
+        }
+        .header-description {
+            margin: 16px 0 24px;
+            color: #bee5d0;
+            font-size: 18px;
+        }
+        .element-labels {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .element-labels li {
+            padding: 7px 13px;
+            border: 1px solid #478764;
+            border-radius: 999px;
+            background-color: #1c4830;
+            color: #c5ffdf;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        @media (max-width: 600px) {
+            body { padding: 16px; }
+            h1 { font-size: 26px; }
+            .element-header { flex-direction: column; align-items: flex-start; }
+            .element-tile { flex-basis: auto; width: 180px; max-width: 100%; }
+        }
+        .atom-panel {
+            margin: 0 0 28px;
+            padding: clamp(20px, 4vw, 36px);
+            border: 1px solid #3b805a;
+            border-radius: 24px;
+            background: radial-gradient(ellipse at top right, #1f643e 0%, transparent 65%),
+                linear-gradient(135deg, #123220, #0c2115);
+            box-shadow: inset 0 1px 0 #9dffc90d;
+            color: #f0fff7;
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .atom-panel h2 { margin: 0; font-size: 20px; font-weight: 600; }
+        .atom-stage {
+            position: relative;
+            width: min(100%, 320px);
+            aspect-ratio: 1;
+            margin: 20px auto;
+        }
+        .atom-orbit, .atom-electron-track {
+            position: absolute;
+            inset: 12%;
+            border-radius: 50%;
+        }
+        .atom-orbit { border: 1px solid #74ffb340; }
+        .atom-proton {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 18%;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: radial-gradient(circle at 32% 28%, #b5ffd6, #4de893 45%, #177742);
+            box-shadow: 0 0 22px #4df5994d;
+            color: #f5fffa;
+            font-size: clamp(20px, 4vw, 30px);
+            font-weight: 500;
+        }
+        .atom-electron-track {
+            /* Rotate the track around the nucleus, carrying the electron with it. */
+            transform-origin: 50% 50%;
+        }
+        @keyframes atom-orbit-turn {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            .atom-electron-track {
+                animation: atom-orbit-turn 6s linear infinite;
+                animation-play-state: running;
+            }
+            .atom-panel:hover .atom-electron-track { animation-play-state: paused; }
+        }
+        .atom-electron {
+            position: absolute;
+            top: 50%;
+            left: 100%;
+            transform: translate(-50%, -50%);
+            width: 6%;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #e5fff1, #79ffb5 45%, #32b46d);
+            box-shadow: 0 0 12px #70ffb080;
+        }
+        .atom-counts {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .atom-counts li {
+            padding: 8px 14px;
+            border: 1px solid #478764;
+            border-radius: 999px;
+            background: linear-gradient(145deg, #296c47, #143f27);
+            color: #e8fff2;
+            font-size: 14px;
+        }
+        .atom-panel figcaption { margin-top: 18px; color: #bee5d0; font-size: 13px; line-height: 1.5; }
+        .properties-panel {
+            margin-bottom: 28px;
+            padding: clamp(20px, 4vw, 36px);
+            border: 1px solid #3b805a;
+            border-radius: 24px;
+            background: radial-gradient(ellipse at top right, #1f643e 0%, transparent 65%),
+                linear-gradient(135deg, #123220, #0c2115);
+            color: #f0fff7;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .properties-panel h2 {
+            margin: 0 0 20px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+            gap: 14px;
+            margin: 0;
+        }
+        .property-card {
+            min-width: 0;
+            padding: 20px;
+            border: 1px solid #478764;
+            border-radius: 16px;
+            background: linear-gradient(145deg, #296c47, #143f27);
+        }
+        .property-card:hover {
+            border-color: #6be3a1;
+            background: linear-gradient(145deg, #296c47, #1c4830);
+        }
+        .property-card dt {
+            margin-bottom: 10px;
+            color: #b5fad4;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        .property-card dd {
+            margin: 0;
+            color: #e8fff2;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+        .property-note {
+            display: block;
+            margin-top: 6px;
+            color: #bee5d0;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .information-panels { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr); gap: 28px; align-items: start; }
+        .isotopes-panel {
+            min-width: 0; margin-bottom: 28px; padding: clamp(20px, 4vw, 36px);
+            border: 1px solid #3b805a; border-radius: 24px;
+            background: radial-gradient(ellipse at top right, #1f643e 0%, transparent 65%), linear-gradient(135deg, #123220, #0c2115);
+            color: #f0fff7; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .isotopes-panel h2 { margin: 0 0 20px; font-size: 20px; font-weight: 600; }
+        .isotope-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+        .isotope-card {
+            display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px;
+            width: 100%; padding: 18px; border: 1px solid #478764; border-radius: 16px;
+            background-color: #19422b; color: #e8fff2; font: inherit; text-align: left; cursor: pointer;
+            transition: border-color 140ms ease, background-color 140ms ease;
+        }
+        .isotope-card:hover, .isotope-card:focus-visible { border-color: #6be3a1; background-color: #215036; }
+        .isotope-card:focus-visible { outline: 2px solid #a9ffd0; outline-offset: 3px; }
+        .isotope-notation { font-size: 32px; font-weight: 600; }
+        .isotope-name { display: block; font-size: 15px; font-weight: 600; line-height: 1.4; }
+        .isotope-mass, .isotope-particles { display: block; margin-top: 5px; color: #bee5d0; font-size: 13px; line-height: 1.5; }
+        .isotope-badge { display: inline-block; margin-top: 10px; padding: 4px 9px; border: 1px solid #42a56f; border-radius: 999px; background-color: #185031; color: #b8ffd8; font-size: 12px; font-weight: 500; }
+        .isotope-badge.radioactive { border-color: #8053aa; background-color: #39234f; color: #e0baff; }
+        .isotope-arrow { color: #b5fad4; font-size: 22px; }
+        .isotope-availability { margin: 16px 0 0; color: #bee5d0; font-size: 13px; line-height: 1.5; }
+        @media (max-width: 900px) { .information-panels { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+        .additional-panels {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            margin: 28px 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .detail-panel {
+            min-width: 0;
+            padding: clamp(20px, 4vw, 36px);
+            border: 1px solid #3b805a;
+            border-radius: 24px;
+            background: radial-gradient(ellipse at top right, #1f643e 0%, transparent 65%),
+                linear-gradient(135deg, #123220, #0c2115);
+            box-shadow: inset 0 1px 0 #9dffc90d;
+            color: #f0fff7;
+        }
+        .detail-panel h2 { margin: 0 0 20px; font-size: 20px; font-weight: 600; }
+        .appearance-details { display: grid; gap: 12px; margin: 0; }
+        .appearance-item, .quick-facts-list li {
+            padding: 16px 18px;
+            border: 1px solid #478764;
+            border-radius: 16px;
+            background: #19422b;
+            transition: border-color 140ms ease, background-color 140ms ease;
+        }
+        .appearance-item:hover, .quick-facts-list li:hover { border-color: #6be3a1; background-color: #215036; }
+        .appearance-item dt { margin-bottom: 5px; color: #b5fad4; font-size: 13px; }
+        .appearance-item dd { margin: 0; color: #e8fff2; font-size: 15px; line-height: 1.6; }
+        .gas-illustration { margin: 20px 0 0; }
+        .gas-particles {
+            position: relative;
+            height: 140px;
+            overflow: hidden;
+            border: 1px solid #478764;
+            border-radius: 16px;
+            background: radial-gradient(ellipse at center, #1d473033, transparent 75%), #0e1913;
+        }
+        .gas-particles span {
+            position: absolute;
+            width: 9px;
+            height: 9px;
+            border: 1px solid #a3f5c880;
+            border-radius: 50%;
+            background: #6cc69450;
+            box-shadow: 0 0 9px #74ffb31f;
+            transform: rotate(-25deg);
+        }
+        .gas-particles span::after {
+            content: "";
+            position: absolute;
+            left: 8px;
+            top: -1px;
+            width: 9px;
+            height: 9px;
+            border: 1px solid #a3f5c880;
+            border-radius: 50%;
+            background: #6cc69450;
+        }
+        .gas-particles span:nth-child(1) { left: 12%; top: 25%; }
+        .gas-particles span:nth-child(2) { left: 36%; top: 58%; transform: rotate(35deg); }
+        .gas-particles span:nth-child(3) { left: 62%; top: 20%; transform: rotate(70deg); }
+        .gas-particles span:nth-child(4) { left: 80%; top: 67%; }
+        .gas-particles span:nth-child(5) { left: 15%; top: 77%; transform: rotate(60deg); }
+        .gas-particles span:nth-child(6) { left: 51%; top: 82%; }
+        .gas-illustration figcaption { margin-top: 10px; color: #bee5d0; font-size: 13px; line-height: 1.5; }
+        .quick-facts-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: fact; }
+        .quick-facts-list li { display: flex; align-items: baseline; gap: 12px; font-size: 15px; line-height: 1.6; color: #e8fff2; counter-increment: fact; }
+        .quick-facts-list li::before { content: counter(fact, decimal-leading-zero); flex-shrink: 0; color: #b5fad4; font-size: 13px; font-weight: 600; }
+        @media (max-width: 900px) { .additional-panels { grid-template-columns: minmax(0, 1fr); } }
+        .editor-toolbar { position: relative; display: flex; align-items: center; flex-shrink: 0; margin-left: auto; font: 13px system-ui, sans-serif; }
+        .editor-toolbar > .editor-button { min-height: 36px; white-space: nowrap; }
+        .editor-toolbar .editor-indicator { position: absolute; top: calc(100% + 8px); right: 0; z-index: 3; width: max-content; max-width: min(300px, calc(100vw - 64px)); font-size: 12px; line-height: 1.5; }
+        .editor-toolbar .editor-indicator:not(:empty) { padding: 8px 12px; border: 1px solid #478764; border-radius: 9px; background: #0c2115; }
+        .editor-button { padding: 7px 12px; border: 1px solid #478764; border-radius: 9px; background: #19422b; color: #e8fff2; font: inherit; cursor: pointer; transition: background-color 140ms, border-color 140ms; }
+        .editor-button:hover { background: #215036; border-color: #6be3a1; }
+        .editor-button:focus-visible, .text-editor textarea:focus-visible { outline: 2px solid #a9ffd0; outline-offset: 3px; }
+        .editor-button[aria-pressed="true"] { background: #296c47; border-color: #6be3a1; }
+        .editor-indicator { color: #b5fad4; }
+        .section-edit-button { display: none; flex-shrink: 0; margin-left: 10px; vertical-align: middle; font: 12px system-ui, sans-serif; }
+        body.edit-mode .section-edit-button { display: inline-block; }
+        .text-editor { box-sizing: border-box; width: min(560px, calc(100% - 32px)); max-height: 90vh; padding: 24px; border: 1px solid #478764; border-radius: 20px; background: #0c2115; color: #e8fff2; font: 15px system-ui, sans-serif; box-shadow: 0 0 24px #40ff9614; }
+        .text-editor::backdrop { background: #000b; }
+        .text-editor h2 { margin: 0 0 16px; font-size: 20px; }
+        .text-editor label { display: block; margin-bottom: 10px; color: #b5fad4; }
+        .text-editor textarea { box-sizing: border-box; width: 100%; min-height: 150px; resize: vertical; padding: 12px; border: 1px solid #478764; border-radius: 10px; background: #0b1610; color: #e8fff2; font: inherit; line-height: 1.6; }
+        .editor-help, .editor-error { font-size: 13px; line-height: 1.5; color: #bee5d0; }
+        .editor-error { color: #b5ffd6; }
+        .editor-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+        .uses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+            gap: 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .use-card {
+            min-width: 0;
+            padding: 20px;
+            border: 1px solid #478764;
+            border-radius: 16px;
+            background-color: #19422b;
+            transition: border-color 140ms ease, background-color 140ms ease;
+        }
+        .use-card:hover { border-color: #6be3a1; background-color: #215036; }
+        .use-icon {
+            display: grid;
+            place-items: center;
+            width: 40px;
+            height: 40px;
+            margin-bottom: 14px;
+            border: 1px solid #478764;
+            border-radius: 12px;
+            background: #123220;
+            color: #b5fad4;
+            box-shadow: 0 0 12px #40ff960d;
+        }
+        .use-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+        .use-card h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.5; }
+        .use-card p { margin: 0; color: #bee5d0; font-size: 14px; line-height: 1.6; }
+        .occurrence-details { display: grid; gap: 18px; margin: 0; }
+        .occurrence-details dt { margin-bottom: 5px; color: #b5fad4; font-size: 14px; font-weight: 600; }
+        .occurrence-details dd { margin: 0; color: #e8fff2; font-size: 15px; line-height: 1.6; }
+        .space-illustration { margin: 24px 0 0; }
+        .space-scene {
+            height: 120px;
+            border: 1px solid #478764;
+            border-radius: 16px;
+            background:
+                radial-gradient(circle at 14% 27%, #e8fff2 0 1px, transparent 2px),
+                radial-gradient(circle at 32% 70%, #b5fad4 0 1px, transparent 2px),
+                radial-gradient(circle at 51% 34%, #e8fff2 0 1.5px, #74ffb324 2px, transparent 9px),
+                radial-gradient(circle at 73% 73%, #e8fff2 0 1px, transparent 2px),
+                radial-gradient(circle at 88% 22%, #b5fad4 0 1px, transparent 2px),
+                radial-gradient(ellipse at center, #1a452d55, transparent 75%), #0c1610;
+        }
+        .space-illustration figcaption { margin-top: 10px; color: #bee5d0; font-size: 13px; line-height: 1.5; }
+        /* Navigation shell leaves the scientific panels independent. */
+        body { padding: 0; }
+        .dashboard-topbar {
+            display: flex; align-items: center; gap: 12px; min-height: 56px;
+            padding: 8px 16px; box-sizing: border-box;
+            border-bottom: 1px solid #3b805a; background: #0c2115;
+            font: 14px system-ui, sans-serif;
+        }
+        .lab-logo { display: flex; align-items: center; gap: 8px; color: #e8fff2; text-decoration: none; font-weight: 600; }
+        .nav-icon { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+        .nav-control { display: inline-grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; padding: 0; border: 1px solid #478764; border-radius: 9px; background: #19422b; color: #e8fff2; cursor: pointer; }
+        .nav-control:hover, .sidebar-link:hover { background: #215036; border-color: #6be3a1; }
+        .nav-control:focus-visible, .sidebar-link:focus-visible, .lab-logo:focus-visible, .dashboard-search input:focus-visible, .skip-dashboard:focus-visible { outline: 2px solid #a9ffd0; outline-offset: 3px; }
+        .dashboard-search { display: flex; align-items: center; gap: 8px; margin: 0; width: min(420px, 100%); min-width: 0; }
+        .dashboard-topbar > [data-sidebar-toggle] { margin-left: 0; }
+        .dashboard-search input { box-sizing: border-box; min-width: 0; width: 100%; height: 36px; padding: 8px 12px; border: 1px solid #478764; border-radius: 9px; background: #0b1610; color: #e8fff2; font: inherit; }
+        .dashboard-search input::placeholder { color: #9bc7af; }
+        .dashboard-shell { display: grid; grid-template-columns: 60px minmax(0, 1fr); transition: grid-template-columns 150ms ease; }
+        .dashboard-shell.sidebar-expanded { grid-template-columns: 204px minmax(0, 1fr); }
+        .dashboard-main { min-width: 0; padding: 20px; }
+        .dashboard-sidebar { min-width: 0; border-right: 1px solid #3b805a; background: #0e1c14; font: 13px system-ui, sans-serif; }
+        .sidebar-inner { position: sticky; top: 0; display: grid; gap: 6px; padding: 12px 8px; }
+        .sidebar-link { display: flex; align-items: center; gap: 12px; min-height: 38px; padding: 0 10px; border: 1px solid transparent; border-radius: 9px; color: #bee5d0; text-decoration: none; overflow: hidden; transition: background-color 150ms ease, border-color 150ms ease; }
+        .sidebar-label { visibility: hidden; opacity: 0; white-space: nowrap; transition: opacity 150ms ease; }
+        .sidebar-expanded .sidebar-label { visibility: visible; opacity: 1; }
+        .sidebar-inner > .nav-control { margin: 0 0 6px 3px; }
+        .skip-dashboard { position: absolute; left: 12px; top: -80px; z-index: 10; padding: 10px; background: #19422b; color: #e8fff2; }
+        .skip-dashboard:focus { top: 8px; }
+        .nav-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+        @media (max-width: 600px) {
+            .dashboard-topbar { gap: 8px; padding: 8px; }
+            .lab-wordmark { display: none; }
+            .dashboard-main { padding: 12px; }
+            .dashboard-shell.sidebar-expanded { grid-template-columns: 60px minmax(0, 1fr); }
+            .dashboard-sidebar { position: relative; z-index: 2; }
+            .sidebar-expanded .sidebar-inner { width: 187px; box-sizing: border-box; background: #0e1c14; border-right: 1px solid #3b805a; box-shadow: 8px 8px 18px #0005; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .dashboard-shell, .sidebar-label, .sidebar-link { transition: none; }
+        }
+        /* Size the scientific summary from the actual dashboard width. */
+        .dashboard-main { container-type: inline-size; }
+        .information-panels {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .information-panels > .atom-panel,
+        .information-panels > .properties-panel,
+        .information-panels > .isotopes-panel {
+            min-width: 0;
+            margin: 0;
+            padding: 16px;
+        }
+        .information-panels .atom-stage { width: min(100%, 240px); margin: 14px auto; }
+        .information-panels .atom-counts { gap: 6px; }
+        .information-panels .atom-counts li { padding: 6px 9px; font-size: 13px; }
+        .information-panels .atom-panel figcaption { margin-top: 12px; }
+        .information-panels .properties-panel h2,
+        .information-panels .isotopes-panel h2 { margin-bottom: 14px; }
+        .information-panels > .isotopes-panel {
+            box-sizing: border-box;
+            width: min(100%, 380px);
+            justify-self: start;
+        }
+        .information-panels > .properties-panel {
+            box-sizing: border-box;
+            width: min(100%, 380px);
+            justify-self: start;
+            padding: 12px;
+        }
+        .information-panels .properties-grid {
+            grid-template-columns: max-content minmax(0, 1fr);
+            gap: 0 14px;
+            border: 1px solid #478764;
+            border-radius: 10px;
+        }
+        .information-panels .property-card {
+            display: grid;
+            grid-column: 1 / -1;
+            grid-template-columns: subgrid;
+            align-items: baseline;
+            row-gap: 4px;
+            padding: 9px 10px;
+            border: 0;
+            border-bottom: 1px solid #47876455;
+            border-radius: 0;
+            background: #163223;
+            transition: background-color 140ms ease;
+        }
+        .information-panels .property-card:nth-child(even) { background: #1a3b29; }
+        .information-panels .property-card:last-child { border-bottom: 0; }
+        .information-panels .property-card:hover { background: #215036; }
+        .information-panels .property-card dt {
+            min-width: 0;
+            margin: 0;
+            color: #bee5d0;
+            font-size: 14px;
+            line-height: 22px;
+            overflow-wrap: anywhere;
+        }
+        .information-panels .property-card dd {
+            min-width: 0;
+            margin: 0;
+            color: #f0fff7;
+            font-size: 16px;
+            line-height: 22px;
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+        .information-panels .property-note {
+            display: inline;
+            margin: 0 0 0 5px;
+            color: #aad4bd;
+            font-size: 13px;
+            line-height: inherit;
+        }
+        .information-panels .property-note::before { content: "("; }
+        .information-panels .property-note::after { content: ")"; }
+        .information-panels .isotope-list { gap: 10px; }
+        .information-panels .isotope-card { padding: 12px; gap: 10px; }
+        .information-panels .isotope-notation { font-size: 28px; }
+        .information-panels .isotope-name { overflow-wrap: anywhere; }
+        @container (min-width: 740px) {
+            .information-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); }
+            .information-panels > .atom-panel { grid-column: 1; grid-row: 1; }
+            .information-panels > .properties-panel { grid-column: 2; grid-row: 1; }
+            .information-panels > .isotopes-panel { grid-column: 1; grid-row: 2; }
+        }
+        @container (min-width: 1180px) {
+            .information-panels { grid-template-columns: minmax(0, 1fr) 380px 380px; }
+            .information-panels > .atom-panel { grid-column: 1; grid-row: 1; }
+            .information-panels > .properties-panel { grid-column: 2; grid-row: 1; }
+            .information-panels > .isotopes-panel { grid-column: 3; grid-row: 1; }
+        }
+        @container (max-width: 340px) {
+            .information-panels .properties-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+        }
+
+        /* Compact lower information row, sized independently of the summary. */
+        .lower-information-panels {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+            align-items: start;
+            margin: 20px 0 28px;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .lower-information-panels > section { box-sizing: border-box; min-width: 0; margin: 0; padding: 12px; overflow-wrap: anywhere; }
+        .lower-information-panels h2 { margin-bottom: 12px; }
+        .lower-information-panels .appearance-details { gap: 0; }
+        .lower-information-panels .appearance-item {
+            display: grid;
+            grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+            align-items: baseline;
+            gap: 8px;
+            padding: 10px 0;
+            border: 0;
+            border-bottom: 1px solid #47876455;
+            border-radius: 0;
+            background: transparent;
+        }
+        .lower-information-panels .appearance-item:last-child { border-bottom: 0; }
+        .lower-information-panels .appearance-item:hover { background: #215036; }
+        .lower-information-panels .appearance-item dt { margin: 0; font-size: 14px; line-height: 1.5; }
+        .lower-information-panels .appearance-item dd { min-width: 0; font-size: 16px; line-height: 1.5; }
+        .lower-information-panels .occurrence-details { gap: 10px; }
+        .lower-information-panels .occurrence-details dt { margin-bottom: 3px; }
+        .lower-information-panels .occurrence-details dd { font-size: 14px; line-height: 1.5; }
+        .lower-information-panels .gas-illustration,
+        .lower-information-panels .space-illustration { margin-top: 12px; }
+        .lower-information-panels .gas-particles { height: 56px; }
+        .lower-information-panels .space-scene { height: 80px; }
+        .lower-information-panels > .isotopes-panel { padding: 10px; align-self: start; }
+        .lower-information-panels .isotope-list { gap: 6px; }
+        .lower-information-panels .isotope-card { box-sizing: border-box; padding: 8px 10px; gap: 10px; }
+        .lower-information-panels .isotope-card > span { min-width: 0; }
+        .lower-information-panels .isotope-notation { font-size: 28px; }
+        .lower-information-panels .isotope-name { overflow-wrap: anywhere; }
+        .lower-information-panels .isotope-mass,
+        .lower-information-panels .isotope-particles { margin-top: 3px; }
+        .lower-information-panels .isotope-badge { margin-top: 6px; }
+        .lower-information-panels .isotope-availability { margin-top: 12px; }
+        /* Match panel edges only while the panels share a row. */
+        @container (min-width: 740px) {
+            .information-panels > .atom-panel,
+            .information-panels > .properties-panel { align-self: stretch; }
+        }
+        @container (min-width: 900px) {
+            .lower-information-panels > .detail-panel { align-self: stretch; min-height: 460px; }
+            .lower-information-panels {
+                grid-template-columns: minmax(0, 28fr) minmax(0, 43fr) minmax(0, 29fr);
+            }
+        }
+        /* Animate only these illustrations; panel geometry stays unchanged. */
+        @property --gas-activity { syntax: "<number>"; inherits: false; initial-value: 0; }
+        @property --gas-x { syntax: "<length>"; inherits: false; initial-value: 0px; }
+        @property --gas-y { syntax: "<length>"; inherits: false; initial-value: 0px; }
+        .lower-information-panels .gas-particles span {
+            pointer-events: none;
+            /* Reserve room for both atoms, rotation, and the gentle drift. */
+            top: min(var(--rest-top), calc(100% - 18px));
+        }
+        .gas-particles span:nth-child(1) { --rest-top: 25%; --dx: 5px; --dy: 3px; --drift-time: 5.1s; --drift-delay: -1s; }
+        .gas-particles span:nth-child(2) { --rest-top: 58%; --dx: -6px; --dy: -3px; --drift-time: 6.3s; --drift-delay: -3s; }
+        .gas-particles span:nth-child(3) { --rest-top: 20%; --dx: -4px; --dy: 4px; --drift-time: 5.7s; --drift-delay: -2s; }
+        .gas-particles span:nth-child(4) { --rest-top: 67%; --dx: 5px; --dy: -3px; --drift-time: 6.8s; --drift-delay: -4s; }
+        .gas-particles span:nth-child(5) { --rest-top: 77%; --dx: 4px; --dy: -2px; --drift-time: 5.9s; --drift-delay: -1.5s; }
+        .gas-particles span:nth-child(6) { --rest-top: 82%; --dx: -5px; --dy: -3px; --drift-time: 7.1s; --drift-delay: -3.5s; }
+        .lower-information-panels .space-scene { position: relative; }
+        .space-star {
+            position: absolute;
+            width: 2px; height: 2px;
+            border-radius: 50%;
+            background: #e8fff2;
+            pointer-events: none;
+            opacity: 0;
+            box-shadow: 0 0 8px 2px #94ffc4a6;
+            transition: opacity 700ms ease;
+        }
+        .space-star:nth-child(1) { left: 14%; top: 27%; --pulse-time: 3.7s; --pulse-delay: -1.2s; }
+        .space-star:nth-child(2) { left: 32%; top: 70%; --pulse-time: 4.9s; --pulse-delay: -3.1s; }
+        .space-star:nth-child(3) { left: 51%; top: 34%; --pulse-time: 4.2s; --pulse-delay: -0.8s; }
+        .space-star:nth-child(4) { left: 73%; top: 73%; --pulse-time: 5.3s; --pulse-delay: -2.4s; }
+        .space-star:nth-child(5) { left: 88%; top: 22%; --pulse-time: 4.5s; --pulse-delay: -1.7s; }
+        @keyframes bromine-gas-drift {
+            0%, 100% { --gas-x: 0px; --gas-y: 0px; }
+            35% { --gas-x: var(--dx); --gas-y: var(--dy); }
+            70% { --gas-x: calc(var(--dx) * -0.6); --gas-y: calc(var(--dy) * 0.5); }
+        }
+        @keyframes bromine-star-pulse {
+            0%, 100% { transform: scale(0.8); filter: brightness(0.85); }
+            50% { transform: scale(1.35); filter: brightness(1.4); }
+        }
+        @keyframes bromine-star-twinkle {
+            0%, 65%, 100% { filter: brightness(0.9); }
+            75% { filter: brightness(1.65); }
+            85% { filter: brightness(1); }
+        }
+        @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+            .lower-information-panels .gas-particles span {
+                translate: calc(var(--gas-x) * var(--gas-activity)) calc(var(--gas-y) * var(--gas-activity));
+                transition: --gas-activity 800ms ease;
+                animation: bromine-gas-drift var(--drift-time) ease-in-out var(--drift-delay) infinite paused;
+            }
+            .lower-information-panels [aria-labelledby="appearance-title"]:hover .gas-particles span {
+                --gas-activity: 1;
+                animation-play-state: running;
+            }
+            .space-star {
+                animation: bromine-star-pulse var(--pulse-time) ease-in-out var(--pulse-delay) infinite paused;
+            }
+            .space-star:nth-child(2), .space-star:nth-child(5) {
+                animation-name: bromine-star-pulse, bromine-star-twinkle;
+                animation-duration: var(--pulse-time), 6.7s;
+            }
+            .lower-information-panels [aria-labelledby="occurrence-title"]:hover .space-star {
+                opacity: 0.85;
+                animation-play-state: running;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="navigation-buttons.css">
+    <link rel="stylesheet" href="learn-more.css">
+    <script src="learn-more.js" defer></script>
+    <link rel="stylesheet" href="bromine-theme.css">
+    <link rel="stylesheet" href="bromine-molecules.css">
+    <link rel="stylesheet" href="temperature.css">
+    <link rel="stylesheet" href="temperature-navigation.css">
+    <link rel="stylesheet" href="atomic-model.css">
+    <script src="data/phase-data.js" defer></script>
+    <script src="temperature.js" defer></script>
+    <link rel="stylesheet" href="animation-controls.css">
+    <script src="animation-controls.js" defer></script>
+</head>
+<body data-element-number="35" data-element-theme="bromine">
+    <a class="skip-dashboard" href="#bromine-dashboard">Skip to dashboard</a>
+    <header class="dashboard-topbar">
+        <a class="lab-logo" href="chem%20table.html" aria-label="Laboratory: return to the periodic table"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 3h6m-5 0v7L4 20q-1 1 1 1h14q2 0 1-1l-6-10V3M7 16h10"/></svg><span class="lab-wordmark">Laboratory</span></a>
+        <form class="dashboard-search" id="dashboard-search" role="search">
+            <label class="nav-sr-only" for="section-search">Search dashboard sections</label>
+            <input id="section-search" type="search" placeholder="Search sections…" list="dashboard-sections" autocomplete="off">
+            <datalist id="dashboard-sections"><option value="Bromine overview"></option><option value="Atomic model"></option><option value="Key Properties"></option><option value="Isotopes"></option><option value="Physical Appearance"></option><option value="Quick Facts"></option><option value="Common Uses"></option><option value="Occurrence"></option></datalist>
+            <button class="nav-control" type="submit" aria-label="Find dashboard section"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
+        </form>
+<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Temperature control">
+    <label for="temperature-slider">Temperature (≈1 atm)</label>
+    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
+    <output data-temperature-output for="temperature-slider">25°C</output>
+    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+</section>
+
+        <div class="editor-toolbar">
+            <button type="button" class="editor-button" id="edit-mode-toggle" aria-pressed="false">Edit Mode</button>
+            <span class="editor-indicator" id="edit-mode-status" role="status"></span>
+        </div>
+        <button class="nav-control" type="button" data-sidebar-toggle aria-controls="dashboard-sidebar" aria-expanded="false" aria-label="Expand navigation menu"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <span class="nav-sr-only" id="navigation-status" role="status"></span>
+    </header>
+    <div class="dashboard-shell" id="dashboard-shell">
+        <nav class="dashboard-sidebar" id="dashboard-sidebar" aria-label="Dashboard sections">
+            <div class="sidebar-inner">
+                <button class="nav-control" type="button" data-sidebar-toggle aria-controls="dashboard-sidebar" aria-expanded="false" aria-label="Expand navigation menu"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+                <a class="sidebar-link" href="chem%20table.html" aria-label="Back to Periodic Table" title="Back to Periodic Table"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span class="sidebar-label" aria-hidden="true">Periodic Table</span></a>
+                <a class="sidebar-link" href="#bromine-dashboard" aria-label="Bromine overview" title="Bromine overview"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><text x="2" y="17" fill="currentColor" stroke="none" font-size="14" font-family="system-ui" font-weight="600">Br</text></svg><span class="sidebar-label" aria-hidden="true">Bromine overview</span></a>
+                <a class="sidebar-link" href="#atom-title" aria-label="Atomic model" title="Atomic model"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-35 12 12)"/></svg><span class="sidebar-label" aria-hidden="true">Atomic model</span></a>
+                <a class="sidebar-link" href="#properties-title" aria-label="Key Properties" title="Key Properties"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span class="sidebar-label" aria-hidden="true">Key Properties</span></a>
+                <a class="sidebar-link" href="#isotopes-title" aria-label="Isotopes" title="Isotopes"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/></svg><span class="sidebar-label" aria-hidden="true">Isotopes</span></a>
+                <a class="sidebar-link" href="#appearance-title" aria-label="Physical Appearance" title="Physical Appearance"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span class="sidebar-label" aria-hidden="true">Physical Appearance</span></a>
+                <a class="sidebar-link" href="#facts-title" aria-label="Quick Facts" title="Quick Facts"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg><span class="sidebar-label" aria-hidden="true">Quick Facts</span></a>
+                <a class="sidebar-link" href="#uses-title" aria-label="Common Uses" title="Common Uses"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m13 2-9 12h7l-1 8L20 9h-8z"/></svg><span class="sidebar-label" aria-hidden="true">Common Uses</span></a>
+                <a class="sidebar-link" href="#occurrence-title" aria-label="Occurrence" title="Occurrence"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg><span class="sidebar-label" aria-hidden="true">Occurrence</span></a>
+            </div>
+        </nav>
+    <main class="dashboard-main" id="bromine-dashboard" tabindex="-1">
+        <header class="element-header">
+            <div class="element-tile" aria-label="Bromine: atomic number 35, symbol Br, approximate atomic mass 79.904 u">
+                <span class="tile-number">35</span>
+                <span class="tile-symbol">Br</span>
+                <span class="tile-name">Bromine</span>
+                <span class="tile-mass">79.904</span>
+            </div>
+            <div class="header-copy">
+                <h1>Bromine</h1>
+                <p class="header-description"><span data-edit-id="header-description" data-edit-label="Header description">A reddish-brown liquid halogen found naturally in bromide salts.</span></p>
+                <ul class="element-labels" aria-label="Element classification and position">
+                    <li>Halogen</li>
+                    <li>Group 17</li>
+                    <li>Period 4</li>
+                    <li>p-block</li>
+                    <li class="temperature-state-indicator" data-phase-indicator aria-live="polite">State at selected temperature</li>
+                </ul>
+            </div>
+        </header>
+        <div class="information-panels">
+        <figure class="atom-panel" aria-labelledby="atom-title" aria-describedby="atom-caption">
+            <h2 id="atom-title">Bromine-79</h2>
+            <div class="atom-stage unified-atom" role="img" aria-label="Neutral Bromine-79: 35 protons, 44 neutrons and 35 electrons. Simplified educational atomic model."><svg class="element-atom" data-atom-scale="1.44" viewBox="0 0 320 320" aria-hidden="true"><g class="model-scale" transform="translate(160 160) scale(1.44) translate(-160 -160)"><circle class="model-shell" cx="160" cy="160" r="58"/><circle class="model-shell" cx="160" cy="160" r="78.6667"/><circle class="model-shell" cx="160" cy="160" r="99.3333"/><circle class="model-shell" cx="160" cy="160" r="120"/><g class="model-nucleus" data-nucleus-hover="true"><circle class="nucleus-proton" cx="160.000" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="166.800" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="163.400" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="156.600" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="153.200" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="156.600" cy="154.111" r="2.62725"/><circle class="nucleus-proton" cx="163.400" cy="154.111" r="2.62725"/><circle class="nucleus-proton" cx="173.600" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="170.200" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="166.800" cy="171.778" r="2.62725"/><circle class="nucleus-proton" cx="160.000" cy="171.778" r="2.62725"/><circle class="nucleus-proton" cx="153.200" cy="171.778" r="2.62725"/><circle class="nucleus-proton" cx="149.800" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="146.400" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="149.800" cy="154.111" r="2.62725"/><circle class="nucleus-proton" cx="153.200" cy="148.222" r="2.62725"/><circle class="nucleus-proton" cx="160.000" cy="148.222" r="2.62725"/><circle class="nucleus-proton" cx="166.800" cy="148.222" r="2.62725"/><circle class="nucleus-proton" cx="170.200" cy="154.111" r="2.62725"/><circle class="nucleus-proton" cx="180.400" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="177.000" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="173.600" cy="171.778" r="2.62725"/><circle class="nucleus-proton" cx="170.200" cy="177.667" r="2.62725"/><circle class="nucleus-proton" cx="163.400" cy="177.667" r="2.62725"/><circle class="nucleus-proton" cx="156.600" cy="177.667" r="2.62725"/><circle class="nucleus-proton" cx="149.800" cy="177.667" r="2.62725"/><circle class="nucleus-proton" cx="146.400" cy="171.778" r="2.62725"/><circle class="nucleus-proton" cx="143.000" cy="165.889" r="2.62725"/><circle class="nucleus-proton" cx="139.600" cy="160.000" r="2.62725"/><circle class="nucleus-proton" cx="143.000" cy="154.111" r="2.62725"/><circle class="nucleus-proton" cx="146.400" cy="148.222" r="2.62725"/><circle class="nucleus-proton" cx="149.800" cy="142.333" r="2.62725"/><circle class="nucleus-proton" cx="156.600" cy="142.333" r="2.62725"/><circle class="nucleus-proton" cx="163.400" cy="142.333" r="2.62725"/><circle class="nucleus-proton" cx="170.200" cy="142.333" r="2.62725"/><circle class="nucleus-neutron" cx="173.600" cy="148.222" r="2.62725"/><circle class="nucleus-neutron" cx="177.000" cy="154.111" r="2.62725"/><circle class="nucleus-neutron" cx="187.200" cy="160.000" r="2.62725"/><circle class="nucleus-neutron" cx="183.800" cy="165.889" r="2.62725"/><circle class="nucleus-neutron" cx="180.400" cy="171.778" r="2.62725"/><circle class="nucleus-neutron" cx="177.000" cy="177.667" r="2.62725"/><circle class="nucleus-neutron" cx="173.600" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="166.800" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="160.000" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="153.200" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="146.400" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="143.000" cy="177.667" r="2.62725"/><circle class="nucleus-neutron" cx="139.600" cy="171.778" r="2.62725"/><circle class="nucleus-neutron" cx="136.200" cy="165.889" r="2.62725"/><circle class="nucleus-neutron" cx="132.800" cy="160.000" r="2.62725"/><circle class="nucleus-neutron" cx="136.200" cy="154.111" r="2.62725"/><circle class="nucleus-neutron" cx="139.600" cy="148.222" r="2.62725"/><circle class="nucleus-neutron" cx="143.000" cy="142.333" r="2.62725"/><circle class="nucleus-neutron" cx="146.400" cy="136.444" r="2.62725"/><circle class="nucleus-neutron" cx="153.200" cy="136.444" r="2.62725"/><circle class="nucleus-neutron" cx="160.000" cy="136.444" r="2.62725"/><circle class="nucleus-neutron" cx="166.800" cy="136.444" r="2.62725"/><circle class="nucleus-neutron" cx="173.600" cy="136.444" r="2.62725"/><circle class="nucleus-neutron" cx="177.000" cy="142.333" r="2.62725"/><circle class="nucleus-neutron" cx="180.400" cy="148.222" r="2.62725"/><circle class="nucleus-neutron" cx="183.800" cy="154.111" r="2.62725"/><circle class="nucleus-neutron" cx="194.000" cy="160.000" r="2.62725"/><circle class="nucleus-neutron" cx="190.600" cy="165.889" r="2.62725"/><circle class="nucleus-neutron" cx="187.200" cy="171.778" r="2.62725"/><circle class="nucleus-neutron" cx="183.800" cy="177.667" r="2.62725"/><circle class="nucleus-neutron" cx="180.400" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="177.000" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="170.200" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="163.400" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="156.600" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="149.800" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="143.000" cy="189.445" r="2.62725"/><circle class="nucleus-neutron" cx="139.600" cy="183.556" r="2.62725"/><circle class="nucleus-neutron" cx="136.200" cy="177.667" r="2.62725"/><circle class="nucleus-neutron" cx="132.800" cy="171.778" r="2.62725"/><circle class="nucleus-neutron" cx="129.400" cy="165.889" r="2.62725"/><circle class="nucleus-neutron" cx="126.000" cy="160.000" r="2.62725"/><circle class="nucleus-neutron" cx="129.400" cy="154.111" r="2.62725"/><circle class="nucleus-neutron" cx="132.800" cy="148.222" r="2.62725"/></g><g class="model-shell-electrons" data-shell="1" style="animation-duration:6s"><circle class="model-electron" cx="218.000" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="102.000" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/></g><g class="model-shell-electrons" data-shell="2" style="animation-duration:10s"><circle class="model-electron" cx="238.667" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="215.626" cy="215.626" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="160.000" cy="238.667" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="104.374" cy="215.626" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="81.333" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="104.374" cy="104.374" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="160.000" cy="81.333" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="215.626" cy="104.374" r="4.166666667" style="stroke-width:0.694444444"/></g><g class="model-shell-electrons" data-shell="3" style="animation-duration:14s"><circle class="model-electron" cx="259.333" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="253.343" cy="193.974" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="236.094" cy="223.850" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="209.667" cy="246.025" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="177.249" cy="257.824" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="142.751" cy="257.824" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="110.333" cy="246.025" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="83.906" cy="223.850" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="66.657" cy="193.974" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="60.667" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="66.657" cy="126.026" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="83.906" cy="96.150" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="110.333" cy="73.975" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="142.751" cy="62.176" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="177.249" cy="62.176" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="209.667" cy="73.975" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="236.094" cy="96.150" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="253.343" cy="126.026" r="4.166666667" style="stroke-width:0.694444444"/></g><g class="model-shell-electrons" data-shell="4" style="animation-duration:18s"><circle class="model-electron" cx="280.000" cy="160.000" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="234.819" cy="253.820" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="133.297" cy="276.991" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="51.884" cy="212.066" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="51.884" cy="107.934" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="133.297" cy="43.009" r="4.166666667" style="stroke-width:0.694444444"/><circle class="model-electron" cx="234.819" cy="66.180" r="4.166666667" style="stroke-width:0.694444444"/></g></g></svg></div>
+            <ul class="atom-counts" aria-label="Particle counts">
+                <li>35 Protons</li>
+                <li>44 Neutrons</li>
+                <li>35 Electrons</li>
+            </ul>
+            <figcaption id="atom-caption"><span data-edit-id="atomic-caption" data-edit-label="Atomic model description">Simplified educational model of neutral Bromine-79: 35 protons, 44 neutrons, and 35 electrons arranged 2, 8, 18, 7. Shells are schematic, not quantum orbitals; particle sizes and spacing are not to scale.</span></figcaption>
+        </figure>
+        <section class="properties-panel" aria-labelledby="properties-title">
+            <h2 id="properties-title">Key Properties</h2>
+            <dl class="properties-grid">
+                <div class="property-card" data-learn-more="bromine-atomic-number" data-learn-more-href="bromine-explanation.html?topic=bromine-atomic-number" data-learn-more-title="Atomic Number">
+                    <dt>Atomic Number</dt>
+                    <dd>35</dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-standard-atomic-weight" data-learn-more-href="bromine-explanation.html?topic=bromine-standard-atomic-weight" data-learn-more-title="Standard Atomic Weight">
+                    <dt>Standard Atomic Weight</dt>
+                    <dd>79.904<span class="property-note">Approximate</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-atomic-radius" data-learn-more-href="bromine-explanation.html?topic=bromine-atomic-radius" data-learn-more-title="Atomic Radius">
+                    <dt>Atomic Radius</dt>
+                    <dd>185 pm<span class="property-note">Non-bonded</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-melting-point" data-learn-more-href="bromine-explanation.html?topic=bromine-melting-point" data-learn-more-title="Melting Point">
+                    <dt>Melting Point</dt>
+                    <dd>266 K<span class="property-note">−7.2°C</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-boiling-point" data-learn-more-href="bromine-explanation.html?topic=bromine-boiling-point" data-learn-more-title="Boiling Point">
+                    <dt>Boiling Point</dt>
+                    <dd>332 K<span class="property-note">58.8°C</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-density" data-learn-more-href="bromine-explanation.html?topic=bromine-density" data-learn-more-title="Density">
+                    <dt>Density</dt>
+                    <dd>3.1028 g/cm³<span class="property-note">Room temperature</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-electronegativity" data-learn-more-href="bromine-explanation.html?topic=bromine-electronegativity" data-learn-more-title="Electronegativity">
+                    <dt>Electronegativity</dt>
+                    <dd>2.96<span class="property-note">Pauling scale</span></dd>
+                </div>
+                <div class="property-card" data-learn-more="bromine-electron-configuration" data-learn-more-href="bromine-explanation.html?topic=bromine-electron-configuration" data-learn-more-title="Electron Configuration">
+                    <dt>Electron Configuration</dt>
+                    <dd>[Ar] 3d¹⁰ 4s² 4p⁵</dd>
+                </div>
+            </dl>
+        </section>
+        
+        </div>
+        <div class="lower-information-panels">
+            <section class="detail-panel" aria-labelledby="appearance-title">
+                <h2 id="appearance-title">Physical Appearance</h2>
+                <dl class="appearance-details">
+                    <div class="appearance-item" data-learn-more="bromine-physical-state" data-learn-more-href="bromine-explanation.html?topic=bromine-physical-state" data-learn-more-title="Physical state"><dt>Physical state</dt><dd><span data-edit-id="physical-state" data-edit-label="Physical state">Liquid at 25°C and 1 atm</span></dd></div>
+                    <div class="appearance-item" data-learn-more="bromine-color" data-learn-more-href="bromine-explanation.html?topic=bromine-color" data-learn-more-title="Color"><dt>Color</dt><dd><span data-edit-id="physical-color" data-edit-label="Color">Reddish-brown</span></dd></div>
+                    <div class="appearance-item" data-learn-more="bromine-odor" data-learn-more-href="bromine-explanation.html?topic=bromine-odor" data-learn-more-title="Odor"><dt>Odor</dt><dd><span data-edit-id="physical-odor" data-edit-label="Odor">Sharp and irritating</span></dd></div>
+                    <div class="appearance-item" data-learn-more="bromine-appearance" data-learn-more-href="bromine-explanation.html?topic=bromine-appearance" data-learn-more-title="Appearance"><dt>Appearance</dt><dd><span data-edit-id="physical-appearance" data-edit-label="Appearance">Volatile liquid that releases reddish-brown vapor.</span></dd></div>
+                </dl>
+                <figure class="gas-illustration">
+                    <div class="phase-illustration br2-model" data-phase="liquid" role="img" aria-label="Schematic liquid bromine at 25°C and 1 atmosphere: 12 closely spaced Br2 molecules, each a pair of reddish-brown spheres, moving gently past one another.">
+                        <div class="br2-liquid-field" aria-hidden="true">
+                            <span class="br2-molecule" style="--x: 8%; --y: 32%; --angle: -18deg; --dx: 10px; --dy: 2px; --rate: 0.86; --delay: 0.00s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 24%; --y: 32%; --angle: 12deg; --dx: -9px; --dy: -3px; --rate: 1.12; --delay: -1.37s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 40%; --y: 32%; --angle: -8deg; --dx: 12px; --dy: 2px; --rate: 0.97; --delay: -2.74s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 56%; --y: 32%; --angle: 22deg; --dx: -11px; --dy: -2px; --rate: 1.26; --delay: -4.11s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 72%; --y: 32%; --angle: -15deg; --dx: 8px; --dy: 3px; --rate: 1.04; --delay: -5.48s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 88%; --y: 32%; --angle: 7deg; --dx: -10px; --dy: -2px; --rate: 1.17; --delay: -6.85s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 11%; --y: 68%; --angle: 16deg; --dx: -12px; --dy: -2px; --rate: 1.22; --delay: -8.22s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 27%; --y: 68%; --angle: -20deg; --dx: 11px; --dy: 3px; --rate: 0.91; --delay: -9.59s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 43%; --y: 68%; --angle: 9deg; --dx: -8px; --dy: -3px; --rate: 1.09; --delay: -10.96s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 59%; --y: 68%; --angle: -12deg; --dx: 10px; --dy: 2px; --rate: 0.82; --delay: -12.33s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 75%; --y: 68%; --angle: 19deg; --dx: -11px; --dy: -2px; --rate: 1.3; --delay: -13.70s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                            <span class="br2-molecule" style="--x: 91%; --y: 68%; --angle: -5deg; --dx: 9px; --dy: 3px; --rate: 1.01; --delay: -15.07s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
+                        </div>
+                    </div>
+                    <figcaption><span data-edit-id="gas-caption" data-edit-label="Liquid molecular illustration description">Br₂ molecules at 25°C and 1 atm. Particle sizes and motion are illustrative, not to scale; green denotes the liquid-state UI theme.</span></figcaption>
+                </figure>
+            </section>
+            <section class="detail-panel" aria-labelledby="occurrence-title">
+                <h2 id="occurrence-title">Occurrence</h2>
+                <dl class="occurrence-details">
+                    <div data-learn-more="bromine-brines" data-learn-more-href="bromine-explanation.html?topic=bromine-brines" data-learn-more-title="Brines">
+                        <dt><span data-edit-id="occurrence-universe-title" data-edit-label="Seawater label">Brines</span></dt>
+                        <dd><span data-edit-id="occurrence-universe-description" data-edit-label="Brines occurrence">Concentrated underground brines are important natural sources of bromide.</span></dd>
+                    </div>
+                    <div data-learn-more="bromine-seawater" data-learn-more-href="bromine-explanation.html?topic=bromine-seawater" data-learn-more-title="Seawater">
+                        <dt><span data-edit-id="occurrence-stars-title" data-edit-label="Seawater label">Seawater</span></dt>
+                        <dd><span data-edit-id="occurrence-stars-description" data-edit-label="Seawater occurrence">Seawater contains dissolved bromide ions.</span></dd>
+                    </div>
+                    <div data-learn-more="bromine-salt-lakes" data-learn-more-href="bromine-explanation.html?topic=bromine-salt-lakes" data-learn-more-title="Salt Lakes">
+                        <dt><span data-edit-id="occurrence-earth-title" data-edit-label="Salt Lakes label">Salt Lakes</span></dt>
+                        <dd><span data-edit-id="occurrence-earth-description" data-edit-label="Salt Lakes occurrence">Evaporitic salt lakes can concentrate bromide in their saline waters.</span></dd>
+                    </div>
+                    <div data-learn-more="bromine-chemical-form" data-learn-more-href="bromine-explanation.html?topic=bromine-chemical-form" data-learn-more-title="Chemical Form">
+                        <dt><span data-edit-id="occurrence-atmosphere-title" data-edit-label="Chemical Form label">Chemical Form</span></dt>
+                        <dd><span data-edit-id="occurrence-atmosphere-description" data-edit-label="Chemical Form occurrence">Bromine commonly occurs naturally as bromide in salts and waters, rather than free Br₂.</span></dd>
+                    </div>
+                </dl>
+                <figure class="space-illustration">
+                    <div class="occurrence-sources">
+                        <figure class="occurrence-source" tabindex="0" aria-label="Brines: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Brines</figcaption></figure>
+                        <figure class="occurrence-source" tabindex="0" aria-label="Seawater: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Seawater</figcaption></figure>
+                        <figure class="occurrence-source" tabindex="0" aria-label="Salt Lakes: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Salt Lakes</figcaption></figure>
+                    </div>
+                    <figcaption><span data-edit-id="occurrence-illustration-caption" data-edit-label="Natural source illustration caption">Natural source illustration slots; Bromine-specific images will be added during the visual design pass.</span></figcaption>
+                </figure>
+            </section>
+            <section class="isotopes-panel" aria-labelledby="isotopes-title">
+            <h2 id="isotopes-title">Isotopes</h2>
+            <ul class="isotope-list">
+                <li><a class="isotope-card" href="isotope.html?element=35&amp;mass=79" aria-describedby="isotope-availability"><span class="isotope-notation" aria-hidden="true">⁷⁹Br</span><span><span class="isotope-name">Bromine-79</span><span class="isotope-mass">≈ 78.918338 u</span><span class="isotope-particles">35 protons · 44 neutrons</span><span class="isotope-badge">Stable</span></span><span class="isotope-arrow" aria-hidden="true">→</span></a></li>
+                <li><a class="isotope-card" href="isotope.html?element=35&amp;mass=81" aria-describedby="isotope-availability"><span class="isotope-notation" aria-hidden="true">⁸¹Br</span><span><span class="isotope-name">Bromine-81</span><span class="isotope-mass">≈ 80.916290 u</span><span class="isotope-particles">35 protons · 46 neutrons</span><span class="isotope-badge">Stable</span></span><span class="isotope-arrow" aria-hidden="true">→</span></a></li>
+            </ul>
+            <p class="isotope-availability" id="isotope-availability"><a class="navigation-button" href="bromine-isotopes.html">View All Isotopes →</a></p>
+        </section>
+        </div>
+        <div class="additional-panels">
+            
+            <section class="detail-panel" aria-labelledby="facts-title">
+                <h2 id="facts-title">Quick Facts</h2>
+                <p><span data-edit-id="overview" data-edit-label="Bromine overview">Bromine is element 35, a halogen. Elemental bromine consists of Br₂ molecules and is liquid at 25°C and 1 atm.</span></p>
+                <ol class="quick-facts-list" role="list">
+                    <li><span data-edit-id="quick-fact-1" data-edit-label="Quick fact 1">Bromine is a nonmetal that is liquid at room temperature.</span></li>
+                    <li><span data-edit-id="quick-fact-2" data-edit-label="Quick fact 2">It belongs to Group 17, the halogens.</span></li>
+                    <li><span data-edit-id="quick-fact-3" data-edit-label="Quick fact 3">A neutral bromine atom has 35 electrons.</span></li>
+                    <li><span data-edit-id="quick-fact-4" data-edit-label="Quick fact 4">Elemental bromine forms Br₂ molecules.</span></li>
+                    <li><span data-edit-id="quick-fact-5" data-edit-label="Quick fact 5">Bromine-79 and Bromine-81 are stable isotopes.</span></li>
+                </ol>
+            </section>
+            <section class="detail-panel" aria-labelledby="uses-title">
+                <h2 id="uses-title">Common Uses</h2>
+                <ul class="uses-grid" role="list">
+                    <li class="use-card" data-learn-more="bromine-flame-retardants" data-learn-more-href="bromine-explanation.html?topic=bromine-flame-retardants" data-learn-more-title="Flame Retardants">
+                        <div class="use-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3C15 8 19 10 19 15a7 7 0 0 1-14 0c0-3 2-6 4-8-1 4 1 5 3 6 2-3 1-6 0-10z"/></svg></div>
+                        <h3><span data-edit-id="use-energy-title" data-edit-label="Flame Retardants title">Flame Retardants</span></h3>
+                        <p><span data-edit-id="use-energy-description" data-edit-label="Flame Retardants description">Some bromine-containing compounds help materials resist burning; some have raised environmental concerns.</span></p>
+                    </li>
+                    <li class="use-card" data-learn-more="bromine-film-photography" data-learn-more-href="bromine-explanation.html?topic=bromine-film-photography" data-learn-more-title="Film Photography">
+                        <div class="use-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m10-14v14M3 9h4m-4 6h4m10-6h4m-4 6h4"/></svg></div>
+                        <h3><span data-edit-id="use-industry-title" data-edit-label="Film Photography title">Film Photography</span></h3>
+                        <p><span data-edit-id="use-industry-description" data-edit-label="Film Photography description">Light-sensitive silver bromide is used in photographic film.</span></p>
+                    </li>
+                    <li class="use-card" data-learn-more="bromine-drilling-fluids" data-learn-more-href="bromine-explanation.html?topic=bromine-drilling-fluids" data-learn-more-title="Drilling Fluids">
+                        <div class="use-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3C9 8 5 11 5 15a7 7 0 0 0 14 0c0-4-4-7-7-12zM8 15a4 4 0 0 0 4 4"/></svg></div>
+                        <h3><span data-edit-id="use-space-title" data-edit-label="Drilling Fluids title">Drilling Fluids</span></h3>
+                        <p><span data-edit-id="use-space-description" data-edit-label="Drilling Fluids description">Dense solutions of bromide salts (compounds containing bromine) are used in some oil and gas well fluids.</span></p>
+                    </li>
+                    <li class="use-card" data-learn-more="bromine-chemical-manufacturing" data-learn-more-href="bromine-explanation.html?topic=bromine-chemical-manufacturing" data-learn-more-title="Chemical Manufacturing">
+                        <div class="use-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M9 3h6m-5 0v7L4 20q-1 1 1 1h14q2 0 1-1l-6-10V3M7 16h10"/></svg></div>
+                        <h3><span data-edit-id="use-research-title" data-edit-label="Chemical Manufacturing title">Chemical Manufacturing</span></h3>
+                        <p><span data-edit-id="use-research-description" data-edit-label="Chemical Manufacturing description">Bromine compounds are used in steps that make medicines and other chemicals.</span></p>
+                    </li>
+                </ul>
+            </section>
+            
+        </div>
+        <p class="bromine-sources">Sources: <a href="https://periodic-table.rsc.org/element/35/bromine">RSC properties</a>, <a href="https://physics.nist.gov/PhysRefData/Handbook/Tables/brominetable1.htm">NIST atomic data</a>, <a href="https://www.ciaaw.org/bromine.htm">CIAAW isotope data</a>, and <a href="https://www.usgs.gov/centers/national-minerals-information-center/bromine-statistics-and-information">USGS occurrence</a>. Atomic weight varies with isotopic composition; 79.904 is rounded.</p>
+        <p><a class="navigation-button" href="chem%20table.html">← Back to Periodic Table</a></p>
+    </main>
+    </div>
+    <dialog class="text-editor" id="text-editor" aria-labelledby="text-editor-title" aria-describedby="editor-help">
+        <form id="text-editor-form">
+            <h2 id="text-editor-title">Edit text</h2>
+            <label for="editor-value" id="editor-field-label">Text</label>
+            <textarea id="editor-value" maxlength="10000" required></textarea>
+            <p class="editor-help" id="editor-help">Plain text only. Saved in this browser’s localStorage; the HTML file is not changed.</p>
+            <p class="editor-error" id="editor-error" role="alert"></p>
+            <div class="editor-actions">
+                <button class="editor-button" type="button" id="editor-cancel">Cancel</button>
+                <button class="editor-button" type="submit">Save</button>
+            </div>
+        </form>
+    </dialog>
+    <script>
+        (() => {
+            const storagePrefix = 'bromine-page:editor:v1:';
+            const toggle = document.getElementById('edit-mode-toggle');
+            const status = document.getElementById('edit-mode-status');
+            const dialog = document.getElementById('text-editor');
+            const input = document.getElementById('editor-value');
+            const error = document.getElementById('editor-error');
+            let activeTarget = null;
+            let storageUnavailable = false;
+
+            document.querySelectorAll('[data-edit-id]').forEach(target => {
+                try {
+                    const saved = localStorage.getItem(storagePrefix + target.dataset.editId);
+                    if (saved !== null) target.textContent = saved;
+                } catch {
+                    storageUnavailable = true;
+                }
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.className = 'editor-button section-edit-button';
+                button.textContent = 'Edit';
+                button.setAttribute('aria-label', 'Edit ' + target.dataset.editLabel);
+                button.setAttribute('aria-haspopup', 'dialog');
+                button.addEventListener('click', () => {
+                    activeTarget = target;
+                    input.value = target.textContent;
+                    document.getElementById('editor-field-label').textContent = target.dataset.editLabel;
+                    error.textContent = '';
+                    dialog.showModal();
+                    input.focus();
+                });
+                target.after(button);
+            });
+
+            toggle.addEventListener('click', () => {
+                const enabled = document.body.classList.toggle('edit-mode');
+                toggle.setAttribute('aria-pressed', String(enabled));
+                status.textContent = enabled
+                    ? 'Editing active · Changes stay in this browser.' + (storageUnavailable ? ' Browser storage is unavailable; saving may fail.' : '')
+                    : '';
+            });
+            document.getElementById('editor-cancel').addEventListener('click', () => dialog.close());
+            dialog.addEventListener('close', () => { activeTarget = null; });
+            document.getElementById('text-editor-form').addEventListener('submit', event => {
+                event.preventDefault();
+                if (!activeTarget) return;
+                if (!input.value.trim()) {
+                    error.textContent = 'Enter some text before saving.';
+                    input.focus();
+                    return;
+                }
+                try {
+                    localStorage.setItem(storagePrefix + activeTarget.dataset.editId, input.value);
+                } catch {
+                    error.textContent = 'Could not save to browser storage. Check browser storage settings or space, then try again. Your draft is still here.';
+                    return;
+                }
+                activeTarget.textContent = input.value;
+                dialog.close();
+                status.textContent = 'Editing active · Saved in this browser.';
+            });
+        })();
+    </script>
+    <script>
+        (() => {
+            const shell = document.getElementById('dashboard-shell');
+            const toggles = document.querySelectorAll('[data-sidebar-toggle]');
+            function setExpanded(expanded) {
+                shell.classList.toggle('sidebar-expanded', expanded);
+                toggles.forEach(button => {
+                    button.setAttribute('aria-expanded', String(expanded));
+                    button.setAttribute('aria-label', expanded ? 'Collapse navigation menu' : 'Expand navigation menu');
+                });
+            }
+            toggles.forEach(button => button.addEventListener('click', () => {
+                setExpanded(!shell.classList.contains('sidebar-expanded'));
+            }));
+            document.getElementById('dashboard-sidebar').addEventListener('keydown', event => {
+                if (event.key === 'Escape') {
+                    setExpanded(false);
+                    toggles[0].focus();
+                }
+            });
+            const links = [...document.querySelectorAll('.sidebar-link[href^="#"]')];
+            function visit(link) {
+                const target = document.getElementById(link.hash.slice(1));
+                if (!target) return;
+                if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: 'start' });
+                if (window.matchMedia('(max-width: 600px)').matches) setExpanded(false);
+            }
+            links.forEach(link => link.addEventListener('click', event => {
+                event.preventDefault();
+                visit(link);
+            }));
+            document.getElementById('dashboard-search').addEventListener('submit', event => {
+                event.preventDefault();
+                const query = document.getElementById('section-search').value.trim().toLowerCase();
+                const link = query && links.find(item => item.getAttribute('aria-label').toLowerCase().includes(query));
+                const status = document.getElementById('navigation-status');
+                if (link) {
+                    visit(link);
+                    status.textContent = 'Showing ' + link.getAttribute('aria-label') + '.';
+                } else {
+                    status.textContent = query ? 'No matching section. Try Key Properties, Isotopes, or Common Uses.' : 'Enter a section name to search.';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

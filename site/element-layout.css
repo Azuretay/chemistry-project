@@ -1,0 +1,651 @@
+/* Shared reference layout extracted unchanged from hydrogen.html. */
+body {
+    background-color: #121212;
+    color: white;
+    margin: 0;
+    padding: 24px;
+}
+h1 { margin-top: 0; }
+p { line-height: 1.5; }
+a { color: #a9cfff; }
+.element-header {
+    display: flex;
+    align-items: center;
+    gap: clamp(24px, 5vw, 64px);
+    padding: clamp(24px, 5vw, 56px);
+    margin-bottom: 28px;
+    border: 1px solid #803b3b;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at top right, #641f2538 0%, transparent 65%),
+        linear-gradient(135deg, #32121680, #210c1066);
+    box-shadow: 0 0 24px #ff404014, inset 0 1px 0 #ff898914;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.element-tile {
+    flex: 0 0 180px;
+    box-sizing: border-box;
+    padding: 18px 22px;
+    border: 1px solid #e36b6b;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #6c292e, #3f141b);
+    box-shadow: 0 0 24px #ff404026, inset 0 0 20px #ff66660d;
+    color: #ffe8e8;
+}
+.tile-number {
+    display: block;
+    color: #fab5b5;
+    font-size: 16px;
+}
+.tile-symbol {
+    display: block;
+    text-align: center;
+    font-size: 88px;
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -4px;
+}
+.tile-name, .tile-mass { display: block; text-align: center; }
+.tile-name { margin-top: 6px; font-size: 16px; font-weight: 500; }
+.tile-mass { margin-top: 8px; color: #fab5b5; font-size: 14px; }
+.header-copy { min-width: 0; }
+.element-header h1 {
+    margin: 0;
+    color: #fff0f0;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 650;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    overflow-wrap: anywhere;
+}
+.header-description {
+    margin: 16px 0 24px;
+    color: #e5bebe;
+    font-size: 18px;
+}
+.element-labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.element-labels li {
+    padding: 7px 13px;
+    border: 1px solid #874747;
+    border-radius: 999px;
+    background-color: #481c22;
+    color: #ffc5c5;
+    font-size: 13px;
+    font-weight: 500;
+}
+@media (max-width: 600px) {
+    body { padding: 16px; }
+    h1 { font-size: 26px; }
+    .element-header { flex-direction: column; align-items: flex-start; }
+    .element-tile { flex-basis: auto; width: 180px; max-width: 100%; }
+}
+.atom-panel {
+    margin: 0 0 28px;
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid #803b3b;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at top right, #641f25 0%, transparent 65%),
+        linear-gradient(135deg, #321216, #210c10);
+    box-shadow: inset 0 1px 0 #ff9d9d0d;
+    color: #fff0f0;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.atom-panel h2 { margin: 0; font-size: 20px; font-weight: 600; }
+.atom-stage {
+    position: relative;
+    width: min(100%, 320px);
+    aspect-ratio: 1;
+    margin: 20px auto;
+}
+.atom-orbit, .atom-electron-track {
+    position: absolute;
+    inset: 12%;
+    border-radius: 50%;
+}
+.atom-orbit { border: 1px solid #ff747440; }
+.atom-proton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 18%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 32% 28%, #ffb5b5, #e84d4d 45%, #771727);
+    box-shadow: 0 0 22px #f54d4d4d;
+    color: #fff5f5;
+    font-size: clamp(20px, 4vw, 30px);
+    font-weight: 500;
+}
+.atom-electron-track {
+    /* Rotate the track around the nucleus, carrying the electron with it. */
+    transform-origin: 50% 50%;
+}
+@keyframes atom-orbit-turn {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .atom-electron-track {
+        animation: atom-orbit-turn 6s linear infinite;
+        animation-play-state: running;
+    }
+    .atom-panel:hover .atom-electron-track { animation-play-state: paused; }
+}
+.atom-electron {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%, -50%);
+    width: 6%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ffe5e5, #ff7979 45%, #b43242);
+    box-shadow: 0 0 12px #ff707080;
+}
+.atom-counts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.atom-counts li {
+    padding: 8px 14px;
+    border: 1px solid #874747;
+    border-radius: 999px;
+    background: linear-gradient(145deg, #6c292e, #3f141b);
+    color: #ffe8e8;
+    font-size: 14px;
+}
+.atom-panel figcaption { margin-top: 18px; color: #e5bebe; font-size: 13px; line-height: 1.5; }
+.properties-panel {
+    margin-bottom: 28px;
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid #803b3b;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at top right, #641f25 0%, transparent 65%),
+        linear-gradient(135deg, #321216, #210c10);
+    color: #fff0f0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.properties-panel h2 {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.properties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 14px;
+    margin: 0;
+}
+.property-card {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #874747;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #6c292e, #3f141b);
+}
+.property-card:hover {
+    border-color: #e36b6b;
+    background: linear-gradient(145deg, #6c292e, #481c22);
+}
+.property-card dt {
+    margin-bottom: 10px;
+    color: #fab5b5;
+    font-size: 13px;
+    line-height: 1.4;
+}
+.property-card dd {
+    margin: 0;
+    color: #ffe8e8;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+.property-note {
+    display: block;
+    margin-top: 6px;
+    color: #e5bebe;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.information-panels { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr); gap: 28px; align-items: start; }
+.isotopes-panel {
+    min-width: 0; margin-bottom: 28px; padding: clamp(20px, 4vw, 36px);
+    border: 1px solid #803b3b; border-radius: 24px;
+    background: radial-gradient(ellipse at top right, #641f25 0%, transparent 65%), linear-gradient(135deg, #321216, #210c10);
+    color: #fff0f0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.isotopes-panel h2 { margin: 0 0 20px; font-size: 20px; font-weight: 600; }
+.isotope-list { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.isotope-card {
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 14px;
+    width: 100%; padding: 18px; border: 1px solid #874747; border-radius: 16px;
+    background-color: #42191f; color: #ffe8e8; font: inherit; text-align: left; cursor: pointer;
+    transition: border-color 140ms ease, background-color 140ms ease;
+}
+.isotope-card:hover, .isotope-card:focus-visible { border-color: #e36b6b; background-color: #502129; }
+.isotope-card:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.isotope-notation { font-size: 32px; font-weight: 600; }
+.isotope-name { display: block; font-size: 15px; font-weight: 600; line-height: 1.4; }
+.isotope-mass, .isotope-particles { display: block; margin-top: 5px; color: #e5bebe; font-size: 13px; line-height: 1.5; }
+.isotope-badge { display: inline-block; margin-top: 10px; padding: 4px 9px; border: 1px solid #426ca5; border-radius: 999px; background-color: #182f50; color: #b8d8ff; font-size: 12px; font-weight: 500; }
+.isotope-badge.radioactive { border-color: #8053aa; background-color: #39234f; color: #e0baff; }
+.isotope-arrow { color: #fab5b5; font-size: 22px; }
+.isotope-availability { margin: 16px 0 0; color: #e5bebe; font-size: 13px; line-height: 1.5; }
+@media (max-width: 900px) { .information-panels { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+.additional-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin: 28px 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.detail-panel {
+    min-width: 0;
+    padding: clamp(20px, 4vw, 36px);
+    border: 1px solid #803b3b;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at top right, #641f25 0%, transparent 65%),
+        linear-gradient(135deg, #321216, #210c10);
+    box-shadow: inset 0 1px 0 #ff9d9d0d;
+    color: #fff0f0;
+}
+.detail-panel h2 { margin: 0 0 20px; font-size: 20px; font-weight: 600; }
+.appearance-details { display: grid; gap: 12px; margin: 0; }
+.appearance-item, .quick-facts-list li {
+    padding: 16px 18px;
+    border: 1px solid #874747;
+    border-radius: 16px;
+    background: #42191f;
+    transition: border-color 140ms ease, background-color 140ms ease;
+}
+.appearance-item:hover, .quick-facts-list li:hover { border-color: #e36b6b; background-color: #502129; }
+.appearance-item dt { margin-bottom: 5px; color: #fab5b5; font-size: 13px; }
+.appearance-item dd { margin: 0; color: #ffe8e8; font-size: 15px; line-height: 1.6; }
+.gas-illustration { margin: 20px 0 0; }
+.gas-particles {
+    position: relative;
+    height: 140px;
+    overflow: hidden;
+    border: 1px solid #874747;
+    border-radius: 16px;
+    background: radial-gradient(ellipse at center, #471d2433, transparent 75%), #190e12;
+}
+.gas-particles span {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border: 1px solid #f5a3a380;
+    border-radius: 50%;
+    background: #c66c6c50;
+    box-shadow: 0 0 9px #ff74741f;
+    transform: rotate(-25deg);
+}
+.gas-particles span::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: -1px;
+    width: 9px;
+    height: 9px;
+    border: 1px solid #f5a3a380;
+    border-radius: 50%;
+    background: #c66c6c50;
+}
+.gas-particles span:nth-child(1) { left: 12%; top: 25%; }
+.gas-particles span:nth-child(2) { left: 36%; top: 58%; transform: rotate(35deg); }
+.gas-particles span:nth-child(3) { left: 62%; top: 20%; transform: rotate(70deg); }
+.gas-particles span:nth-child(4) { left: 80%; top: 67%; }
+.gas-particles span:nth-child(5) { left: 15%; top: 77%; transform: rotate(60deg); }
+.gas-particles span:nth-child(6) { left: 51%; top: 82%; }
+.gas-illustration figcaption { margin-top: 10px; color: #e5bebe; font-size: 13px; line-height: 1.5; }
+.quick-facts-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: fact; }
+.quick-facts-list li { display: flex; align-items: baseline; gap: 12px; font-size: 15px; line-height: 1.6; color: #ffe8e8; counter-increment: fact; }
+.quick-facts-list li::before { content: counter(fact, decimal-leading-zero); flex-shrink: 0; color: #fab5b5; font-size: 13px; font-weight: 600; }
+@media (max-width: 900px) { .additional-panels { grid-template-columns: minmax(0, 1fr); } }
+.editor-toolbar { position: relative; display: flex; align-items: center; flex-shrink: 0; margin-left: auto; font: 13px system-ui, sans-serif; }
+.editor-toolbar > .editor-button { min-height: 36px; white-space: nowrap; }
+.editor-toolbar .editor-indicator { position: absolute; top: calc(100% + 8px); right: 0; z-index: 3; width: max-content; max-width: min(300px, calc(100vw - 64px)); font-size: 12px; line-height: 1.5; }
+.editor-toolbar .editor-indicator:not(:empty) { padding: 8px 12px; border: 1px solid #874747; border-radius: 9px; background: #210c10; }
+.editor-button { padding: 7px 12px; border: 1px solid #874747; border-radius: 9px; background: #42191f; color: #ffe8e8; font: inherit; cursor: pointer; transition: background-color 140ms, border-color 140ms; }
+.editor-button:hover { background: #502129; border-color: #e36b6b; }
+.editor-button:focus-visible, .text-editor textarea:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.editor-button[aria-pressed="true"] { background: #6c292e; border-color: #e36b6b; }
+.editor-indicator { color: #fab5b5; }
+.section-edit-button { display: none; flex-shrink: 0; margin-left: 10px; vertical-align: middle; font: 12px system-ui, sans-serif; }
+body.edit-mode .section-edit-button { display: inline-block; }
+.text-editor { box-sizing: border-box; width: min(560px, calc(100% - 32px)); max-height: 90vh; padding: 24px; border: 1px solid #874747; border-radius: 20px; background: #210c10; color: #ffe8e8; font: 15px system-ui, sans-serif; box-shadow: 0 0 24px #ff404014; }
+.text-editor::backdrop { background: #000b; }
+.text-editor h2 { margin: 0 0 16px; font-size: 20px; }
+.text-editor label { display: block; margin-bottom: 10px; color: #fab5b5; }
+.text-editor textarea { box-sizing: border-box; width: 100%; min-height: 150px; resize: vertical; padding: 12px; border: 1px solid #874747; border-radius: 10px; background: #160b0e; color: #ffe8e8; font: inherit; line-height: 1.6; }
+.editor-help, .editor-error { font-size: 13px; line-height: 1.5; color: #e5bebe; }
+.editor-error { color: #ffb5b5; }
+.editor-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+.uses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.use-card {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #874747;
+    border-radius: 16px;
+    background-color: #42191f;
+    transition: border-color 140ms ease, background-color 140ms ease;
+}
+.use-card:hover { border-color: #e36b6b; background-color: #502129; }
+.use-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 14px;
+    border: 1px solid #874747;
+    border-radius: 12px;
+    background: #321216;
+    color: #fab5b5;
+    box-shadow: 0 0 12px #ff40400d;
+}
+.use-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.use-card h3 { margin: 0 0 10px; font-size: 16px; font-weight: 600; line-height: 1.5; }
+.use-card p { margin: 0; color: #e5bebe; font-size: 14px; line-height: 1.6; }
+.occurrence-details { display: grid; gap: 18px; margin: 0; }
+.occurrence-details dt { margin-bottom: 5px; color: #fab5b5; font-size: 14px; font-weight: 600; }
+.occurrence-details dd { margin: 0; color: #ffe8e8; font-size: 15px; line-height: 1.6; }
+.space-illustration { margin: 24px 0 0; }
+.space-scene {
+    height: 120px;
+    border: 1px solid #874747;
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 14% 27%, #ffe8e8 0 1px, transparent 2px),
+        radial-gradient(circle at 32% 70%, #fab5b5 0 1px, transparent 2px),
+        radial-gradient(circle at 51% 34%, #ffe8e8 0 1.5px, #ff747424 2px, transparent 9px),
+        radial-gradient(circle at 73% 73%, #ffe8e8 0 1px, transparent 2px),
+        radial-gradient(circle at 88% 22%, #fab5b5 0 1px, transparent 2px),
+        radial-gradient(ellipse at center, #451a2455, transparent 75%), #160c10;
+}
+.space-illustration figcaption { margin-top: 10px; color: #e5bebe; font-size: 13px; line-height: 1.5; }
+/* Navigation shell leaves the scientific panels independent. */
+body { padding: 0; }
+.dashboard-topbar {
+    display: flex; align-items: center; gap: 12px; min-height: 56px;
+    padding: 8px 16px; box-sizing: border-box;
+    border-bottom: 1px solid #803b3b; background: #210c10;
+    font: 14px system-ui, sans-serif;
+}
+.lab-logo { display: flex; align-items: center; gap: 8px; color: #ffe8e8; text-decoration: none; font-weight: 600; }
+.nav-icon { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nav-control { display: inline-grid; place-items: center; width: 36px; height: 36px; flex-shrink: 0; padding: 0; border: 1px solid #874747; border-radius: 9px; background: #42191f; color: #ffe8e8; cursor: pointer; }
+.nav-control:hover, .sidebar-link:hover { background: #502129; border-color: #e36b6b; }
+.nav-control:focus-visible, .sidebar-link:focus-visible, .lab-logo:focus-visible, .dashboard-search input:focus-visible, .skip-dashboard:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.dashboard-search { display: flex; align-items: center; gap: 8px; margin: 0; width: min(420px, 100%); min-width: 0; }
+.dashboard-topbar > [data-sidebar-toggle] { margin-left: 0; }
+.dashboard-search input { box-sizing: border-box; min-width: 0; width: 100%; height: 36px; padding: 8px 12px; border: 1px solid #874747; border-radius: 9px; background: #160b0e; color: #ffe8e8; font: inherit; }
+.dashboard-search input::placeholder { color: #c79b9b; }
+.dashboard-shell { display: grid; grid-template-columns: 60px minmax(0, 1fr); transition: grid-template-columns 150ms ease; }
+.dashboard-shell.sidebar-expanded { grid-template-columns: 204px minmax(0, 1fr); }
+.dashboard-main { min-width: 0; padding: 20px; }
+.dashboard-sidebar { min-width: 0; border-right: 1px solid #803b3b; background: #1c0e12; font: 13px system-ui, sans-serif; }
+.sidebar-inner { position: sticky; top: 0; display: grid; gap: 6px; padding: 12px 8px; }
+.sidebar-link { display: flex; align-items: center; gap: 12px; min-height: 38px; padding: 0 10px; border: 1px solid transparent; border-radius: 9px; color: #e5bebe; text-decoration: none; overflow: hidden; transition: background-color 150ms ease, border-color 150ms ease; }
+.sidebar-label { visibility: hidden; opacity: 0; white-space: nowrap; transition: opacity 150ms ease; }
+.sidebar-expanded .sidebar-label { visibility: visible; opacity: 1; }
+.sidebar-inner > .nav-control { margin: 0 0 6px 3px; }
+.skip-dashboard { position: absolute; left: 12px; top: -80px; z-index: 10; padding: 10px; background: #42191f; color: #ffe8e8; }
+.skip-dashboard:focus { top: 8px; }
+.nav-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 600px) {
+    .dashboard-topbar { gap: 8px; padding: 8px; }
+    .lab-wordmark { display: none; }
+    .dashboard-main { padding: 12px; }
+    .dashboard-shell.sidebar-expanded { grid-template-columns: 60px minmax(0, 1fr); }
+    .dashboard-sidebar { position: relative; z-index: 2; }
+    .sidebar-expanded .sidebar-inner { width: 187px; box-sizing: border-box; background: #1c0e12; border-right: 1px solid #803b3b; box-shadow: 8px 8px 18px #0005; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-shell, .sidebar-label, .sidebar-link { transition: none; }
+}
+/* Size the scientific summary from the actual dashboard width. */
+.dashboard-main { container-type: inline-size; }
+.information-panels {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+.information-panels > .atom-panel,
+.information-panels > .properties-panel,
+.information-panels > .isotopes-panel {
+    min-width: 0;
+    margin: 0;
+    padding: 16px;
+}
+.information-panels .atom-stage { width: min(100%, 240px); margin: 14px auto; }
+.information-panels .atom-counts { gap: 6px; }
+.information-panels .atom-counts li { padding: 6px 9px; font-size: 13px; }
+.information-panels .atom-panel figcaption { margin-top: 12px; }
+.information-panels .properties-panel h2,
+.information-panels .isotopes-panel h2 { margin-bottom: 14px; }
+.information-panels > .isotopes-panel {
+    box-sizing: border-box;
+    width: min(100%, 380px);
+    justify-self: start;
+}
+.information-panels > .properties-panel {
+    box-sizing: border-box;
+    width: min(100%, 380px);
+    justify-self: start;
+    padding: 12px;
+}
+.information-panels .properties-grid {
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0 14px;
+    border: 1px solid #874747;
+    border-radius: 10px;
+}
+.information-panels .property-card {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: baseline;
+    row-gap: 4px;
+    padding: 9px 10px;
+    border: 0;
+    border-bottom: 1px solid #87474755;
+    border-radius: 0;
+    background: #32161b;
+    transition: background-color 140ms ease;
+}
+.information-panels .property-card:nth-child(even) { background: #3b1a20; }
+.information-panels .property-card:last-child { border-bottom: 0; }
+.information-panels .property-card:hover { background: #502129; }
+.information-panels .property-card dt {
+    min-width: 0;
+    margin: 0;
+    color: #e5bebe;
+    font-size: 14px;
+    line-height: 22px;
+    overflow-wrap: anywhere;
+}
+.information-panels .property-card dd {
+    min-width: 0;
+    margin: 0;
+    color: #fff0f0;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+.information-panels .property-note {
+    display: inline;
+    margin: 0 0 0 5px;
+    color: #d4aaaa;
+    font-size: 13px;
+    line-height: inherit;
+}
+.information-panels .property-note::before { content: "("; }
+.information-panels .property-note::after { content: ")"; }
+.information-panels .isotope-list { gap: 10px; }
+.information-panels .isotope-card { padding: 12px; gap: 10px; }
+.information-panels .isotope-notation { font-size: 28px; }
+.information-panels .isotope-name { overflow-wrap: anywhere; }
+@container (min-width: 740px) {
+    .information-panels { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); }
+    .information-panels > .atom-panel { grid-column: 1; grid-row: 1; }
+    .information-panels > .properties-panel { grid-column: 2; grid-row: 1; }
+    .information-panels > .isotopes-panel { grid-column: 1; grid-row: 2; }
+}
+@container (min-width: 1180px) {
+    .information-panels { grid-template-columns: minmax(0, 1fr) 380px 380px; }
+    .information-panels > .atom-panel { grid-column: 1; grid-row: 1; }
+    .information-panels > .properties-panel { grid-column: 2; grid-row: 1; }
+    .information-panels > .isotopes-panel { grid-column: 3; grid-row: 1; }
+}
+@container (max-width: 340px) {
+    .information-panels .properties-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* Compact lower information row, sized independently of the summary. */
+.lower-information-panels {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+    margin: 20px 0 28px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.lower-information-panels > section { box-sizing: border-box; min-width: 0; margin: 0; padding: 12px; overflow-wrap: anywhere; }
+.lower-information-panels h2 { margin-bottom: 12px; }
+.lower-information-panels .appearance-details { gap: 0; }
+.lower-information-panels .appearance-item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 0;
+    border: 0;
+    border-bottom: 1px solid #87474755;
+    border-radius: 0;
+    background: transparent;
+}
+.lower-information-panels .appearance-item:last-child { border-bottom: 0; }
+.lower-information-panels .appearance-item:hover { background: #502129; }
+.lower-information-panels .appearance-item dt { margin: 0; font-size: 14px; line-height: 1.5; }
+.lower-information-panels .appearance-item dd { min-width: 0; font-size: 16px; line-height: 1.5; }
+.lower-information-panels .occurrence-details { gap: 10px; }
+.lower-information-panels .occurrence-details dt { margin-bottom: 3px; }
+.lower-information-panels .occurrence-details dd { font-size: 14px; line-height: 1.5; }
+.lower-information-panels .gas-illustration,
+.lower-information-panels .space-illustration { margin-top: 12px; }
+.lower-information-panels .gas-particles { height: 56px; }
+.lower-information-panels .space-scene { height: 80px; }
+.lower-information-panels > .isotopes-panel { padding: 10px; align-self: start; }
+.lower-information-panels .isotope-list { gap: 6px; }
+.lower-information-panels .isotope-card { box-sizing: border-box; padding: 8px 10px; gap: 10px; }
+.lower-information-panels .isotope-card > span { min-width: 0; }
+.lower-information-panels .isotope-notation { font-size: 28px; }
+.lower-information-panels .isotope-name { overflow-wrap: anywhere; }
+.lower-information-panels .isotope-mass,
+.lower-information-panels .isotope-particles { margin-top: 3px; }
+.lower-information-panels .isotope-badge { margin-top: 6px; }
+.lower-information-panels .isotope-availability { margin-top: 12px; }
+/* Match panel edges only while the panels share a row. */
+@container (min-width: 740px) {
+    .information-panels > .atom-panel,
+    .information-panels > .properties-panel { align-self: stretch; }
+}
+@container (min-width: 900px) {
+    .lower-information-panels > .detail-panel { align-self: stretch; min-height: 460px; }
+    .lower-information-panels {
+        grid-template-columns: minmax(0, 28fr) minmax(0, 43fr) minmax(0, 29fr);
+    }
+}
+/* Animate only these illustrations; panel geometry stays unchanged. */
+@property --gas-activity { syntax: "<number>"; inherits: false; initial-value: 0; }
+@property --gas-x { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --gas-y { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.lower-information-panels .gas-particles span {
+    pointer-events: none;
+    /* Reserve room for both atoms, rotation, and the gentle drift. */
+    top: min(var(--rest-top), calc(100% - 18px));
+}
+.gas-particles span:nth-child(1) { --rest-top: 25%; --dx: 5px; --dy: 3px; --drift-time: 5.1s; --drift-delay: -1s; }
+.gas-particles span:nth-child(2) { --rest-top: 58%; --dx: -6px; --dy: -3px; --drift-time: 6.3s; --drift-delay: -3s; }
+.gas-particles span:nth-child(3) { --rest-top: 20%; --dx: -4px; --dy: 4px; --drift-time: 5.7s; --drift-delay: -2s; }
+.gas-particles span:nth-child(4) { --rest-top: 67%; --dx: 5px; --dy: -3px; --drift-time: 6.8s; --drift-delay: -4s; }
+.gas-particles span:nth-child(5) { --rest-top: 77%; --dx: 4px; --dy: -2px; --drift-time: 5.9s; --drift-delay: -1.5s; }
+.gas-particles span:nth-child(6) { --rest-top: 82%; --dx: -5px; --dy: -3px; --drift-time: 7.1s; --drift-delay: -3.5s; }
+.lower-information-panels .space-scene { position: relative; }
+.space-star {
+    position: absolute;
+    width: 2px; height: 2px;
+    border-radius: 50%;
+    background: #ffe8e8;
+    pointer-events: none;
+    opacity: 0;
+    box-shadow: 0 0 8px 2px #ff9494a6;
+    transition: opacity 700ms ease;
+}
+.space-star:nth-child(1) { left: 14%; top: 27%; --pulse-time: 3.7s; --pulse-delay: -1.2s; }
+.space-star:nth-child(2) { left: 32%; top: 70%; --pulse-time: 4.9s; --pulse-delay: -3.1s; }
+.space-star:nth-child(3) { left: 51%; top: 34%; --pulse-time: 4.2s; --pulse-delay: -0.8s; }
+.space-star:nth-child(4) { left: 73%; top: 73%; --pulse-time: 5.3s; --pulse-delay: -2.4s; }
+.space-star:nth-child(5) { left: 88%; top: 22%; --pulse-time: 4.5s; --pulse-delay: -1.7s; }
+@keyframes hydrogen-gas-drift {
+    0%, 100% { --gas-x: 0px; --gas-y: 0px; }
+    35% { --gas-x: var(--dx); --gas-y: var(--dy); }
+    70% { --gas-x: calc(var(--dx) * -0.6); --gas-y: calc(var(--dy) * 0.5); }
+}
+@keyframes hydrogen-star-pulse {
+    0%, 100% { transform: scale(0.8); filter: brightness(0.85); }
+    50% { transform: scale(1.35); filter: brightness(1.4); }
+}
+@keyframes hydrogen-star-twinkle {
+    0%, 65%, 100% { filter: brightness(0.9); }
+    75% { filter: brightness(1.65); }
+    85% { filter: brightness(1); }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .lower-information-panels .gas-particles span {
+        translate: calc(var(--gas-x) * var(--gas-activity)) calc(var(--gas-y) * var(--gas-activity));
+        transition: --gas-activity 800ms ease;
+        animation: hydrogen-gas-drift var(--drift-time) ease-in-out var(--drift-delay) infinite paused;
+    }
+    .lower-information-panels [aria-labelledby="appearance-title"]:hover .gas-particles span {
+        --gas-activity: 1;
+        animation-play-state: running;
+    }
+    .space-star {
+        animation: hydrogen-star-pulse var(--pulse-time) ease-in-out var(--pulse-delay) infinite paused;
+    }
+    .space-star:nth-child(2), .space-star:nth-child(5) {
+        animation-name: hydrogen-star-pulse, hydrogen-star-twinkle;
+        animation-duration: var(--pulse-time), 6.7s;
+    }
+    .lower-information-panels [aria-labelledby="occurrence-title"]:hover .space-star {
+        opacity: 0.85;
+        animation-play-state: running;
+    }
+}

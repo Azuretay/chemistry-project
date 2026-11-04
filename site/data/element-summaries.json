@@ -1,0 +1,695 @@
+{
+  "reviewed": "2026-11-01",
+  "elements": {
+    "2": {
+      "appearance": "Transparent, odorless and chemically unreactive gas.",
+      "occurrence": "Present in stars; terrestrial supplies are recovered from helium-bearing natural gas.",
+      "uses": "Cryogenic cooling, protective atmospheres and balloons.",
+      "source": "https://periodic-table.rsc.org/element/2"
+    },
+    "4": {
+      "appearance": "Lightweight metal with a pale silver surface.",
+      "occurrence": "Beryl and bertrandite are important source minerals.",
+      "uses": "Copper alloys, aerospace structures and X-ray windows.",
+      "source": "https://periodic-table.rsc.org/element/4"
+    },
+    "5": {
+      "appearance": "Amorphous material is dark and powdery.",
+      "occurrence": "Borate deposits include borax and colemanite.",
+      "uses": "Borosilicate glass, borate products and neutron absorption by boron-10.",
+      "source": "https://periodic-table.rsc.org/element/5"
+    },
+    "6": {
+      "appearance": "Appearance depends on allotrope: transparent diamond, dark graphite and other forms.",
+      "occurrence": "Found in graphite and diamond deposits, carbonates and organic compounds.",
+      "uses": "Graphite electrodes, diamond cutting tools and carbon-based materials.",
+      "source": "https://periodic-table.rsc.org/element/6"
+    },
+    "7": {
+      "appearance": "Transparent gas without an odor.",
+      "occurrence": "About 78% of air by volume; also present in biological compounds.",
+      "uses": "Ammonia manufacture, protective atmospheres and cryogenic refrigeration.",
+      "source": "https://periodic-table.rsc.org/element/7"
+    },
+    "8": {
+      "appearance": "Transparent gas without an odor.",
+      "occurrence": "About 21% of air by volume; abundant in water and crustal minerals.",
+      "uses": "Steel production, chemical manufacture and metal cutting.",
+      "source": "https://periodic-table.rsc.org/element/8"
+    },
+    "9": {
+      "appearance": "Pale greenish-yellow gas with extreme chemical reactivity.",
+      "occurrence": "Fluoride minerals include fluorite and cryolite.",
+      "uses": "Fluorine chemistry, including production of uranium hexafluoride.",
+      "source": "https://periodic-table.rsc.org/element/9"
+    },
+    "10": {
+      "appearance": "Transparent, odorless noble gas.",
+      "occurrence": "A trace constituent of air, separated by distilling liquefied air.",
+      "uses": "Illuminated signs and discharge lamps.",
+      "source": "https://periodic-table.rsc.org/element/10"
+    },
+    "11": {
+      "appearance": "Freshly cut metal is soft and rapidly tarnishes.",
+      "occurrence": "Occurs as compounds, including sodium chloride in seawater and salt deposits.",
+      "uses": "Chemical reagents and heat-transfer applications; sodium salts have many uses.",
+      "source": "https://periodic-table.rsc.org/element/11"
+    },
+    "12": {
+      "appearance": "Pale silver metal that burns with intense white light.",
+      "occurrence": "Magnesite, dolomite and seawater provide magnesium compounds.",
+      "uses": "Lightweight alloys and bright-burning pyrotechnic compositions.",
+      "source": "https://periodic-table.rsc.org/element/12"
+    },
+    "13": {
+      "appearance": "Light, malleable metal with a pale silver surface.",
+      "occurrence": "Bauxite is the principal commercial source.",
+      "uses": "Packaging, structural alloys and aircraft components.",
+      "source": "https://periodic-table.rsc.org/element/13"
+    },
+    "14": {
+      "appearance": "Purified material has a gray-blue metallic luster.",
+      "occurrence": "Common in silica and silicate minerals, including quartz.",
+      "uses": "Semiconductors, solar cells and metal alloys.",
+      "source": "https://periodic-table.rsc.org/element/14"
+    },
+    "15": {
+      "appearance": "Different allotropes include white and red phosphorus.",
+      "occurrence": "Occurs in phosphate minerals, especially apatite-bearing phosphate rock.",
+      "uses": "Phosphate products; red phosphorus is used on matchbox striking surfaces.",
+      "source": "https://periodic-table.rsc.org/element/15"
+    },
+    "16": {
+      "appearance": "Common forms are yellow, crystalline or powdery.",
+      "occurrence": "Found near volcanoes and combined in sulfide and sulfate minerals.",
+      "uses": "Sulfuric acid manufacture and rubber vulcanization.",
+      "source": "https://periodic-table.rsc.org/element/16"
+    },
+    "17": {
+      "appearance": "Dense green-yellow gas with a strong irritating odor.",
+      "occurrence": "Chloride in seawater and halite deposits is a major source.",
+      "uses": "Water disinfection and manufacture of chlorinated chemicals.",
+      "source": "https://periodic-table.rsc.org/element/17"
+    },
+    "18": {
+      "appearance": "Transparent and odorless noble gas.",
+      "occurrence": "Recovered from air; naturally replenished by potassium-40 decay.",
+      "uses": "Protective atmospheres for welding and reactive-metal processing.",
+      "source": "https://periodic-table.rsc.org/element/18"
+    },
+    "19": {
+      "appearance": "Fresh metal is soft and silver-colored, but tarnishes rapidly.",
+      "occurrence": "Potassium compounds occur in mineral deposits, including chloride salts.",
+      "uses": "Potassium compounds are major fertilizer ingredients.",
+      "source": "https://periodic-table.rsc.org/element/19"
+    },
+    "20": {
+      "appearance": "Soft, pale silver metal that reacts with water.",
+      "occurrence": "Occurs in limestone, gypsum, fluorite and apatite.",
+      "uses": "Reducing agent in metallurgy and an alloy constituent.",
+      "source": "https://periodic-table.rsc.org/element/20"
+    },
+    "21": {
+      "appearance": "Silver-colored metal that oxidizes readily.",
+      "occurrence": "Dispersed through many minerals; thortveitite is a concentrated source.",
+      "uses": "Research and lightweight aluminum alloys.",
+      "source": "https://periodic-table.rsc.org/element/21"
+    },
+    "22": {
+      "appearance": "Strong metal with a lustrous surface.",
+      "occurrence": "Ilmenite and rutile are important ores.",
+      "uses": "Strong lightweight alloys and titanium dioxide pigments.",
+      "source": "https://periodic-table.rsc.org/element/22"
+    },
+    "23": {
+      "appearance": "Silver-colored metal resistant to corrosion.",
+      "occurrence": "Sources include vanadinite, carnotite and patronite.",
+      "uses": "Steel strengthening and specialized alloys.",
+      "source": "https://periodic-table.rsc.org/element/23"
+    },
+    "24": {
+      "appearance": "Hard metal with a bluish silver appearance.",
+      "occurrence": "Chromite is the main source ore.",
+      "uses": "Stainless steel, other alloys and chromium plating.",
+      "source": "https://periodic-table.rsc.org/element/24"
+    },
+    "25": {
+      "appearance": "Silver-colored metal that is hard and brittle.",
+      "occurrence": "Pyrolusite and rhodochrosite are common source minerals.",
+      "uses": "Steelmaking and other metallurgical alloys.",
+      "source": "https://periodic-table.rsc.org/element/25"
+    },
+    "26": {
+      "appearance": "Lustrous gray metal that corrodes in moist air.",
+      "occurrence": "Hematite and magnetite are important iron ores.",
+      "uses": "Steel production, construction and machinery.",
+      "source": "https://periodic-table.rsc.org/element/26"
+    },
+    "27": {
+      "appearance": "Magnetic metal with a silver-blue luster.",
+      "occurrence": "Occurs in cobaltite and other minerals, often recovered during nickel processing.",
+      "uses": "Permanent magnets, heat-resistant alloys and cobalt compounds for pigments.",
+      "source": "https://periodic-table.rsc.org/element/27"
+    },
+    "28": {
+      "appearance": "Silver-colored metal with good corrosion resistance.",
+      "occurrence": "Nickel-bearing sulfides such as pentlandite are major ores.",
+      "uses": "Stainless steel, protective plating and rechargeable batteries.",
+      "source": "https://periodic-table.rsc.org/element/28"
+    },
+    "29": {
+      "appearance": "Ductile metal with a distinctive reddish metallic surface.",
+      "occurrence": "Occurs as native copper and in minerals including chalcopyrite and bornite.",
+      "uses": "Electrical wiring, motors, plumbing and heat exchangers.",
+      "source": "https://periodic-table.rsc.org/element/29"
+    },
+    "30": {
+      "appearance": "Pale silver metal that develops a surface tarnish.",
+      "occurrence": "Sphalerite is a principal source; zinc also occurs in silicate ores.",
+      "uses": "Galvanizing steel and making alloys such as brass.",
+      "source": "https://periodic-table.rsc.org/element/30"
+    },
+    "31": {
+      "appearance": "Soft metal with a pale silver appearance.",
+      "occurrence": "Recovered from other mineral processing, including zinc refining.",
+      "uses": "Gallium compounds are used in semiconductor devices.",
+      "source": "https://periodic-table.rsc.org/element/31"
+    },
+    "32": {
+      "appearance": "Brittle material with a silver-colored metallic surface.",
+      "occurrence": "Associated with zinc ores; germanite and argyrodite are germanium minerals.",
+      "uses": "Semiconductor and optical applications.",
+      "source": "https://periodic-table.rsc.org/element/32"
+    },
+    "33": {
+      "appearance": "Gray arsenic has a brittle, lustrous metallic surface.",
+      "occurrence": "Arsenopyrite is a common ore; realgar and orpiment are other sources.",
+      "uses": "Specialized semiconductor materials and controlled chemical applications.",
+      "source": "https://periodic-table.rsc.org/element/33"
+    },
+    "34": {
+      "appearance": "Forms include gray metallic-looking material and red powder.",
+      "occurrence": "Often recovered from residues of electrolytic copper refining.",
+      "uses": "Glass additives and specialized electronic applications.",
+      "source": "https://periodic-table.rsc.org/element/34"
+    },
+    "36": {
+      "appearance": "Transparent and odorless noble gas.",
+      "occurrence": "A trace constituent of air, recovered by liquefaction and distillation.",
+      "uses": "Specialized lighting and photographic flash lamps.",
+      "source": "https://periodic-table.rsc.org/element/36"
+    },
+    "37": {
+      "appearance": "Soft metal that reacts strongly with air and water.",
+      "occurrence": "Occurs in lepidolite, pollucite and potassium-bearing deposits.",
+      "uses": "Research, photocells and specialized vacuum applications.",
+      "source": "https://periodic-table.rsc.org/element/37"
+    },
+    "38": {
+      "appearance": "Soft silver-colored metal, reactive toward water and air.",
+      "occurrence": "Celestite and strontianite are its principal minerals.",
+      "uses": "Strontium compounds color fireworks red and are used in ferrite magnets.",
+      "source": "https://periodic-table.rsc.org/element/38"
+    },
+    "39": {
+      "appearance": "Soft metal with a silver-colored surface.",
+      "occurrence": "Xenotime, monazite and bastnaesite contain yttrium.",
+      "uses": "Alloy additives and yttrium-containing materials.",
+      "source": "https://periodic-table.rsc.org/element/39"
+    },
+    "40": {
+      "appearance": "Hard silver-colored metal with strong corrosion resistance.",
+      "occurrence": "Zircon and baddeleyite are principal source minerals.",
+      "uses": "Nuclear-reactor components, including fuel cladding.",
+      "source": "https://periodic-table.rsc.org/element/40"
+    },
+    "41": {
+      "appearance": "Silver-colored metal protected by a surface oxide.",
+      "occurrence": "Columbite-bearing ores often contain both niobium and tantalum.",
+      "uses": "Strong alloys and superconducting materials.",
+      "source": "https://periodic-table.rsc.org/element/41"
+    },
+    "42": {
+      "appearance": "Lustrous metal with a silver-colored surface.",
+      "occurrence": "Molybdenite is the main ore; some production accompanies copper processing.",
+      "uses": "Heat-resistant materials and steel alloys.",
+      "source": "https://periodic-table.rsc.org/element/42"
+    },
+    "43": {
+      "appearance": "Radioactive metal, commonly obtained as a gray powder.",
+      "occurrence": "Recovered from uranium-fission products in irradiated nuclear fuel.",
+      "uses": "Technetium-99m is used in diagnostic imaging; it is a metastable nuclear state.",
+      "source": "https://periodic-table.rsc.org/element/43"
+    },
+    "44": {
+      "appearance": "Lustrous metal with a silver-colored surface.",
+      "occurrence": "Occurs with platinum-group metals and is recovered during nickel refining.",
+      "uses": "Electronic resistors and electrical contacts.",
+      "source": "https://periodic-table.rsc.org/element/44"
+    },
+    "45": {
+      "appearance": "Hard metal with a bright silver luster.",
+      "occurrence": "Found with other platinum-group metals and in nickel-copper ores.",
+      "uses": "Vehicle exhaust catalysts and other catalytic applications.",
+      "source": "https://periodic-table.rsc.org/element/45"
+    },
+    "46": {
+      "appearance": "Pale silver metal with strong corrosion resistance.",
+      "occurrence": "Occurs in sulfide minerals and is recovered during other metal refining.",
+      "uses": "Catalytic converters, jewelry and dental alloys.",
+      "source": "https://periodic-table.rsc.org/element/46"
+    },
+    "47": {
+      "appearance": "Lustrous, relatively soft metal that tarnishes in sulfur-containing air.",
+      "occurrence": "Found as native silver and in ores such as argentite.",
+      "uses": "Jewelry, tableware and electrical applications.",
+      "source": "https://periodic-table.rsc.org/element/47"
+    },
+    "48": {
+      "appearance": "Silver-colored metal with a slight blue cast.",
+      "occurrence": "Associated with zinc ores; greenockite contains cadmium sulfide.",
+      "uses": "Specialized batteries and compounds; toxicity restricts applications.",
+      "source": "https://periodic-table.rsc.org/element/48"
+    },
+    "49": {
+      "appearance": "Soft metal with a silver-colored appearance.",
+      "occurrence": "Usually recovered as a by-product of zinc refining.",
+      "uses": "Indium tin oxide coatings in displays and touchscreens.",
+      "source": "https://periodic-table.rsc.org/element/49"
+    },
+    "50": {
+      "appearance": "Soft, workable metal; different allotropes have different appearances.",
+      "occurrence": "Cassiterite is the main tin ore.",
+      "uses": "Protective coatings, solder and other alloys.",
+      "source": "https://periodic-table.rsc.org/element/50"
+    },
+    "51": {
+      "appearance": "Metallic antimony is hard, brittle and silver-colored.",
+      "occurrence": "Occurs chiefly in sulfide ores, including antimony(III) sulfide.",
+      "uses": "Semiconductor devices and metal alloys.",
+      "source": "https://periodic-table.rsc.org/element/51"
+    },
+    "52": {
+      "appearance": "Often supplied as a gray powder with metalloid character.",
+      "occurrence": "Found in telluride minerals and recovered from copper-refining residues.",
+      "uses": "Alloy additives that improve machinability.",
+      "source": "https://periodic-table.rsc.org/element/52"
+    },
+    "53": {
+      "appearance": "Dark lustrous crystals; its vapor is violet.",
+      "occurrence": "Obtained from iodine-bearing brines and iodate deposits.",
+      "uses": "Iodine compounds have photographic and chemical applications.",
+      "source": "https://periodic-table.rsc.org/element/53"
+    },
+    "54": {
+      "appearance": "Transparent, odorless and weakly reactive gas.",
+      "occurrence": "A very small fraction of air; recovered from liquefied air.",
+      "uses": "Specialized lamps and other discharge light sources.",
+      "source": "https://periodic-table.rsc.org/element/54"
+    },
+    "55": {
+      "appearance": "Soft metal with a golden surface, strongly reactive in air and water.",
+      "occurrence": "Pollucite and lepidolite are source minerals.",
+      "uses": "Cesium compounds are used in drilling fluids and specialized glass.",
+      "source": "https://periodic-table.rsc.org/element/55"
+    },
+    "56": {
+      "appearance": "Soft metal with a silver surface that tarnishes quickly.",
+      "occurrence": "Barite and witherite are the major ores.",
+      "uses": "Barium compounds are used in drilling fluids and glassmaking.",
+      "source": "https://periodic-table.rsc.org/element/56"
+    },
+    "57": {
+      "appearance": "Soft pale silver metal that oxidizes readily.",
+      "occurrence": "Found in monazite and bastnaesite with other rare-earth elements.",
+      "uses": "Lanthanum-containing alloys and hydrogen-storage materials.",
+      "source": "https://periodic-table.rsc.org/element/57"
+    },
+    "58": {
+      "appearance": "Gray metal that reacts readily with air and water.",
+      "occurrence": "Bastnaesite and monazite are important source minerals.",
+      "uses": "Lighter flint alloys and cerium-containing materials.",
+      "source": "https://periodic-table.rsc.org/element/58"
+    },
+    "59": {
+      "appearance": "Soft silver-colored metal.",
+      "occurrence": "Occurs alongside other lanthanides in monazite and bastnaesite.",
+      "uses": "Magnesium alloys and specialized magnetic materials.",
+      "source": "https://periodic-table.rsc.org/element/59"
+    },
+    "60": {
+      "appearance": "Pale silver metal that rapidly oxidizes in air.",
+      "occurrence": "Recovered from rare-earth minerals including monazite and bastnaesite.",
+      "uses": "Strong neodymium-iron-boron permanent magnets.",
+      "source": "https://periodic-table.rsc.org/element/60"
+    },
+    "61": {
+      "appearance": "Radioactive metal; practical supplies are produced artificially.",
+      "occurrence": "Produced by nuclear irradiation or separated from reactor products.",
+      "uses": "Research and specialized radioisotope batteries.",
+      "source": "https://periodic-table.rsc.org/element/61"
+    },
+    "62": {
+      "appearance": "Pale silver metal.",
+      "occurrence": "Occurs with other rare-earth elements in monazite and bastnaesite.",
+      "uses": "Samarium-cobalt permanent magnets for high-temperature applications.",
+      "source": "https://periodic-table.rsc.org/element/62"
+    },
+    "63": {
+      "appearance": "Soft silver-colored metal that reacts readily with air and water.",
+      "occurrence": "Found in rare-earth ores such as monazite and bastnaesite.",
+      "uses": "Luminescent materials, including security features in banknotes.",
+      "source": "https://periodic-table.rsc.org/element/63"
+    },
+    "64": {
+      "appearance": "Soft silver-colored metal reactive toward air and water.",
+      "occurrence": "Recovered from monazite and bastnaesite.",
+      "uses": "Specialized alloys and gadolinium-containing materials.",
+      "source": "https://periodic-table.rsc.org/element/64"
+    },
+    "65": {
+      "appearance": "Soft metal with a silver-colored appearance.",
+      "occurrence": "Occurs in monazite, bastnaesite and euxenite.",
+      "uses": "Dopants in solid-state materials and specialized lighting.",
+      "source": "https://periodic-table.rsc.org/element/65"
+    },
+    "66": {
+      "appearance": "Lustrous metal with a silver-colored surface.",
+      "occurrence": "Found in monazite, bastnaesite and xenotime.",
+      "uses": "Additives for neodymium-based permanent magnets.",
+      "source": "https://periodic-table.rsc.org/element/66"
+    },
+    "67": {
+      "appearance": "Lustrous silver-colored metal.",
+      "occurrence": "A minor constituent of monazite and bastnaesite.",
+      "uses": "Neutron absorption and specialized magnetic alloys.",
+      "source": "https://periodic-table.rsc.org/element/67"
+    },
+    "68": {
+      "appearance": "Soft metal with a silver-colored appearance.",
+      "occurrence": "Found with other rare-earth elements in monazite and bastnaesite.",
+      "uses": "Specialized alloys and erbium-containing optical materials.",
+      "source": "https://periodic-table.rsc.org/element/68"
+    },
+    "69": {
+      "appearance": "Lustrous silver-colored metal.",
+      "occurrence": "Monazite is an important source mineral.",
+      "uses": "Irradiated thulium provides compact X-ray sources.",
+      "source": "https://periodic-table.rsc.org/element/69"
+    },
+    "70": {
+      "appearance": "Soft silver-colored metal that gradually forms an oxide layer.",
+      "occurrence": "Recovered principally from monazite.",
+      "uses": "Specialized lasers, materials research and catalysts.",
+      "source": "https://periodic-table.rsc.org/element/70"
+    },
+    "71": {
+      "appearance": "Dense, hard metal with a pale silver surface.",
+      "occurrence": "Monazite contains small quantities of lutetium.",
+      "uses": "Research and catalysts used in petroleum processing.",
+      "source": "https://periodic-table.rsc.org/element/71"
+    },
+    "72": {
+      "appearance": "Ductile metal with a shiny silver surface.",
+      "occurrence": "Occurs alongside zirconium in zirconium ores.",
+      "uses": "Neutron-absorbing control rods and high-temperature materials.",
+      "source": "https://periodic-table.rsc.org/element/72"
+    },
+    "73": {
+      "appearance": "Lustrous silver-colored metal with strong corrosion resistance.",
+      "occurrence": "Columbite-tantalite ores contain tantalum and niobium.",
+      "uses": "Electronic capacitors and corrosion-resistant components.",
+      "source": "https://periodic-table.rsc.org/element/73"
+    },
+    "74": {
+      "appearance": "Lustrous metal with a pale silver surface.",
+      "occurrence": "Scheelite and wolframite are important ores.",
+      "uses": "Heat-resistant components and hard cutting materials.",
+      "source": "https://periodic-table.rsc.org/element/74"
+    },
+    "75": {
+      "appearance": "Refractory metal with a very high melting point.",
+      "occurrence": "Recovered mainly from residues of molybdenum processing.",
+      "uses": "High-temperature tungsten and molybdenum alloys.",
+      "source": "https://periodic-table.rsc.org/element/75"
+    },
+    "76": {
+      "appearance": "Very dense metal with a lustrous silver surface.",
+      "occurrence": "Occurs in platinum-group deposits and is recovered during nickel refining.",
+      "uses": "Hard, wear-resistant alloys and electrical contacts.",
+      "source": "https://periodic-table.rsc.org/element/76"
+    },
+    "77": {
+      "appearance": "Dense, hard metal with a silver-colored surface.",
+      "occurrence": "Occurs in native deposits and accompanies nickel and platinum-group ores.",
+      "uses": "Corrosion-resistant alloys and specialized components.",
+      "source": "https://periodic-table.rsc.org/element/77"
+    },
+    "78": {
+      "appearance": "Lustrous pale silver metal resistant to corrosion.",
+      "occurrence": "Found in native deposits and minerals such as cooperite.",
+      "uses": "Catalytic converters, other catalysts and jewelry.",
+      "source": "https://periodic-table.rsc.org/element/78"
+    },
+    "79": {
+      "appearance": "Soft yellow metal that resists many chemical reactions.",
+      "occurrence": "Found as native metal in veins and alluvial deposits.",
+      "uses": "Jewelry, stored bullion and specialized components.",
+      "source": "https://periodic-table.rsc.org/element/79"
+    },
+    "80": {
+      "appearance": "Silver-colored liquid metal under ordinary room conditions.",
+      "occurrence": "Cinnabar, a mercury sulfide mineral, is the main ore.",
+      "uses": "Specialized industrial applications; toxicity has curtailed many historical uses.",
+      "source": "https://periodic-table.rsc.org/element/80"
+    },
+    "81": {
+      "appearance": "Soft pale silver metal that tarnishes readily.",
+      "occurrence": "Recovered during processing of copper, zinc and lead ores.",
+      "uses": "Limited specialized applications because of its toxicity.",
+      "source": "https://periodic-table.rsc.org/element/81"
+    },
+    "82": {
+      "appearance": "Soft gray metal, easily shaped into sheets.",
+      "occurrence": "Galena is its principal ore; recycling is also an important source.",
+      "uses": "Lead-acid batteries and radiation shielding.",
+      "source": "https://periodic-table.rsc.org/element/82"
+    },
+    "83": {
+      "appearance": "Dense metal with a pinkish silver surface.",
+      "occurrence": "Occurs native and in bismuth minerals; also recovered during other metal refining.",
+      "uses": "Low-melting alloys and bismuth compounds.",
+      "source": "https://periodic-table.rsc.org/element/83"
+    },
+    "84": {
+      "appearance": "Gray, radioactive material with metallic character.",
+      "occurrence": "Present in uranium ores; prepared by neutron irradiation of bismuth.",
+      "uses": "Specialized alpha-particle sources.",
+      "source": "https://periodic-table.rsc.org/element/84"
+    },
+    "85": {
+      "appearance": "Bulk visual appearance is not experimentally established.",
+      "occurrence": "Prepared in extremely small quantities for research.",
+      "uses": "Research only; bulk practical applications are not established.",
+      "source": "https://periodic-table.rsc.org/element/85"
+    },
+    "86": {
+      "appearance": "Transparent, odorless radioactive noble gas.",
+      "occurrence": "Formed naturally by radium decay in rocks and minerals.",
+      "uses": "Research; historical radiotherapy applications have largely been superseded.",
+      "source": "https://periodic-table.rsc.org/element/86"
+    },
+    "87": {
+      "appearance": "Too short-lived and scarce for an established bulk appearance.",
+      "occurrence": "Prepared by nuclear irradiation for research.",
+      "uses": "Research only.",
+      "source": "https://periodic-table.rsc.org/element/87"
+    },
+    "88": {
+      "appearance": "Radioactive metal with a shiny silver surface.",
+      "occurrence": "Occurs in uranium ores and can be separated from nuclear materials.",
+      "uses": "Selected radium isotopes have specialized medical uses.",
+      "source": "https://periodic-table.rsc.org/element/88"
+    },
+    "89": {
+      "appearance": "Radioactive metal with a pale silver surface.",
+      "occurrence": "Found in uranium ores; research supplies can be produced from radium.",
+      "uses": "Radioactivity and nuclear-chemistry research.",
+      "source": "https://periodic-table.rsc.org/element/89"
+    },
+    "90": {
+      "appearance": "Silver-colored, weakly radioactive metal.",
+      "occurrence": "Thorite, thorianite and monazite are sources.",
+      "uses": "Specialized alloys and thorium-containing materials.",
+      "source": "https://periodic-table.rsc.org/element/90"
+    },
+    "91": {
+      "appearance": "Radioactive metal with a silver-colored appearance.",
+      "occurrence": "Small amounts occur in uranium ores and irradiated nuclear fuel.",
+      "uses": "Primarily scientific research.",
+      "source": "https://periodic-table.rsc.org/element/91"
+    },
+    "92": {
+      "appearance": "Radioactive metal with a silver-colored appearance.",
+      "occurrence": "Occurs in minerals including uraninite and carnotite.",
+      "uses": "Nuclear fuel and other specialized applications.",
+      "source": "https://periodic-table.rsc.org/element/92"
+    },
+    "93": {
+      "appearance": "Radioactive metallic element.",
+      "occurrence": "Recovered from irradiated uranium fuel; trace amounts occur in uranium ores.",
+      "uses": "Research and specialized neutron-detection applications.",
+      "source": "https://periodic-table.rsc.org/element/93"
+    },
+    "94": {
+      "appearance": "Radioactive metal with a silver-colored surface.",
+      "occurrence": "Mainly produced through uranium irradiation in nuclear reactors.",
+      "uses": "Nuclear fuel and isotope-specific power applications.",
+      "source": "https://periodic-table.rsc.org/element/94"
+    },
+    "95": {
+      "appearance": "Radioactive metal with a lustrous silver appearance.",
+      "occurrence": "Mainly produced by neutron irradiation of plutonium.",
+      "uses": "Americium-241 sources are used in some smoke detectors.",
+      "source": "https://periodic-table.rsc.org/element/95"
+    },
+    "96": {
+      "appearance": "Silver-colored radioactive metal that oxidizes readily.",
+      "occurrence": "Produced in small amounts by irradiating plutonium with neutrons.",
+      "uses": "Scientific research and isotope power-source studies.",
+      "source": "https://periodic-table.rsc.org/element/96"
+    },
+    "97": {
+      "appearance": "Radioactive metal with a silver-colored surface.",
+      "occurrence": "Made through neutron irradiation in nuclear reactors.",
+      "uses": "Research; no established commercial use.",
+      "source": "https://periodic-table.rsc.org/element/97"
+    },
+    "98": {
+      "appearance": "Radioactive metallic element.",
+      "occurrence": "Produced in small quantities by neutron irradiation of heavy nuclei.",
+      "uses": "Californium neutron sources have analytical applications.",
+      "source": "https://periodic-table.rsc.org/element/98"
+    },
+    "99": {
+      "appearance": "Radioactive metal available only in very small quantities.",
+      "occurrence": "Produced by neutron irradiation of plutonium.",
+      "uses": "Scientific research.",
+      "source": "https://periodic-table.rsc.org/element/99"
+    },
+    "100": {
+      "appearance": "Radioactive element produced in extremely small quantities; bulk appearance is not established here.",
+      "occurrence": "Produced by neutron irradiation of heavy nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/100"
+    },
+    "101": {
+      "appearance": "Only small numbers of atoms have been made; bulk appearance is not established.",
+      "occurrence": "Produced by bombarding einsteinium with helium nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/101"
+    },
+    "102": {
+      "appearance": "Bulk appearance is not established from the small quantities produced.",
+      "occurrence": "Produced through nuclear reactions, including curium bombardment with carbon nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/102"
+    },
+    "103": {
+      "appearance": "Bulk appearance is not established from the small quantities produced.",
+      "occurrence": "Synthesized in nuclear reactions involving heavy-element targets.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/103"
+    },
+    "104": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced in accelerator reactions involving heavy nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/104"
+    },
+    "105": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including californium and nitrogen nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/105"
+    },
+    "106": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including californium and oxygen nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/106"
+    },
+    "107": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including bismuth and chromium nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/107"
+    },
+    "108": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including lead and iron nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/108"
+    },
+    "109": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including bismuth and iron nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/109"
+    },
+    "110": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced by fusing heavy nuclei, including nickel and lead.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/110"
+    },
+    "111": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced by fusing heavy nuclei, including nickel and bismuth.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/111"
+    },
+    "112": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced by fusing heavy nuclei, including zinc and lead.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/112"
+    },
+    "113": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/113"
+    },
+    "114": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/114"
+    },
+    "115": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/115"
+    },
+    "116": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Produced through nuclear reactions, including curium and calcium nuclei.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/116"
+    },
+    "117": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/117"
+    },
+    "118": {
+      "appearance": "Bulk appearance is not established; only tiny quantities have been synthesized.",
+      "occurrence": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+      "uses": "Scientific research only.",
+      "source": "https://periodic-table.rsc.org/element/118"
+    }
+  }
+}

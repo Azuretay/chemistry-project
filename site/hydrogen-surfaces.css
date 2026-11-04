@@ -1,0 +1,6 @@
+/* Only the outer section backgrounds reveal the atmosphere.
+   Foreground cards, labels, illustrations, text, and borders retain their original styling. */
+body[data-element-atmosphere="hydrogen"] :is(.atom-panel, .properties-panel, .isotopes-panel, .detail-panel) {
+    background: radial-gradient(ellipse at top right, #641f2538 0%, transparent 65%),
+        linear-gradient(135deg, #32121680, #210c1066);
+}

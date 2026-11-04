@@ -1,0 +1,39 @@
+/* Hydrogen's exact shared geometry and interactions, with neutral reference artwork. */
+@import url("element-layout.css");
+body[data-element-template="shared"] { background: #121212; }
+/* Only paints and generated scientific content differ from the reference layout. */
+body[data-element-template="shared"] :is(.dashboard-topbar, .dashboard-sidebar, .sidebar-expanded .sidebar-inner) { background: var(--phase-surface, #1b2027); border-color: var(--phase-border, #505862); }
+body[data-element-template="shared"] :is(.nav-control, .dashboard-search input, .text-editor, .text-editor textarea, .editor-toolbar .editor-indicator:not(:empty)) { background: var(--phase-surface, #1b2027); border-color: var(--phase-border, #505862); color: #eef2f7; }
+body[data-element-template="shared"] :is(.header-description, .sidebar-link, .lab-logo, .property-note, .atom-panel figcaption, .isotope-mass, .isotope-particles, .reference-note, .source-notes, .use-card p) { color: #c8d2df; }
+body[data-element-template="shared"] :is(.element-header h1, .property-card dd, .appearance-item dd, .occurrence-details dd) { color: #f0f4f8; }
+body[data-element-template="shared"] :is(.nav-control, .sidebar-link):is(:hover, :focus-visible) { background: var(--phase-hover, #29313b); border-color: var(--selected-phase-accent, #a5a5a5); color: var(--selected-phase-accent, #e0e4eb); }
+body[data-element-template="shared"] .isotope-card { text-decoration: none; }
+.isotope-badge.particle-unstable { border-color: #8053aa; background: #39234f; color: #e0baff; }
+.isotope-badge.unknown { border-color: #777; background: #35383d; color: #e0e4eb; }
+.isotope-unavailable, .reference-note, .source-notes { font: 13px/1.5 system-ui, sans-serif; }
+.isotope-unavailable { display: block; margin-top: 12px; color: #c8d2df; }
+.source-notes { margin: 16px 0; }
+.source-notes summary { cursor: pointer; }
+.source-notes p { margin: 8px 0; }
+/* Reserved illustration space matches the compact 56px custom appearance scenes. */
+.appearance-illustration-placeholder {
+    box-sizing: border-box;
+    width: 100%;
+    height: 56px;
+    margin-top: 12px;
+    border: 1px solid var(--phase-border, #505862);
+    border-radius: 16px;
+    background: var(--phase-surface, #1b2027);
+}
+.occurrence-illustration-placeholder {
+    box-sizing: border-box;
+    width: 100%;
+    height: 80px;
+    margin-top: 12px;
+    border: 1px solid var(--phase-border, #505862);
+    border-radius: 16px;
+    background: var(--phase-surface, #1b2027);
+}
+@media (prefers-reduced-motion: no-preference) {
+    .appearance-illustration-placeholder, .occurrence-illustration-placeholder { transition: border-color 200ms ease, background-color 200ms ease; }
+}

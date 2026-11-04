@@ -1,0 +1,843 @@
+{
+  "reviewed": "2026-11-01",
+  "referenceTemperatureC": 25,
+  "pressureAtm": 1,
+  "note": "Null means not established in the consulted references; no odor is inferred for metals or scarce elements.",
+  "elements": {
+    "1": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/1"
+      ],
+      "preservedCustom": true
+    },
+    "2": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/2"
+      ]
+    },
+    "3": {
+      "color": "Silvery-white",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/3"
+      ],
+      "preservedCustom": true
+    },
+    "4": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/4"
+      ]
+    },
+    "5": {
+      "color": "Dark (amorphous form)",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/5"
+      ]
+    },
+    "6": {
+      "color": "Colorless diamond; black graphite; other forms vary",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/6"
+      ]
+    },
+    "7": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/7"
+      ]
+    },
+    "8": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/8"
+      ]
+    },
+    "9": {
+      "color": "Pale yellow-green",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/9"
+      ]
+    },
+    "10": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/10"
+      ]
+    },
+    "11": {
+      "color": "Silvery (fresh surface)",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/11",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/7440-23-5"
+      ]
+    },
+    "12": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/12"
+      ]
+    },
+    "13": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/13"
+      ]
+    },
+    "14": {
+      "color": "Blue-gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/14"
+      ]
+    },
+    "15": {
+      "color": "White or red, depending on form",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/15"
+      ]
+    },
+    "16": {
+      "color": "Yellow",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/16"
+      ]
+    },
+    "17": {
+      "color": "Yellow-green",
+      "odor": "Strong, irritating odor",
+      "sources": [
+        "https://periodic-table.rsc.org/element/17"
+      ]
+    },
+    "18": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/18"
+      ]
+    },
+    "19": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/19"
+      ]
+    },
+    "20": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/20"
+      ]
+    },
+    "21": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/21"
+      ]
+    },
+    "22": {
+      "color": "Gray metallic",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/22",
+        "https://meshb.nlm.nih.gov/record/ui?name=Titanium"
+      ]
+    },
+    "23": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/23"
+      ]
+    },
+    "24": {
+      "color": "Silvery with a bluish tint",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/24"
+      ]
+    },
+    "25": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/25"
+      ]
+    },
+    "26": {
+      "color": "Gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/26"
+      ]
+    },
+    "27": {
+      "color": "Silvery blue",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/27"
+      ]
+    },
+    "28": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/28"
+      ]
+    },
+    "29": {
+      "color": "Reddish gold",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/29"
+      ]
+    },
+    "30": {
+      "color": "Silvery with a bluish tint",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/30"
+      ]
+    },
+    "31": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/31"
+      ]
+    },
+    "32": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/32"
+      ]
+    },
+    "33": {
+      "color": "Silver-gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/33"
+      ]
+    },
+    "34": {
+      "color": "Silvery or red, depending on form",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/34"
+      ]
+    },
+    "35": {
+      "color": "Reddish-brown",
+      "odor": "Sharp and irritating",
+      "sources": [
+        "https://periodic-table.rsc.org/element/35"
+      ],
+      "preservedCustom": true
+    },
+    "36": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/36"
+      ]
+    },
+    "37": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/37",
+        "https://periodic-table.rsc.org/element/37/rubidium"
+      ]
+    },
+    "38": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/38"
+      ]
+    },
+    "39": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/39"
+      ]
+    },
+    "40": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/40"
+      ]
+    },
+    "41": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/41"
+      ]
+    },
+    "42": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/42"
+      ]
+    },
+    "43": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/43"
+      ]
+    },
+    "44": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/44"
+      ]
+    },
+    "45": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/45"
+      ]
+    },
+    "46": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/46"
+      ]
+    },
+    "47": {
+      "color": "Silver-white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/47",
+        "https://pubchem.ncbi.nlm.nih.gov/element/47"
+      ]
+    },
+    "48": {
+      "color": "Silvery with a bluish tint",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/48"
+      ]
+    },
+    "49": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/49"
+      ]
+    },
+    "50": {
+      "color": "Silver-white at room temperature; gray in another form",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/50",
+        "https://pubchem.ncbi.nlm.nih.gov/element/Sn"
+      ]
+    },
+    "51": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/51"
+      ]
+    },
+    "52": {
+      "color": "Gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/52"
+      ]
+    },
+    "53": {
+      "color": "Black (solid)",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/53"
+      ]
+    },
+    "54": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/54"
+      ]
+    },
+    "55": {
+      "color": "Golden",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/55"
+      ]
+    },
+    "56": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/56"
+      ]
+    },
+    "57": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/57"
+      ]
+    },
+    "58": {
+      "color": "Gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/58"
+      ]
+    },
+    "59": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/59"
+      ]
+    },
+    "60": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/60"
+      ]
+    },
+    "61": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/61"
+      ]
+    },
+    "62": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/62"
+      ]
+    },
+    "63": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/63"
+      ]
+    },
+    "64": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/64"
+      ]
+    },
+    "65": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/65"
+      ]
+    },
+    "66": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/66"
+      ]
+    },
+    "67": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/67"
+      ]
+    },
+    "68": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/68"
+      ]
+    },
+    "69": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/69"
+      ]
+    },
+    "70": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/70"
+      ]
+    },
+    "71": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/71"
+      ]
+    },
+    "72": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/72"
+      ]
+    },
+    "73": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/73"
+      ]
+    },
+    "74": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/74"
+      ]
+    },
+    "75": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/75",
+        "https://pubchem.ncbi.nlm.nih.gov/element/Rhenium"
+      ]
+    },
+    "76": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/76"
+      ]
+    },
+    "77": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/77"
+      ]
+    },
+    "78": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/78"
+      ]
+    },
+    "79": {
+      "color": "Yellow",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/79"
+      ]
+    },
+    "80": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/80"
+      ]
+    },
+    "81": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/81"
+      ]
+    },
+    "82": {
+      "color": "Silvery gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/82"
+      ]
+    },
+    "83": {
+      "color": "Silvery with a pink tint",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/83"
+      ]
+    },
+    "84": {
+      "color": "Silvery gray",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/84"
+      ]
+    },
+    "85": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/85"
+      ]
+    },
+    "86": {
+      "color": "Colorless",
+      "odor": "Odorless",
+      "sources": [
+        "https://periodic-table.rsc.org/element/86"
+      ]
+    },
+    "87": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/87"
+      ]
+    },
+    "88": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/88"
+      ]
+    },
+    "89": {
+      "color": "Silvery white",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/89"
+      ]
+    },
+    "90": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/90"
+      ]
+    },
+    "91": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/91"
+      ]
+    },
+    "92": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/92"
+      ]
+    },
+    "93": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/93"
+      ]
+    },
+    "94": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/94"
+      ]
+    },
+    "95": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/95"
+      ]
+    },
+    "96": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/96"
+      ]
+    },
+    "97": {
+      "color": "Silvery",
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/97"
+      ]
+    },
+    "98": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/98"
+      ]
+    },
+    "99": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/99"
+      ]
+    },
+    "100": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/100"
+      ]
+    },
+    "101": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/101"
+      ]
+    },
+    "102": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/102"
+      ]
+    },
+    "103": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/103"
+      ]
+    },
+    "104": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/104"
+      ]
+    },
+    "105": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/105"
+      ]
+    },
+    "106": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/106"
+      ]
+    },
+    "107": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/107"
+      ]
+    },
+    "108": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/108"
+      ]
+    },
+    "109": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/109"
+      ]
+    },
+    "110": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/110"
+      ]
+    },
+    "111": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/111"
+      ]
+    },
+    "112": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/112"
+      ]
+    },
+    "113": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/113"
+      ]
+    },
+    "114": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/114"
+      ]
+    },
+    "115": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/115"
+      ]
+    },
+    "116": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/116"
+      ]
+    },
+    "117": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/117"
+      ]
+    },
+    "118": {
+      "color": null,
+      "odor": null,
+      "sources": [
+        "https://periodic-table.rsc.org/element/118"
+      ]
+    }
+  }
+}

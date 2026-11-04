@@ -1,0 +1,57 @@
+/* Simple established liquid-state green; custom Bromine visuals are deferred. */
+body[data-element-theme="bromine"] { background-color: #121212; color: #effff4; }
+body[data-element-theme="bromine"] .navigation-button { border-color: #4b8b65; background: linear-gradient(145deg, #236440, #143e29); color: #e8fff0; }
+body[data-element-theme="bromine"] .navigation-button:hover { border-color: #87d5a5; background: #2b754c; box-shadow: 0 0 12px #7bdaa52e; }
+body[data-element-theme="bromine"] .learn-more-action { border-color: #4b8b65; background: #183e29; color: #c5ffda; }
+body[data-element-theme="bromine"] .learn-more-action:hover { border-color: #87d5a5; box-shadow: 0 0 9px #7bdaa526; }
+body[data-element-theme="bromine"] :is(.element-header, .atom-panel, .properties-panel, .isotopes-panel, .detail-panel, .explanation-panel) { background: linear-gradient(135deg, #143522, #0d2418); border-color: #4f916b; box-shadow: inset 0 1px 0 #b2e8c90d; }
+body[data-element-theme="bromine"] .isotope-card { text-decoration: none; }
+body[data-element-theme="bromine"] :is(.explanation-element, .explanation-panel h2) { color: #bde8ce; }
+body[data-element-theme="bromine"] .explanation-page { background: transparent; border-color: #49735b; }
+.bromine-sources { color: #bdd8c9; font: 13px/1.5 system-ui, sans-serif; }
+.bromine-atom { display: block; width: 100%; height: 100%; }
+.bromine-shell { fill: none; stroke: #9dddb85c; stroke-width: 1; }
+.nucleus-proton { fill: #398d5b; stroke: #bcf2d1; stroke-width: .7; }
+.nucleus-neutron { fill: #8b9b91; stroke: #e2ece6; stroke-width: .7; }
+.bromine-electron { fill: #d6ffe6; stroke: #80dba4; stroke-width: .7; }
+.bromine-shell-electrons { transform-origin: 160px 160px; }
+@keyframes bromine-shell-turn { to { transform: rotate(360deg); } }
+.phase-illustration { display: flex; align-items: center; justify-content: center; gap: 12px; height: 56px; box-sizing: border-box; border: 1px solid #497b5c; border-radius: 16px; background: #102b1d; color: #c5ebd4; font: 13px system-ui, sans-serif; }
+.phase-illustration span:first-child { font-size: 24px; }
+[aria-labelledby="appearance-title"]:hover .phase-illustration { border-color: #8acaa4; }
+.occurrence-sources { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; height: 80px; }
+.occurrence-source { position: relative; z-index: 0; display: grid; grid-template-rows: minmax(0, 1fr) 20px; min-width: 0; margin: 0; overflow: hidden; border: 1px solid #528667; border-radius: 10px; background: #102b1d; transform: scale(1); transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.source-placeholder { display: grid; place-items: center; color: #b8dac6; font: 18px system-ui, sans-serif; }
+.space-illustration .occurrence-source figcaption { margin: 0; padding: 1px 3px; color: #d8eddf; font: 500 11px/18px system-ui, sans-serif; text-align: center; }
+.occurrence-source:is(:hover, :focus-visible) { border-color: #a1dfb8; box-shadow: 0 0 10px #80dba440; }
+.occurrence-source:focus-visible { outline: 2px solid #a9cfff; outline-offset: 2px; }
+@media (min-width: 401px) {
+    .occurrence-source:first-child { transform-origin: left center; }
+    .occurrence-source:last-child { transform-origin: right center; }
+    .occurrence-source:focus-visible { transform: scale(1.5); z-index: 3; }
+}
+@media (min-width: 401px) and (hover: hover) and (pointer: fine) { .occurrence-source:hover { transform: scale(1.5); z-index: 3; } }
+@media (max-width: 400px) {
+    .occurrence-sources { grid-template-columns: minmax(0, 1fr); height: auto; }
+    .occurrence-source { grid-template-columns: 80px minmax(0, 1fr); grid-template-rows: 56px; }
+    .space-illustration .occurrence-source figcaption { display: grid; place-items: center; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .atom-panel .bromine-shell-electrons { animation: bromine-shell-turn 14s linear infinite; }
+    .atom-panel .bromine-shell-electrons.shell-1 { animation-duration: 8s; }
+    .atom-panel .bromine-shell-electrons.shell-2 { animation-duration: 11s; }
+    .atom-panel .bromine-shell-electrons.shell-4 { animation-duration: 18s; }
+    .atom-panel:hover .bromine-shell-electrons { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) { .occurrence-source { transition: none; } }
+/* Compact versioned isotope overview; all links use the existing detail renderer. */
+.bromine-isotope-overview { margin: 0 auto; max-width: 1000px; padding: 20px; font: 15px/1.5 system-ui, sans-serif; }
+.bromine-isotope-overview h1 { margin: 16px 0 8px; }
+.bromine-isotope-overview .isotope-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; list-style: none; padding: 0; }
+.bromine-isotope-overview .isotope-card { display: block; padding: 12px; border: 1px solid #4b8b65; border-radius: 12px; background: #143522; color: #e8fff0; }
+.bromine-isotope-overview .isotope-card:hover { border-color: #87d5a5; background: #1a432d; }
+.bromine-isotope-overview .isotope-card:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.bromine-isotope-overview .isotope-card span { display: block; margin-top: 4px; font-size: 13px; color: #bdd8c9; }
+.bromine-isotope-overview .radioactive { border-color: #7e628f; }
+.bromine-isotope-overview a { color: #b8f2ce; }
+@media (max-width: 600px) { .bromine-isotope-overview { padding: 12px; } .bromine-isotope-overview .isotope-list { grid-template-columns: minmax(0, 1fr); } }

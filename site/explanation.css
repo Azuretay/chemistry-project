@@ -1,0 +1,11 @@
+.explanation-page { max-width: 780px; }
+.explanation-page nav { margin-bottom: 16px; }
+.explanation-panel { padding: clamp(18px, 4vw, 28px); border: 1px solid #803b3b; border-radius: 20px; background: radial-gradient(ellipse at top right, #641f25 0%, transparent 65%), linear-gradient(135deg, #321216, #210c10); }
+.explanation-element { margin: 0 0 8px; color: #fab5b5; font-size: 14px; }
+.explanation-panel h1 { overflow-wrap: anywhere; }
+.explanation-panel h2 { margin: 20px 0 8px; color: #ffc5d2; font-size: 20px; }
+.explanation-panel p { line-height: 1.65; }
+.explanation-panel p:last-child { margin-bottom: 0; }
+
+.explanation-sources { font-size: 13px; }
+.explanation-sources > * { display: block; margin-top: 6px; }

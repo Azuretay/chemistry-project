@@ -1,0 +1,3 @@
+/* Geometry-only normalization for the authored isotope cards; keep their palettes. */
+.mini-atom svg[data-isotope-cleanup] { display: block; width: 100%; height: 100%; }
+svg[data-isotope-cleanup] :is(.atom-electron-track, .lithium-shell-electrons, .bromine-shell-electrons) { transform-origin: 160px 160px; }

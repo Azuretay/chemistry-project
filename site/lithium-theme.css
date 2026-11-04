@@ -1,0 +1,40 @@
+/* Page-local blue/silver controls; shared Hydrogen components keep their styling. */
+body[data-element-theme="lithium"] .navigation-button { border-color: #587aa6; background: linear-gradient(145deg, #29486c, #14263f); color: #e8f2ff; }
+body[data-element-theme="lithium"] .navigation-button:hover { border-color: #80b7e8; background: linear-gradient(145deg, #335478, #1c2e48); box-shadow: 0 0 14px #74b4ff2e; }
+body[data-element-theme="lithium"] .learn-more-action { border-color: #587aa6; background: #1c2e48; color: #c5ddff; }
+body[data-element-theme="lithium"] .learn-more-action:hover { border-color: #80b7e8; box-shadow: 0 0 9px #74b4ff26; }
+body[data-element-theme="lithium"] .explanation-panel { border-color: #3b5b80; background: radial-gradient(ellipse at top right, #1f3f6440, transparent 65%), linear-gradient(135deg, #121f32cc, #0c1521cc); }
+body[data-element-theme="lithium"] :is(.explanation-element, .explanation-panel h2) { color: #bed1e5; }
+body[data-element-theme="lithium"] .isotope-card { text-decoration: none; }
+.lithium-sources { color: #bed1e5; font: 13px/1.5 system-ui, sans-serif; }
+.lithium-atom { display: block; width: 100%; height: 100%; }
+.lithium-shell { fill: none; stroke: #83b9f15c; stroke-width: 1; }
+.nucleus-proton { fill: #427bc4; stroke: #b7d7ff; stroke-width: 1; }
+.nucleus-neutron { fill: #788b9c; stroke: #d5e1eb; stroke-width: 1; }
+.lithium-electron { fill: #d3e9ff; stroke: #75b4f3; stroke-width: 1; }
+.lithium-shell-electrons { transform-origin: 160px 160px; }
+@keyframes lithium-shell-turn { to { transform: rotate(360deg); } }
+.metal-structure { display: flex; align-items: center; justify-content: space-around; height: 56px; overflow: hidden; border: 1px solid #476587; border-radius: 16px; background: linear-gradient(120deg, #101b29, #283b4c, #101b29); }
+.metal-structure span { width: 12px; height: 12px; border: 1px solid #b5cfe5; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #d5e4f0, #6e8ca5 60%, #344c63); }
+.metal-structure span:nth-child(even) { margin-top: 14px; }
+.mineral-scene { position: relative; height: 80px; overflow: hidden; border: 1px solid #476587; border-radius: 16px; background: linear-gradient(132deg, transparent 30%, #8facbd20 31%, transparent 33%), linear-gradient(28deg, #122032 35%, #b0c5d326 36%, #1a2c42 38%, #101b29 60%, #6886a133 61%, #101b29 63%); }
+.mineral-glint { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #d2e5f4; opacity: 0.2; pointer-events: none; }
+.mineral-glint:nth-child(1) { left: 22%; top: 32%; --glint-time: 4.7s; }
+.mineral-glint:nth-child(2) { left: 44%; top: 61%; --glint-time: 5.4s; }
+.mineral-glint:nth-child(3) { left: 65%; top: 42%; --glint-time: 6.1s; }
+.mineral-glint:nth-child(4) { left: 76%; top: 70%; --glint-time: 5.8s; }
+.mineral-glint:nth-child(5) { left: 87%; top: 25%; --glint-time: 6.7s; }
+@keyframes lithium-mineral-glint { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.65; } }
+@media (prefers-reduced-motion: no-preference) {
+    .atom-panel .lithium-shell-electrons.inner { animation: lithium-shell-turn 6s linear infinite; }
+    .atom-panel .lithium-shell-electrons.outer { animation: lithium-shell-turn 10s linear infinite; }
+    .atom-panel:hover .lithium-shell-electrons { animation-play-state: paused; }
+    .lithium-isotope-card .lithium-shell-electrons { animation: lithium-shell-turn 8s linear infinite paused; }
+    .lithium-isotope-card:is(:hover, :focus-visible) .lithium-shell-electrons { animation-play-state: running; }
+    .lithium-isotope-card:is(:hover, :focus-visible) .mini-atom { box-shadow: 0 0 16px #74b4ff24; }
+    [aria-labelledby="appearance-title"] .metal-structure span { transition: box-shadow 400ms ease; }
+    [aria-labelledby="appearance-title"]:hover .metal-structure span { box-shadow: 0 0 9px #b6d9ff55; }
+    [aria-labelledby="occurrence-title"]:hover .mineral-glint { animation: lithium-mineral-glint var(--glint-time) ease-in-out infinite; }
+}
+
+body[data-element-theme="lithium"] .isotope-badge.unknown { border-color: #6d7e91; background: #27313e; color: #d6e0e9; }

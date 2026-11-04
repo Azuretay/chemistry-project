@@ -1,0 +1,3212 @@
+{
+  "reviewed": "2026-11-01",
+  "scope": "Representative educational uses, with specialized, historical and research-only applications labeled. Includes elements, compounds, alloys and selected isotopes.",
+  "elements": {
+    "1": {
+      "source": "https://periodic-table.rsc.org/element/1",
+      "preservedCustom": true,
+      "cards": [
+        {
+          "key": "clean-energy",
+          "title": "Clean Energy",
+          "description": "Hydrogen fuel cells generate electricity, producing water at the point of use. The environmental impact depends on how the hydrogen is produced.",
+          "source": "https://periodic-table.rsc.org/element/1",
+          "preservedCustom": true
+        },
+        {
+          "key": "industrial-applications",
+          "title": "Industrial Applications",
+          "description": "Used to manufacture ammonia for fertilizers and in petroleum refining.",
+          "source": "https://periodic-table.rsc.org/element/1",
+          "preservedCustom": true
+        },
+        {
+          "key": "space-exploration",
+          "title": "Space Exploration",
+          "description": "Liquid hydrogen is used as rocket fuel in certain rocket engines.",
+          "source": "https://periodic-table.rsc.org/element/1",
+          "preservedCustom": true
+        },
+        {
+          "key": "scientific-research",
+          "title": "Scientific Research",
+          "description": "Used in scientific experiments, spectroscopy, and research into fusion energy.",
+          "source": "https://periodic-table.rsc.org/element/1",
+          "preservedCustom": true
+        }
+      ]
+    },
+    "2": {
+      "source": "https://periodic-table.rsc.org/element/2",
+      "cards": [
+        {
+          "key": "cooling",
+          "title": "Low-Temperature Cooling",
+          "description": "Helium cools the powerful magnets used in MRI scanners and scientific equipment.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/2"
+        },
+        {
+          "key": "balloons",
+          "title": "Balloons and Airships",
+          "description": "Helium provides lift in balloons and airships because it is much lighter than air.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/2"
+        },
+        {
+          "key": "protective-gas",
+          "title": "Protective Gas",
+          "description": "Helium helps keep unwanted chemical reactions away during welding and electronics manufacturing.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/2"
+        }
+      ]
+    },
+    "3": {
+      "source": "https://periodic-table.rsc.org/element/3",
+      "preservedCustom": true,
+      "cards": [
+        {
+          "key": "rechargeable-batteries",
+          "title": "Rechargeable Batteries",
+          "description": "Lithium ions shuttle between electrodes in lithium-ion batteries used in electronics and electric vehicles.",
+          "source": "https://periodic-table.rsc.org/element/3",
+          "preservedCustom": true
+        },
+        {
+          "key": "glass-and-ceramics",
+          "title": "Glass and Ceramics",
+          "description": "Lithium compounds help make specialized glasses and glass ceramics.",
+          "source": "https://periodic-table.rsc.org/element/3",
+          "preservedCustom": true
+        },
+        {
+          "key": "lubricating-greases",
+          "title": "Lubricating Greases",
+          "description": "Lithium soaps thicken many lubricating greases.",
+          "source": "https://periodic-table.rsc.org/element/3",
+          "preservedCustom": true
+        },
+        {
+          "key": "lightweight-alloys",
+          "title": "Lightweight Alloys",
+          "description": "Lithium can be alloyed with aluminium or magnesium for lightweight materials.",
+          "source": "https://periodic-table.rsc.org/element/3",
+          "preservedCustom": true
+        }
+      ]
+    },
+    "4": {
+      "source": "https://periodic-table.rsc.org/element/4",
+      "cards": [
+        {
+          "key": "metal-parts",
+          "title": "Springs and Contacts",
+          "description": "Beryllium mixed with copper or nickel makes useful springs, electrical contacts and specialized tools.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/4"
+        },
+        {
+          "key": "aerospace",
+          "title": "Lightweight Structures",
+          "description": "Beryllium-containing metal mixtures are used in some aircraft and spacecraft components.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/4"
+        },
+        {
+          "key": "xray-windows",
+          "title": "X-ray Windows",
+          "description": "Thin beryllium sheets let X-rays pass through while separating parts of an instrument.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/4"
+        }
+      ]
+    },
+    "5": {
+      "source": "https://periodic-table.rsc.org/element/5",
+      "cards": [
+        {
+          "key": "heat-resistant-glass",
+          "title": "Heat-Resistant Glass",
+          "description": "Boron compounds help make borosilicate glass, which withstands temperature changes.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/5"
+        },
+        {
+          "key": "cleaning-products",
+          "title": "Cleaning Products",
+          "description": "Borate compounds are ingredients in some cleaning products and washing powders.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/5"
+        },
+        {
+          "key": "neutron-absorption",
+          "title": "Neutron Absorption",
+          "description": "Boron-10 absorbs neutrons, making it useful in reactor control and neutron-detection equipment.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/5"
+        }
+      ]
+    },
+    "6": {
+      "source": "https://periodic-table.rsc.org/element/6",
+      "cards": [
+        {
+          "key": "graphite",
+          "title": "Pencils and Electrodes",
+          "description": "Graphite, one form of carbon, is used in pencils and electrical parts such as motor brushes.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/6"
+        },
+        {
+          "key": "diamond-tools",
+          "title": "Cutting Tools",
+          "description": "Diamond is a very hard form of carbon used in industrial cutting and drilling tools.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/6"
+        },
+        {
+          "key": "filters",
+          "title": "Purification Filters",
+          "description": "Activated carbon traps some unwanted substances in air and water filters.",
+          "material": "element",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/6"
+        },
+        {
+          "key": "carbon-fiber",
+          "title": "Lightweight Materials",
+          "description": "Carbon fibers reinforce strong, lightweight materials used in sporting goods and aircraft.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/6"
+        }
+      ]
+    },
+    "7": {
+      "source": "https://periodic-table.rsc.org/element/7",
+      "cards": [
+        {
+          "key": "fertilizers",
+          "title": "Fertilizer Production",
+          "description": "Nitrogen is used to make ammonia, a starting material for many fertilizers.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/7"
+        },
+        {
+          "key": "cooling",
+          "title": "Cold Storage",
+          "description": "Liquid nitrogen provides very low temperatures for storing samples and freezing food.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/7"
+        },
+        {
+          "key": "protective-gas",
+          "title": "Food and Electronics",
+          "description": "Nitrogen gas helps protect packaged foods and materials being processed from reactions with air.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/7"
+        }
+      ]
+    },
+    "8": {
+      "source": "https://periodic-table.rsc.org/element/8",
+      "cards": [
+        {
+          "key": "steel",
+          "title": "Steelmaking",
+          "description": "Oxygen helps remove unwanted carbon and other impurities while steel is made.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/8"
+        },
+        {
+          "key": "metal-cutting",
+          "title": "Metal Cutting",
+          "description": "Oxygen supports the hot flames used in some metal-cutting and welding processes.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/8"
+        },
+        {
+          "key": "water-treatment",
+          "title": "Wastewater Treatment",
+          "description": "Oxygen supports processes that break down waste during water treatment.",
+          "material": "element",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/8"
+        }
+      ]
+    },
+    "9": {
+      "source": "https://periodic-table.rsc.org/element/9",
+      "cards": [
+        {
+          "key": "plastics",
+          "title": "Specialized Plastics",
+          "description": "Fluorine-containing chemicals are used to make materials such as PTFE, a non-stick, heat-resistant plastic.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/9"
+        },
+        {
+          "key": "glass-processing",
+          "title": "Glass Processing",
+          "description": "Hydrofluoric acid, a fluorine compound, is used in controlled industrial glass etching.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/9"
+        },
+        {
+          "key": "nuclear-industry",
+          "title": "Nuclear Industry",
+          "description": "Uranium hexafluoride, a fluorine compound, is used when uranium isotopes are separated.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/9"
+        }
+      ]
+    },
+    "10": {
+      "source": "https://periodic-table.rsc.org/element/10",
+      "cards": [
+        {
+          "key": "signs",
+          "title": "Illuminated Signs",
+          "description": "An electrical discharge makes neon glow red-orange in advertising signs.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/10"
+        },
+        {
+          "key": "lasers",
+          "title": "Lasers",
+          "description": "Neon is used in some gas lasers and specialized electrical indicators.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/10"
+        },
+        {
+          "key": "refrigeration",
+          "title": "Specialized Cooling",
+          "description": "Liquid neon has specialized uses as a very-low-temperature refrigerant.",
+          "material": "element",
+          "icon": "liquid",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/10"
+        }
+      ]
+    },
+    "11": {
+      "source": "https://periodic-table.rsc.org/element/11",
+      "cards": [
+        {
+          "key": "salt",
+          "title": "Salt and Road Treatment",
+          "description": "Sodium chloride is common salt and is also used to help melt ice on roads.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/11"
+        },
+        {
+          "key": "water-softening",
+          "title": "Water Softening",
+          "description": "Sodium carbonate, also called washing soda, helps soften water and is used in chemical manufacturing.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/11"
+        },
+        {
+          "key": "heat-transfer",
+          "title": "Heat Transfer",
+          "description": "Liquid sodium carries heat in some nuclear-reactor systems.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/11"
+        }
+      ]
+    },
+    "12": {
+      "source": "https://periodic-table.rsc.org/element/12",
+      "cards": [
+        {
+          "key": "lightweight-metals",
+          "title": "Lightweight Metal Parts",
+          "description": "Magnesium-containing alloys, or metal mixtures, are used in vehicles, electronics and other lightweight products.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/12"
+        },
+        {
+          "key": "bright-flares",
+          "title": "Bright Flares",
+          "description": "Magnesium burns with a brilliant white light, useful in flares and fireworks.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/12"
+        },
+        {
+          "key": "furnace-materials",
+          "title": "Furnace Materials",
+          "description": "Magnesium oxide is used to make heat-resistant bricks for furnaces and fireplaces.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/12"
+        }
+      ]
+    },
+    "13": {
+      "source": "https://periodic-table.rsc.org/element/13",
+      "cards": [
+        {
+          "key": "packaging",
+          "title": "Packaging",
+          "description": "Aluminium is made into drink cans, foil and other lightweight packaging.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/13"
+        },
+        {
+          "key": "transport",
+          "title": "Transport and Structures",
+          "description": "Aluminium alloys combine low weight with useful strength in aircraft, vehicles and building parts.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/13"
+        },
+        {
+          "key": "power-lines",
+          "title": "Power Lines",
+          "description": "Aluminium conducts electricity and is used in electrical transmission cables.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/13"
+        }
+      ]
+    },
+    "14": {
+      "source": "https://periodic-table.rsc.org/element/14",
+      "cards": [
+        {
+          "key": "electronics",
+          "title": "Electronic Chips",
+          "description": "Very pure silicon is used to make chips that control electrical signals.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/14"
+        },
+        {
+          "key": "silicones",
+          "title": "Sealants and Lubricants",
+          "description": "Silicones are silicon-containing materials used in waterproof sealants and some lubricants.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/14"
+        },
+        {
+          "key": "metal-alloys",
+          "title": "Metal Alloys",
+          "description": "Silicon is added to aluminium and iron to make useful engineering alloys.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/14"
+        }
+      ]
+    },
+    "15": {
+      "source": "https://periodic-table.rsc.org/element/15",
+      "cards": [
+        {
+          "key": "fertilizers",
+          "title": "Fertilizers",
+          "description": "Phosphate compounds supply phosphorus in many fertilizers used to support plant growth.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/15"
+        },
+        {
+          "key": "safety-matches",
+          "title": "Safety Matches",
+          "description": "Red phosphorus is used on the striking surface of safety-match boxes.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/15"
+        },
+        {
+          "key": "glass-ceramics",
+          "title": "Glass and Ceramics",
+          "description": "Phosphates are used in making some specialty glasses and fine ceramics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/15"
+        }
+      ]
+    },
+    "16": {
+      "source": "https://periodic-table.rsc.org/element/16",
+      "cards": [
+        {
+          "key": "sulfuric-acid",
+          "title": "Sulfuric Acid",
+          "description": "Sulfur is a starting material for sulfuric acid, widely used in chemical and fertilizer production.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/16"
+        },
+        {
+          "key": "rubber",
+          "title": "Durable Rubber",
+          "description": "Sulfur helps join rubber molecules together, making many rubber products stronger and more durable.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/16"
+        },
+        {
+          "key": "gas-odor",
+          "title": "Gas-Leak Odor",
+          "description": "Some sulfur-containing compounds give otherwise hard-to-notice fuel gases a distinctive smell.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/16"
+        }
+      ]
+    },
+    "17": {
+      "source": "https://periodic-table.rsc.org/element/17",
+      "cards": [
+        {
+          "key": "water",
+          "title": "Water Disinfection",
+          "description": "Chlorine and chlorine compounds help control harmful microbes in drinking water and swimming pools.",
+          "material": "element",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/17"
+        },
+        {
+          "key": "pvc",
+          "title": "PVC Plastic",
+          "description": "Chlorine is used to make PVC, a plastic found in pipes, window frames and cable insulation.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/17"
+        },
+        {
+          "key": "chemical-production",
+          "title": "Chemical Production",
+          "description": "Chlorine-containing chemicals are used in many manufacturing processes, including making medicines.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/17"
+        }
+      ]
+    },
+    "18": {
+      "source": "https://periodic-table.rsc.org/element/18",
+      "cards": [
+        {
+          "key": "welding",
+          "title": "Welding Shield Gas",
+          "description": "Argon surrounds hot welds to help keep them from reacting with oxygen in the air.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/18"
+        },
+        {
+          "key": "windows",
+          "title": "Insulated Windows",
+          "description": "Argon fills the gap between panes in some insulating windows.",
+          "material": "element",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/18"
+        },
+        {
+          "key": "lighting",
+          "title": "Lighting",
+          "description": "Argon is used inside several kinds of lamps, including some filament and fluorescent bulbs.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/18"
+        }
+      ]
+    },
+    "19": {
+      "source": "https://periodic-table.rsc.org/element/19",
+      "cards": [
+        {
+          "key": "fertilizers",
+          "title": "Fertilizers",
+          "description": "Potassium salts provide an important plant nutrient in many fertilizers.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/19"
+        },
+        {
+          "key": "soaps",
+          "title": "Liquid Soaps",
+          "description": "Potassium hydroxide is used in making liquid soaps and detergents.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/19"
+        },
+        {
+          "key": "glass",
+          "title": "Glassmaking",
+          "description": "Potassium carbonate is an ingredient in some types of glass.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/19"
+        }
+      ]
+    },
+    "20": {
+      "source": "https://periodic-table.rsc.org/element/20",
+      "cards": [
+        {
+          "key": "construction",
+          "title": "Cement and Plaster",
+          "description": "Calcium compounds in limestone and gypsum are important building materials and ingredients for cement and plaster.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/20"
+        },
+        {
+          "key": "metals",
+          "title": "Metal Processing",
+          "description": "Calcium metal is used in producing or improving some other metals and metal mixtures.",
+          "material": "element",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/20"
+        },
+        {
+          "key": "water-soil",
+          "title": "Water and Soil Treatment",
+          "description": "Lime, a calcium compound, can reduce acidity in water treatment and soil conditioning.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/20"
+        }
+      ]
+    },
+    "21": {
+      "source": "https://periodic-table.rsc.org/element/21",
+      "cards": [
+        {
+          "key": "alloys",
+          "title": "Specialized Alloys",
+          "description": "Small additions of scandium to aluminium are used in some lightweight sporting goods and aircraft parts.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/21"
+        },
+        {
+          "key": "lamps",
+          "title": "Bright Lamps",
+          "description": "Scandium iodide helps certain lamps produce bright light that resembles daylight.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/21"
+        },
+        {
+          "key": "tracers",
+          "title": "Research Tracers",
+          "description": "Scandium-46 has been used to track material flow and locate leaks in specialized industrial studies.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/21"
+        }
+      ]
+    },
+    "22": {
+      "source": "https://periodic-table.rsc.org/element/22",
+      "cards": [
+        {
+          "key": "aircraft",
+          "title": "Aircraft Components",
+          "description": "Titanium alloys are used in strong, lightweight aircraft and spacecraft parts.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/22"
+        },
+        {
+          "key": "implants",
+          "title": "Medical Implants",
+          "description": "Titanium is used in joint replacements and dental implants because it resists corrosion and works well with bone.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/22"
+        },
+        {
+          "key": "white-pigment",
+          "title": "White Pigment",
+          "description": "Titanium dioxide is a bright white pigment used in paint, paper and plastics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/22"
+        },
+        {
+          "key": "seawater",
+          "title": "Seawater Equipment",
+          "description": "Titanium resists seawater corrosion, making it useful in marine equipment and plants that remove salt from seawater.",
+          "material": "element",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/22"
+        }
+      ]
+    },
+    "23": {
+      "source": "https://periodic-table.rsc.org/element/23",
+      "cards": [
+        {
+          "key": "steel",
+          "title": "Tough Steel",
+          "description": "Vanadium additions help make steels used in tools, axles and other highly stressed parts.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/23"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Vanadium oxide is used as a catalyst, a material that helps chemical reactions happen faster.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/23"
+        },
+        {
+          "key": "pigments",
+          "title": "Glass and Ceramic Colors",
+          "description": "Vanadium compounds provide colors in some glass and ceramic products.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/23"
+        }
+      ]
+    },
+    "24": {
+      "source": "https://periodic-table.rsc.org/element/24",
+      "cards": [
+        {
+          "key": "stainless-steel",
+          "title": "Stainless Steel",
+          "description": "Chromium helps steel resist rust and is a key ingredient in stainless steel.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/24"
+        },
+        {
+          "key": "plating",
+          "title": "Protective Plating",
+          "description": "Thin chromium coatings give some metal and plastic parts a bright, durable surface.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/24"
+        },
+        {
+          "key": "pigments",
+          "title": "Colored Materials",
+          "description": "Chromium compounds provide colors for some paints, glass and ceramics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/24"
+        }
+      ]
+    },
+    "25": {
+      "source": "https://periodic-table.rsc.org/element/25",
+      "cards": [
+        {
+          "key": "steel",
+          "title": "Stronger Steel",
+          "description": "Manganese improves the strength and wear resistance of many steels.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/25"
+        },
+        {
+          "key": "aluminium-alloys",
+          "title": "Aluminium Alloys",
+          "description": "Small manganese additions help aluminium alloys resist corrosion, including alloys used for drink cans.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/25"
+        },
+        {
+          "key": "glass",
+          "title": "Glass Processing",
+          "description": "Manganese compounds help control unwanted colors in glass and are used in ceramics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/25"
+        }
+      ]
+    },
+    "26": {
+      "source": "https://periodic-table.rsc.org/element/26",
+      "cards": [
+        {
+          "key": "construction",
+          "title": "Buildings and Infrastructure",
+          "description": "Iron-based steel is used for beams, reinforced concrete and many other structures.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/26"
+        },
+        {
+          "key": "tools",
+          "title": "Tools and Machinery",
+          "description": "Iron alloys provide useful strength and toughness in tools, engines and industrial equipment.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/26"
+        },
+        {
+          "key": "stainless-products",
+          "title": "Stainless Products",
+          "description": "Iron mixed with chromium and other metals makes stainless steel for equipment, cutlery and architecture.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/26"
+        }
+      ]
+    },
+    "27": {
+      "source": "https://periodic-table.rsc.org/element/27",
+      "cards": [
+        {
+          "key": "magnets",
+          "title": "Permanent Magnets",
+          "description": "Cobalt-containing alloys are used to make strong permanent magnets.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/27"
+        },
+        {
+          "key": "turbines",
+          "title": "High-Temperature Alloys",
+          "description": "Cobalt alloys keep useful strength in hot parts such as turbine components.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/27"
+        },
+        {
+          "key": "blue-colors",
+          "title": "Blue Pigments",
+          "description": "Cobalt compounds give a strong blue color to some glass, ceramics and paints.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/27"
+        },
+        {
+          "key": "radiation-sources",
+          "title": "Cobalt-60 Sources",
+          "description": "Cobalt-60 provides radiation for specialized medical and industrial applications.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/27"
+        }
+      ]
+    },
+    "28": {
+      "source": "https://periodic-table.rsc.org/element/28",
+      "cards": [
+        {
+          "key": "stainless-steel",
+          "title": "Stainless Steel",
+          "description": "Nickel is added to many stainless steels to improve useful properties, including corrosion resistance.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/28"
+        },
+        {
+          "key": "batteries",
+          "title": "Rechargeable Batteries",
+          "description": "Nickel compounds are used in batteries such as nickel-metal-hydride cells.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/28"
+        },
+        {
+          "key": "heating",
+          "title": "Heating Elements",
+          "description": "Nickel-chromium alloys are used in heating elements, including those in ovens and toasters.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/28"
+        }
+      ]
+    },
+    "29": {
+      "source": "https://periodic-table.rsc.org/element/29",
+      "cards": [
+        {
+          "key": "wiring",
+          "title": "Electrical Wiring",
+          "description": "Copper carries electricity efficiently and is used in wires, cables and motors.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/29"
+        },
+        {
+          "key": "buildings",
+          "title": "Plumbing and Roofing",
+          "description": "Copper is used in pipes, roofing and other building parts.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/29"
+        },
+        {
+          "key": "alloys",
+          "title": "Brass and Bronze",
+          "description": "Copper mixed with zinc makes brass; copper mixed with tin makes bronze.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/29"
+        }
+      ]
+    },
+    "30": {
+      "source": "https://periodic-table.rsc.org/element/30",
+      "cards": [
+        {
+          "key": "galvanizing",
+          "title": "Rust Protection",
+          "description": "Zinc coatings protect iron and steel from rusting in a process called galvanizing.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/30"
+        },
+        {
+          "key": "alloys",
+          "title": "Metal Alloys",
+          "description": "Zinc is an ingredient in brass and in alloys used for accurately shaped metal parts.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/30"
+        },
+        {
+          "key": "oxide",
+          "title": "Zinc Oxide Products",
+          "description": "Zinc oxide is used in products including rubber, paints and some cosmetics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/30"
+        }
+      ]
+    },
+    "31": {
+      "source": "https://periodic-table.rsc.org/element/31",
+      "cards": [
+        {
+          "key": "electronics",
+          "title": "Electronic Devices",
+          "description": "Gallium arsenide and gallium nitride are materials used to control electricity in electronic devices.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/31"
+        },
+        {
+          "key": "light",
+          "title": "LEDs and Solar Cells",
+          "description": "Gallium compounds are used in light-emitting diodes and some high-performance solar cells.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/31"
+        },
+        {
+          "key": "low-melting",
+          "title": "Low-Melting Alloys",
+          "description": "Gallium is used in metal mixtures that melt at relatively low temperatures.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/31"
+        }
+      ]
+    },
+    "32": {
+      "source": "https://periodic-table.rsc.org/element/32",
+      "cards": [
+        {
+          "key": "infrared",
+          "title": "Infrared Optics",
+          "description": "Germanium and germanium oxide transmit infrared light, making them useful in optical instruments.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/32"
+        },
+        {
+          "key": "glass",
+          "title": "Special Optical Glass",
+          "description": "Germanium oxide helps make glass for certain camera and microscope lenses.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/32"
+        },
+        {
+          "key": "alloys",
+          "title": "Silver Alloys",
+          "description": "Small amounts of germanium can help silver alloys resist tarnishing.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/32"
+        }
+      ]
+    },
+    "33": {
+      "source": "https://periodic-table.rsc.org/element/33",
+      "cards": [
+        {
+          "key": "electronics",
+          "title": "Semiconductor Materials",
+          "description": "Arsenic is used in materials such as gallium arsenide and to adjust the electrical behavior of semiconductors.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/33"
+        },
+        {
+          "key": "glass",
+          "title": "Special Glass",
+          "description": "Arsenic compounds have specialized uses in glass manufacture.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/33"
+        },
+        {
+          "key": "alloys",
+          "title": "Metal Hardening",
+          "description": "Arsenic can be added to some metal mixtures to increase hardness.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/33"
+        }
+      ]
+    },
+    "34": {
+      "source": "https://periodic-table.rsc.org/element/34",
+      "cards": [
+        {
+          "key": "glass",
+          "title": "Glass Colors",
+          "description": "Selenium compounds help remove unwanted color from glass or give it red or bronze tones.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/34"
+        },
+        {
+          "key": "pigments",
+          "title": "Ceramic and Plastic Pigments",
+          "description": "Selenium compounds provide colors in some ceramics, paints and plastics.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/34"
+        },
+        {
+          "key": "shampoos",
+          "title": "Anti-Dandruff Products",
+          "description": "Selenium compounds are ingredients in some anti-dandruff shampoos.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/34"
+        }
+      ]
+    },
+    "35": {
+      "source": "https://periodic-table.rsc.org/element/35",
+      "preservedCustom": true,
+      "cards": [
+        {
+          "key": "flame-retardants",
+          "title": "Flame Retardants",
+          "description": "Some bromine-containing compounds help materials resist burning; some have raised environmental concerns.",
+          "source": "https://periodic-table.rsc.org/element/35",
+          "preservedCustom": true
+        },
+        {
+          "key": "film-photography",
+          "title": "Film Photography",
+          "description": "Light-sensitive silver bromide is used in photographic film.",
+          "source": "https://periodic-table.rsc.org/element/35",
+          "preservedCustom": true
+        },
+        {
+          "key": "drilling-fluids",
+          "title": "Drilling Fluids",
+          "description": "Dense solutions of bromide salts (compounds containing bromine) are used in some oil and gas well fluids.",
+          "source": "https://periodic-table.rsc.org/element/35",
+          "preservedCustom": true
+        },
+        {
+          "key": "chemical-manufacturing",
+          "title": "Chemical Manufacturing",
+          "description": "Bromine compounds are used in steps that make medicines and other chemicals.",
+          "source": "https://periodic-table.rsc.org/element/35",
+          "preservedCustom": true
+        }
+      ]
+    },
+    "36": {
+      "source": "https://periodic-table.rsc.org/element/36",
+      "cards": [
+        {
+          "key": "lamps",
+          "title": "Specialized Lighting",
+          "description": "Krypton is used in some lamps and high-speed photographic flash equipment.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/36"
+        },
+        {
+          "key": "lasers",
+          "title": "Ultraviolet Lasers",
+          "description": "Krypton fluoride is used in certain specialized lasers.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/36"
+        }
+      ]
+    },
+    "37": {
+      "source": "https://periodic-table.rsc.org/element/37",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Scientific Research",
+          "description": "Rubidium has limited everyday use; it is mainly used in specialized research.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/37"
+        },
+        {
+          "key": "photocells",
+          "title": "Specialized Electronics",
+          "description": "Rubidium has been used in light-sensitive cells and other specialized electronic applications.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/37"
+        }
+      ]
+    },
+    "38": {
+      "source": "https://periodic-table.rsc.org/element/38",
+      "cards": [
+        {
+          "key": "fireworks",
+          "title": "Red Fireworks",
+          "description": "Strontium salts give many fireworks and signal flares their red color.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/38"
+        },
+        {
+          "key": "glowing-materials",
+          "title": "Glow-in-the-Dark Materials",
+          "description": "Strontium aluminate stores light energy and releases it slowly in glow-in-the-dark products.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/38"
+        },
+        {
+          "key": "magnets",
+          "title": "Ferrite Magnets",
+          "description": "Strontium-containing materials are used in ferrite magnets.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/38"
+        }
+      ]
+    },
+    "39": {
+      "source": "https://periodic-table.rsc.org/element/39",
+      "cards": [
+        {
+          "key": "lasers",
+          "title": "Laser Materials",
+          "description": "Yttrium-aluminium garnet, often called YAG, is used in some powerful lasers.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/39"
+        },
+        {
+          "key": "alloys",
+          "title": "Stronger Metal Alloys",
+          "description": "Yttrium additions improve the properties of some aluminium and magnesium alloys.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/39"
+        },
+        {
+          "key": "optical-glass",
+          "title": "Optical Glass",
+          "description": "Yttrium oxide helps some optical glass resist heat and mechanical shock.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/39"
+        }
+      ]
+    },
+    "40": {
+      "source": "https://periodic-table.rsc.org/element/40",
+      "cards": [
+        {
+          "key": "reactors",
+          "title": "Nuclear Fuel Tubing",
+          "description": "Zirconium alloys form protective tubing around fuel in many nuclear reactors.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/40"
+        },
+        {
+          "key": "ceramics",
+          "title": "Strong Ceramics",
+          "description": "Zirconium oxide is used in durable, heat-resistant ceramic products.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/40"
+        },
+        {
+          "key": "gems",
+          "title": "Cubic Zirconia",
+          "description": "Cubic zirconia is a manufactured zirconium-oxide gemstone used in jewelry.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/40"
+        }
+      ]
+    },
+    "41": {
+      "source": "https://periodic-table.rsc.org/element/41",
+      "cards": [
+        {
+          "key": "magnets",
+          "title": "Superconducting Magnets",
+          "description": "Niobium-containing materials are used in strong magnets for MRI scanners and scientific equipment.",
+          "material": "alloy",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/41"
+        },
+        {
+          "key": "steel",
+          "title": "High-Strength Steel",
+          "description": "Niobium improves steels used in structures, pipelines and other demanding applications.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/41"
+        },
+        {
+          "key": "lenses",
+          "title": "Thinner Optical Lenses",
+          "description": "Niobium oxides help some optical glasses bend light strongly, allowing thinner lenses.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/41"
+        }
+      ]
+    },
+    "42": {
+      "source": "https://periodic-table.rsc.org/element/42",
+      "cards": [
+        {
+          "key": "steel",
+          "title": "Engineering Steel",
+          "description": "Molybdenum helps steel resist heat, wear and corrosion in engine and tool parts.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/42"
+        },
+        {
+          "key": "lubricants",
+          "title": "Lubricants",
+          "description": "Molybdenum disulfide reduces friction as an additive in some lubricants.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/42"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Molybdenum-containing catalysts help reactions used in petroleum processing.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/42"
+        }
+      ]
+    },
+    "43": {
+      "source": "https://periodic-table.rsc.org/element/43",
+      "cards": [
+        {
+          "key": "medical-imaging",
+          "title": "Medical Imaging",
+          "description": "Technetium-99m is used in medical scans. The m means it is a short-lived excited form of the nucleus.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/43"
+        },
+        {
+          "key": "corrosion-studies",
+          "title": "Specialized Corrosion Studies",
+          "description": "Technetium has been studied for protecting steel from corrosion; its radioactivity limits practical use.",
+          "material": "research",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/43"
+        }
+      ]
+    },
+    "44": {
+      "source": "https://periodic-table.rsc.org/element/44",
+      "cards": [
+        {
+          "key": "electronics",
+          "title": "Electronic Components",
+          "description": "Ruthenium is used in small resistors and durable electrical contacts.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/44"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Ruthenium-containing catalysts help make chemicals such as ammonia and acetic acid.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/44"
+        },
+        {
+          "key": "alloys",
+          "title": "Hard-Wearing Alloys",
+          "description": "Ruthenium hardens some platinum and palladium alloys used in contacts and jewelry.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/44"
+        }
+      ]
+    },
+    "45": {
+      "source": "https://periodic-table.rsc.org/element/45",
+      "cards": [
+        {
+          "key": "exhaust",
+          "title": "Exhaust Treatment",
+          "description": "Rhodium helps catalytic converters remove nitrogen oxides from vehicle exhaust.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/45"
+        },
+        {
+          "key": "reflectors",
+          "title": "Reflective Coatings",
+          "description": "Rhodium coatings are used on some mirrors and reflectors.",
+          "material": "element",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/45"
+        },
+        {
+          "key": "contacts",
+          "title": "Electrical Contacts",
+          "description": "Rhodium is used in contacts that need low electrical resistance and good corrosion resistance.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/45"
+        }
+      ]
+    },
+    "46": {
+      "source": "https://periodic-table.rsc.org/element/46",
+      "cards": [
+        {
+          "key": "exhaust",
+          "title": "Catalytic Converters",
+          "description": "Palladium helps chemical reactions that reduce harmful substances in vehicle exhaust.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/46"
+        },
+        {
+          "key": "electronics",
+          "title": "Electronic Components",
+          "description": "Palladium is used in certain electronic components, including layered ceramic capacitors.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/46"
+        },
+        {
+          "key": "jewelry",
+          "title": "Jewelry Alloys",
+          "description": "Palladium is used in jewelry and in some white-gold mixtures.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/46"
+        }
+      ]
+    },
+    "47": {
+      "source": "https://periodic-table.rsc.org/element/47",
+      "cards": [
+        {
+          "key": "jewelry",
+          "title": "Jewelry and Tableware",
+          "description": "Silver alloys such as sterling silver are used in jewelry and tableware.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/47"
+        },
+        {
+          "key": "electronics",
+          "title": "Electrical Contacts",
+          "description": "Silver conducts electricity well and is used in contacts and some printed circuits.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/47"
+        },
+        {
+          "key": "mirrors",
+          "title": "Reflective Surfaces",
+          "description": "Silver coatings make highly reflective surfaces for some mirrors.",
+          "material": "element",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/47"
+        }
+      ]
+    },
+    "48": {
+      "source": "https://periodic-table.rsc.org/element/48",
+      "cards": [
+        {
+          "key": "batteries",
+          "title": "Specialized Batteries",
+          "description": "Cadmium compounds are used in nickel-cadmium batteries, though many applications have shifted to alternatives.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/48"
+        },
+        {
+          "key": "coatings",
+          "title": "Protective Coatings",
+          "description": "Cadmium plating has specialized uses on critical parts; toxicity limits its applications.",
+          "material": "element",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/48"
+        },
+        {
+          "key": "neutrons",
+          "title": "Neutron Absorption",
+          "description": "Cadmium absorbs neutrons and has been used in nuclear-reactor control components.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/48"
+        }
+      ]
+    },
+    "49": {
+      "source": "https://periodic-table.rsc.org/element/49",
+      "cards": [
+        {
+          "key": "screens",
+          "title": "Touchscreens and Displays",
+          "description": "Indium tin oxide is transparent and conducts electricity, useful in many screens and display coatings.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/49"
+        },
+        {
+          "key": "electronics",
+          "title": "Semiconductors",
+          "description": "Indium compounds are used in electronic materials that control electrical signals.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/49"
+        },
+        {
+          "key": "alloys",
+          "title": "Low-Melting Alloys",
+          "description": "Indium-containing alloys have specialized uses in devices that respond to heat.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/49"
+        }
+      ]
+    },
+    "50": {
+      "source": "https://periodic-table.rsc.org/element/50",
+      "cards": [
+        {
+          "key": "solder",
+          "title": "Solder",
+          "description": "Tin-based solder joins metal parts, including many electronic connections.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/50"
+        },
+        {
+          "key": "coatings",
+          "title": "Protective Coatings",
+          "description": "A thin tin coating helps protect the steel used in some food cans.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/50"
+        },
+        {
+          "key": "glass",
+          "title": "Flat Window Glass",
+          "description": "Floating hot glass on molten tin helps produce smooth, flat sheets of glass.",
+          "material": "element",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/50"
+        }
+      ]
+    },
+    "51": {
+      "source": "https://periodic-table.rsc.org/element/51",
+      "cards": [
+        {
+          "key": "fire-retardants",
+          "title": "Flame-Retardant Materials",
+          "description": "Antimony compounds are used in some materials designed to resist burning.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/51"
+        },
+        {
+          "key": "batteries",
+          "title": "Lead Alloys",
+          "description": "Antimony strengthens some lead alloys, including those used in batteries.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/51"
+        },
+        {
+          "key": "electronics",
+          "title": "Electronic Devices",
+          "description": "Antimony-containing materials are used in some infrared detectors and other electronic devices.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/51"
+        }
+      ]
+    },
+    "52": {
+      "source": "https://periodic-table.rsc.org/element/52",
+      "cards": [
+        {
+          "key": "solar-cells",
+          "title": "Solar Cells",
+          "description": "Tellurium-containing materials are used in some types of solar cells.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/52"
+        },
+        {
+          "key": "alloys",
+          "title": "Easier-to-Machine Alloys",
+          "description": "Tellurium additions help some copper and steel alloys be cut and shaped more easily.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/52"
+        },
+        {
+          "key": "optical-storage",
+          "title": "Rewritable Discs",
+          "description": "Tellurium-containing materials have been used in rewritable CDs and DVDs.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/52"
+        }
+      ]
+    },
+    "53": {
+      "source": "https://periodic-table.rsc.org/element/53",
+      "cards": [
+        {
+          "key": "iodized-salt",
+          "title": "Iodized Salt",
+          "description": "Small amounts of iodide are added to some table salt to help prevent iodine deficiency.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/53"
+        },
+        {
+          "key": "disinfection",
+          "title": "Disinfectants",
+          "description": "Iodine-containing compounds are used in some disinfectants.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/53"
+        },
+        {
+          "key": "displays",
+          "title": "Display Filters",
+          "description": "Iodine is used to make light-polarizing filters for liquid-crystal displays.",
+          "material": "element",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/53"
+        }
+      ]
+    },
+    "54": {
+      "source": "https://periodic-table.rsc.org/element/54",
+      "cards": [
+        {
+          "key": "lamps",
+          "title": "Specialized Lamps",
+          "description": "Xenon produces bright light in some flash lamps and other specialized light sources.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/54"
+        },
+        {
+          "key": "space-propulsion",
+          "title": "Spacecraft Propulsion",
+          "description": "Some spacecraft use electrically accelerated xenon ions, or charged atoms, for propulsion.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/54"
+        },
+        {
+          "key": "chip-making",
+          "title": "Chip Manufacturing",
+          "description": "Xenon difluoride is used to etch silicon in some microchip manufacturing processes.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/54"
+        }
+      ]
+    },
+    "55": {
+      "source": "https://periodic-table.rsc.org/element/55",
+      "cards": [
+        {
+          "key": "clocks",
+          "title": "Atomic Clocks",
+          "description": "Cesium atoms provide a highly repeatable signal used to measure time in atomic clocks.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/55"
+        },
+        {
+          "key": "drilling",
+          "title": "Drilling Fluids",
+          "description": "Cesium compounds are used in specialized fluids for drilling wells.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/55"
+        },
+        {
+          "key": "glass",
+          "title": "Optical Glass",
+          "description": "Cesium compounds are ingredients in some specialized optical glass.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/55"
+        }
+      ]
+    },
+    "56": {
+      "source": "https://periodic-table.rsc.org/element/56",
+      "cards": [
+        {
+          "key": "drilling",
+          "title": "Drilling Fluids",
+          "description": "Barium sulfate adds weight to some oil and gas well drilling fluids.",
+          "material": "compound",
+          "icon": "liquid",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/56"
+        },
+        {
+          "key": "xray",
+          "title": "X-ray Contrast",
+          "description": "Barium sulfate is used in specialized preparations that help parts of the digestive system show up on X-rays.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/56"
+        },
+        {
+          "key": "fireworks",
+          "title": "Green Fireworks",
+          "description": "Barium salts give some fireworks their green color.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/56"
+        }
+      ]
+    },
+    "57": {
+      "source": "https://periodic-table.rsc.org/element/57",
+      "cards": [
+        {
+          "key": "optical-glass",
+          "title": "Optical Glass",
+          "description": "Lanthanum oxide improves the optical properties of some specialty lenses.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/57"
+        },
+        {
+          "key": "batteries",
+          "title": "Rechargeable Batteries",
+          "description": "Lanthanum-containing metal alloys are used in nickel-metal-hydride batteries.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/57"
+        },
+        {
+          "key": "catalysts",
+          "title": "Refinery Catalysts",
+          "description": "Lanthanum compounds help chemical reactions used in petroleum refining.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/57"
+        }
+      ]
+    },
+    "58": {
+      "source": "https://periodic-table.rsc.org/element/58",
+      "cards": [
+        {
+          "key": "lighter-flints",
+          "title": "Lighter Flints",
+          "description": "Cerium-containing metal mixtures make sparks and are used in some lighter flints.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/58"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Cerium oxides help reactions in applications such as vehicle exhaust treatment and self-cleaning oven coatings.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/58"
+        },
+        {
+          "key": "pigments",
+          "title": "Red Pigments",
+          "description": "Cerium sulfide is used as a red pigment in specialized materials.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/58"
+        }
+      ]
+    },
+    "59": {
+      "source": "https://periodic-table.rsc.org/element/59",
+      "cards": [
+        {
+          "key": "alloys",
+          "title": "Aircraft Alloys",
+          "description": "Praseodymium helps make strong magnesium alloys used in aircraft engines.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/59"
+        },
+        {
+          "key": "magnets",
+          "title": "Permanent Magnets",
+          "description": "Praseodymium is used in some alloys for permanent magnets.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/59"
+        },
+        {
+          "key": "glass",
+          "title": "Colored and Filter Glass",
+          "description": "Praseodymium compounds color glass and help make special glass used by welders and glassworkers.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/59"
+        }
+      ]
+    },
+    "60": {
+      "source": "https://periodic-table.rsc.org/element/60",
+      "cards": [
+        {
+          "key": "magnets",
+          "title": "Strong Magnets",
+          "description": "Neodymium-iron-boron magnets are used in motors, speakers and many other devices.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/60"
+        },
+        {
+          "key": "lasers",
+          "title": "Laser Materials",
+          "description": "Neodymium-containing glass is used in some lasers.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/60"
+        },
+        {
+          "key": "filter-glass",
+          "title": "Protective Filter Glass",
+          "description": "Neodymium is used with praseodymium in glass that filters selected light during glassworking and welding.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/60"
+        }
+      ]
+    },
+    "61": {
+      "source": "https://periodic-table.rsc.org/element/61",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Scientific Research",
+          "description": "Promethium is mainly used in research because it is radioactive and available only in limited amounts.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/61"
+        },
+        {
+          "key": "batteries",
+          "title": "Specialized Power Sources",
+          "description": "Promethium has been used in small power sources that convert radioactive-decay energy into electricity.",
+          "material": "isotope",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/61"
+        },
+        {
+          "key": "instruments",
+          "title": "Measuring Instruments",
+          "description": "Promethium radiation sources have specialized uses in measuring instruments.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/61"
+        }
+      ]
+    },
+    "62": {
+      "source": "https://periodic-table.rsc.org/element/62",
+      "cards": [
+        {
+          "key": "magnets",
+          "title": "Heat-Resistant Magnets",
+          "description": "Samarium-cobalt magnets retain useful magnetism at relatively high temperatures.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/62"
+        },
+        {
+          "key": "glass",
+          "title": "Optical Glass",
+          "description": "Samarium compounds are used in some infrared-absorbing glass and other optical materials.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/62"
+        },
+        {
+          "key": "reactors",
+          "title": "Neutron Absorption",
+          "description": "Samarium absorbs neutrons and is used in specialized nuclear applications.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/62"
+        }
+      ]
+    },
+    "63": {
+      "source": "https://periodic-table.rsc.org/element/63",
+      "cards": [
+        {
+          "key": "lighting",
+          "title": "Light-Emitting Materials",
+          "description": "Europium compounds help produce useful colors in some lamps and display materials.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/63"
+        },
+        {
+          "key": "security",
+          "title": "Banknote Security",
+          "description": "Europium-containing materials can glow under ultraviolet light and are used in some banknote security features.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/63"
+        },
+        {
+          "key": "reactors",
+          "title": "Neutron Absorption",
+          "description": "Europium absorbs neutrons and has specialized uses in reactor-control materials.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/63"
+        }
+      ]
+    },
+    "64": {
+      "source": "https://periodic-table.rsc.org/element/64",
+      "cards": [
+        {
+          "key": "mri",
+          "title": "MRI Contrast",
+          "description": "Gadolinium compounds are used in some contrast agents that improve MRI images.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/64"
+        },
+        {
+          "key": "reactors",
+          "title": "Neutron Absorption",
+          "description": "Gadolinium absorbs neutrons and is used in nuclear-reactor materials.",
+          "material": "element",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/64"
+        },
+        {
+          "key": "alloys",
+          "title": "Specialized Alloys",
+          "description": "Gadolinium additions improve some metal alloys and magnetic materials.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/64"
+        }
+      ]
+    },
+    "65": {
+      "source": "https://periodic-table.rsc.org/element/65",
+      "cards": [
+        {
+          "key": "lighting",
+          "title": "Lighting Materials",
+          "description": "Terbium compounds are used in some lamps and other light-producing materials.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/65"
+        },
+        {
+          "key": "lasers",
+          "title": "Laser Materials",
+          "description": "Terbium-containing materials have specialized uses in laser devices.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/65"
+        },
+        {
+          "key": "responsive-alloys",
+          "title": "Magnetically Responsive Alloys",
+          "description": "Some terbium-containing alloys change length in a magnetic field, useful in specialized devices.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/65"
+        }
+      ]
+    },
+    "66": {
+      "source": "https://periodic-table.rsc.org/element/66",
+      "cards": [
+        {
+          "key": "magnets",
+          "title": "High-Temperature Magnets",
+          "description": "Dysprosium helps some neodymium magnets resist losing magnetism when they get hot.",
+          "material": "alloy",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/66"
+        },
+        {
+          "key": "lamps",
+          "title": "Bright Lamps",
+          "description": "Dysprosium iodide helps certain discharge lamps produce intense light.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/66"
+        },
+        {
+          "key": "reactors",
+          "title": "Reactor-Control Materials",
+          "description": "Dysprosium-containing materials absorb neutrons in specialized reactor components.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/66"
+        }
+      ]
+    },
+    "67": {
+      "source": "https://periodic-table.rsc.org/element/67",
+      "cards": [
+        {
+          "key": "reactors",
+          "title": "Neutron Absorption",
+          "description": "Holmium absorbs neutrons and can help control nuclear reactions in specialized equipment.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/67"
+        },
+        {
+          "key": "magnets",
+          "title": "Magnetic Alloys",
+          "description": "Holmium is used in some specialized magnetic alloys.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/67"
+        }
+      ]
+    },
+    "68": {
+      "source": "https://periodic-table.rsc.org/element/68",
+      "cards": [
+        {
+          "key": "fiber-optics",
+          "title": "Fiber-Optic Amplifiers",
+          "description": "Erbium added to glass fibers helps strengthen light signals in communication cables.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/68"
+        },
+        {
+          "key": "glass",
+          "title": "Colored Glass",
+          "description": "Erbium oxide gives some glass a pink color and is also used in special optical glass.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/68"
+        },
+        {
+          "key": "alloys",
+          "title": "Metal Processing",
+          "description": "Erbium additions can make certain metal alloys easier to work.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/68"
+        }
+      ]
+    },
+    "69": {
+      "source": "https://periodic-table.rsc.org/element/69",
+      "cards": [
+        {
+          "key": "lasers",
+          "title": "Specialized Lasers",
+          "description": "Thulium is used in some lasers, including lasers with surgical applications.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/69"
+        },
+        {
+          "key": "xray",
+          "title": "Portable X-ray Sources",
+          "description": "Radioactive thulium has been used as a radiation source in compact X-ray instruments.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/69"
+        }
+      ]
+    },
+    "70": {
+      "source": "https://periodic-table.rsc.org/element/70",
+      "cards": [
+        {
+          "key": "lasers",
+          "title": "Specialized Lasers",
+          "description": "Ytterbium-containing materials are used in some adjustable lasers.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/70"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Ytterbium compounds are used as catalysts in specialized chemical reactions.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/70"
+        }
+      ]
+    },
+    "71": {
+      "source": "https://periodic-table.rsc.org/element/71",
+      "cards": [
+        {
+          "key": "medicine",
+          "title": "Lutetium-177 Medicines",
+          "description": "Lutetium-177 is used in certain medicines that deliver radiation to cancer cells.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "established",
+          "source": "https://www.cancer.gov/about-cancer/treatment/drugs/lutetiumlu177-dotatate"
+        },
+        {
+          "key": "catalysts",
+          "title": "Specialized Catalysts",
+          "description": "Lutetium has limited uses as a catalyst in petroleum processing.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/71"
+        },
+        {
+          "key": "research",
+          "title": "Scientific Research",
+          "description": "Lutetium and its compounds are also studied in specialized scientific research.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/71"
+        }
+      ]
+    },
+    "72": {
+      "source": "https://periodic-table.rsc.org/element/72",
+      "cards": [
+        {
+          "key": "reactors",
+          "title": "Reactor Control Rods",
+          "description": "Hafnium absorbs neutrons and is used in control rods for some nuclear reactors.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/72"
+        },
+        {
+          "key": "microchips",
+          "title": "Microchip Insulation",
+          "description": "Hafnium oxide provides electrical insulation in modern microchips.",
+          "material": "compound",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/72"
+        },
+        {
+          "key": "hot-equipment",
+          "title": "High-Temperature Equipment",
+          "description": "Hafnium is used in some plasma welding torches and heat-resistant alloys.",
+          "material": "element",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/72"
+        }
+      ]
+    },
+    "73": {
+      "source": "https://periodic-table.rsc.org/element/73",
+      "cards": [
+        {
+          "key": "capacitors",
+          "title": "Electronic Capacitors",
+          "description": "Tantalum is used in compact capacitors, components that store electrical charge.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/73"
+        },
+        {
+          "key": "implants",
+          "title": "Medical Implants",
+          "description": "Tantalum is used in some surgical implants because it resists corrosion and is well tolerated by the body.",
+          "material": "element",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/73"
+        },
+        {
+          "key": "chemical-equipment",
+          "title": "Chemical Equipment",
+          "description": "Tantalum resists many corrosive substances and is used in specialized chemical-processing equipment.",
+          "material": "element",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/73"
+        }
+      ]
+    },
+    "74": {
+      "source": "https://periodic-table.rsc.org/element/74",
+      "cards": [
+        {
+          "key": "cutting-tools",
+          "title": "Hard Cutting Tools",
+          "description": "Tungsten carbide is used in durable cutting and drilling tools.",
+          "material": "compound",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/74"
+        },
+        {
+          "key": "hot-equipment",
+          "title": "High-Temperature Equipment",
+          "description": "Tungsten and its alloys are used in welding electrodes and high-temperature heating elements.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/74"
+        },
+        {
+          "key": "lamp-filaments",
+          "title": "Filament Lamps",
+          "description": "Tungsten was widely used for incandescent-lamp filaments; more efficient lighting has replaced many of these lamps.",
+          "material": "element",
+          "icon": "energy",
+          "status": "historical",
+          "source": "https://periodic-table.rsc.org/element/74"
+        }
+      ]
+    },
+    "75": {
+      "source": "https://periodic-table.rsc.org/element/75",
+      "cards": [
+        {
+          "key": "turbines",
+          "title": "Turbine Alloys",
+          "description": "Rhenium is added to some nickel alloys used in high-temperature turbine blades.",
+          "material": "alloy",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/75"
+        },
+        {
+          "key": "contacts",
+          "title": "Electrical Contacts",
+          "description": "Rhenium is used in specialized contacts that must withstand wear and electrical arcing.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/75"
+        },
+        {
+          "key": "catalysts",
+          "title": "Chemical Catalysts",
+          "description": "Rhenium-containing catalysts help certain industrial chemical reactions.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/75"
+        }
+      ]
+    },
+    "76": {
+      "source": "https://periodic-table.rsc.org/element/76",
+      "cards": [
+        {
+          "key": "hard-alloys",
+          "title": "Hard-Wearing Alloys",
+          "description": "Osmium has limited uses in very hard alloys for small, wear-resistant parts.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/76"
+        },
+        {
+          "key": "catalysts",
+          "title": "Specialized Catalysts",
+          "description": "Osmium compounds are used as catalysts in specialized chemical work.",
+          "material": "compound",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/76"
+        }
+      ]
+    },
+    "77": {
+      "source": "https://periodic-table.rsc.org/element/77",
+      "cards": [
+        {
+          "key": "spark-plugs",
+          "title": "Spark-Plug Contacts",
+          "description": "Iridium is used in some spark-plug contacts because it tolerates heat and resists chemical attack.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/77"
+        },
+        {
+          "key": "hard-alloys",
+          "title": "Hard-Wearing Alloys",
+          "description": "Iridium-containing alloys are used in specialized parts such as small bearings and pen tips.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/77"
+        }
+      ]
+    },
+    "78": {
+      "source": "https://periodic-table.rsc.org/element/78",
+      "cards": [
+        {
+          "key": "exhaust",
+          "title": "Catalytic Converters",
+          "description": "Platinum helps reactions that make vehicle exhaust less harmful.",
+          "material": "element",
+          "icon": "industry",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/78"
+        },
+        {
+          "key": "jewelry",
+          "title": "Jewelry",
+          "description": "Platinum is used in durable, corrosion-resistant jewelry.",
+          "material": "element",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/78"
+        },
+        {
+          "key": "fuel-cells",
+          "title": "Fuel Cells",
+          "description": "Platinum catalysts help reactions in some fuel cells that produce electricity.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/78"
+        }
+      ]
+    },
+    "79": {
+      "source": "https://periodic-table.rsc.org/element/79",
+      "cards": [
+        {
+          "key": "jewelry",
+          "title": "Jewelry",
+          "description": "Gold and gold alloys are widely used in jewelry.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/79"
+        },
+        {
+          "key": "electronics",
+          "title": "Electronic Connections",
+          "description": "Gold resists corrosion and is used in reliable electrical contacts and tiny chip connections.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/79"
+        },
+        {
+          "key": "decoration",
+          "title": "Gold Leaf and Coatings",
+          "description": "Very thin gold sheets and coatings decorate artwork, buildings and other objects.",
+          "material": "element",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/79"
+        }
+      ]
+    },
+    "80": {
+      "source": "https://periodic-table.rsc.org/element/80",
+      "cards": [
+        {
+          "key": "catalysts",
+          "title": "Limited Chemical Uses",
+          "description": "Mercury compounds have been used as industrial catalysts, but many mercury applications are being phased out.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/80"
+        },
+        {
+          "key": "instruments",
+          "title": "Former Measuring Instruments",
+          "description": "Mercury was widely used in thermometers and barometers; safer alternatives have replaced many of them.",
+          "material": "element",
+          "icon": "research",
+          "status": "historical",
+          "source": "https://periodic-table.rsc.org/element/80"
+        },
+        {
+          "key": "lamps",
+          "title": "Lighting Applications",
+          "description": "Mercury vapor has been used in fluorescent lighting, though many lamps are being replaced by alternatives.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/80"
+        }
+      ]
+    },
+    "81": {
+      "source": "https://periodic-table.rsc.org/element/81",
+      "cards": [
+        {
+          "key": "detectors",
+          "title": "Light-Sensitive Devices",
+          "description": "Thallium has limited uses in specialized light-sensitive electronic devices.",
+          "material": "element",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/81"
+        },
+        {
+          "key": "glass",
+          "title": "Special Optical Glass",
+          "description": "Thallium oxide is used in some glass that strongly bends light.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/81"
+        }
+      ]
+    },
+    "82": {
+      "source": "https://periodic-table.rsc.org/element/82",
+      "cards": [
+        {
+          "key": "batteries",
+          "title": "Lead-Acid Batteries",
+          "description": "Lead and lead compounds are used in lead-acid batteries, including many vehicle starter batteries.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/82"
+        },
+        {
+          "key": "shielding",
+          "title": "Radiation Shielding",
+          "description": "Lead is used in shielding that reduces exposure to X-rays and other radiation.",
+          "material": "element",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/82"
+        },
+        {
+          "key": "buildings",
+          "title": "Roofing and Building Work",
+          "description": "Lead has specialized uses in roofing and in the strips joining stained-glass pieces.",
+          "material": "element",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/82"
+        }
+      ]
+    },
+    "83": {
+      "source": "https://periodic-table.rsc.org/element/83",
+      "cards": [
+        {
+          "key": "alloys",
+          "title": "Low-Melting Alloys",
+          "description": "Bismuth helps make alloys that melt at low temperatures, useful in some solders and heat-responsive devices.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/83"
+        },
+        {
+          "key": "cosmetics",
+          "title": "Cosmetics and Pigments",
+          "description": "Bismuth compounds provide colors or pearly effects in some paints and cosmetics.",
+          "material": "compound",
+          "icon": "glass",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/83"
+        },
+        {
+          "key": "medicines",
+          "title": "Medicinal Compounds",
+          "description": "Certain bismuth compounds are ingredients in medicines for digestive problems.",
+          "material": "compound",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/83"
+        }
+      ]
+    },
+    "84": {
+      "source": "https://periodic-table.rsc.org/element/84",
+      "cards": [
+        {
+          "key": "alpha-sources",
+          "title": "Specialized Radiation Sources",
+          "description": "Polonium provides alpha radiation for specialized instruments and research.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/84"
+        },
+        {
+          "key": "static-control",
+          "title": "Static-Control Devices",
+          "description": "Polonium sources have been used to remove static electrical charge in specialized equipment.",
+          "material": "isotope",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/84"
+        }
+      ]
+    },
+    "85": {
+      "source": "https://periodic-table.rsc.org/element/85",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Astatine is used in specialized research; no broad commercial application is established here.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/85"
+        }
+      ]
+    },
+    "86": {
+      "source": "https://periodic-table.rsc.org/element/86",
+      "cards": [
+        {
+          "key": "former-treatment",
+          "title": "Limited Modern Use",
+          "description": "Radon was formerly used in cancer therapy; safer alternatives have largely replaced that application.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "historical",
+          "source": "https://periodic-table.rsc.org/element/86"
+        }
+      ]
+    },
+    "87": {
+      "source": "https://periodic-table.rsc.org/element/87",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Francium has no established everyday or commercial use; its short-lived atoms are studied in laboratories.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/87"
+        }
+      ]
+    },
+    "88": {
+      "source": "https://periodic-table.rsc.org/element/88",
+      "cards": [
+        {
+          "key": "medicine",
+          "title": "Radium-223 Medicine",
+          "description": "Radium-223 is used in a specialized medicine for certain cancers affecting bone.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/88"
+        },
+        {
+          "key": "former-paints",
+          "title": "Former Luminous Paints",
+          "description": "Radium was used in glow-in-the-dark paint, but that use was abandoned because of radiation hazards.",
+          "material": "isotope",
+          "icon": "glass",
+          "status": "historical",
+          "source": "https://periodic-table.rsc.org/element/88"
+        }
+      ]
+    },
+    "89": {
+      "source": "https://periodic-table.rsc.org/element/89",
+      "cards": [
+        {
+          "key": "medical-research",
+          "title": "Medical Research",
+          "description": "Actinium-225 is studied in treatments designed to deliver radiation to cancer cells.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://www.cancer.gov/publications/dictionaries/cancer-drug/def/actinium-ac-225-fpi-2068"
+        },
+        {
+          "key": "nuclear-research",
+          "title": "Nuclear Research",
+          "description": "Actinium is used in specialized studies of radioactive elements and alpha radiation.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/89"
+        }
+      ]
+    },
+    "90": {
+      "source": "https://periodic-table.rsc.org/element/90",
+      "cards": [
+        {
+          "key": "alloys",
+          "title": "Heat-Resistant Alloys",
+          "description": "Thorium additions improve some magnesium alloys used in demanding conditions.",
+          "material": "alloy",
+          "icon": "materials",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/90"
+        },
+        {
+          "key": "catalysts",
+          "title": "Industrial Catalysts",
+          "description": "Thorium oxide has specialized uses as an industrial catalyst.",
+          "material": "compound",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/90"
+        },
+        {
+          "key": "fuel-research",
+          "title": "Nuclear-Fuel Research",
+          "description": "Thorium is investigated as a source for nuclear fuel; this is a developing application.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/90"
+        }
+      ]
+    },
+    "91": {
+      "source": "https://periodic-table.rsc.org/element/91",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Protactinium is mainly used in scientific research rather than everyday products.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/91"
+        }
+      ]
+    },
+    "92": {
+      "source": "https://periodic-table.rsc.org/element/92",
+      "cards": [
+        {
+          "key": "fuel",
+          "title": "Nuclear Fuel",
+          "description": "Uranium fuel provides heat in many nuclear reactors, which can be used to generate electricity.",
+          "material": "element",
+          "icon": "energy",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/92"
+        },
+        {
+          "key": "isotope-production",
+          "title": "Nuclear Materials Research",
+          "description": "Uranium is a starting material in producing and studying some heavier radioactive elements.",
+          "material": "research",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/92"
+        }
+      ]
+    },
+    "93": {
+      "source": "https://periodic-table.rsc.org/element/93",
+      "cards": [
+        {
+          "key": "detectors",
+          "title": "Specialized Detectors",
+          "description": "Neptunium-237 has been used in specialized neutron-detection equipment.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/93"
+        },
+        {
+          "key": "research",
+          "title": "Nuclear Research",
+          "description": "Neptunium is mainly studied in nuclear science and radioactive-materials research.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/93"
+        }
+      ]
+    },
+    "94": {
+      "source": "https://periodic-table.rsc.org/element/94",
+      "cards": [
+        {
+          "key": "space-power",
+          "title": "Spacecraft Power",
+          "description": "Heat from plutonium-238 decay is converted into electricity for some spacecraft and planetary rovers.",
+          "material": "isotope",
+          "icon": "energy",
+          "status": "specialized",
+          "source": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/about-plutonium-238/"
+        },
+        {
+          "key": "fuel",
+          "title": "Nuclear Fuel",
+          "description": "Plutonium-containing fuels are used in some nuclear-reactor systems.",
+          "material": "isotope",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/94"
+        }
+      ]
+    },
+    "95": {
+      "source": "https://periodic-table.rsc.org/element/95",
+      "cards": [
+        {
+          "key": "smoke-alarms",
+          "title": "Smoke Alarms",
+          "description": "Americium-241 is used in some smoke alarms to help detect smoke particles.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "established",
+          "source": "https://periodic-table.rsc.org/element/95"
+        },
+        {
+          "key": "research",
+          "title": "Nuclear Research",
+          "description": "Americium is also studied in research on radioactive decay and nuclear materials.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/95"
+        }
+      ]
+    },
+    "96": {
+      "source": "https://periodic-table.rsc.org/element/96",
+      "cards": [
+        {
+          "key": "planetary-instruments",
+          "title": "Planetary Science Instruments",
+          "description": "Curium-244 sources help instruments identify elements in rocks and soil, including on Mars.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://pds.nasa.gov/ds-view/pds/viewContext.jsp?identifier=urn%3Anasa%3Apds%3Acontext%3Ainstrument%3Aapxs.msl&version=1.0"
+        },
+        {
+          "key": "research",
+          "title": "Nuclear Research",
+          "description": "Curium is used in specialized studies of heavy radioactive elements.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/96"
+        }
+      ]
+    },
+    "97": {
+      "source": "https://periodic-table.rsc.org/element/97",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Berkelium is used in heavy-element research; no routine commercial application is established here.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/97"
+        }
+      ]
+    },
+    "98": {
+      "source": "https://periodic-table.rsc.org/element/98",
+      "cards": [
+        {
+          "key": "neutron-sources",
+          "title": "Neutron Sources",
+          "description": "Some californium isotopes emit neutrons used in specialized analytical equipment.",
+          "material": "isotope",
+          "icon": "research",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/98"
+        },
+        {
+          "key": "minerals",
+          "title": "Mineral Analysis",
+          "description": "Californium neutron sources help analyze certain ores and other materials.",
+          "material": "isotope",
+          "icon": "industry",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/98"
+        },
+        {
+          "key": "wells",
+          "title": "Well Measurements",
+          "description": "Californium sources have specialized uses in locating water and oil layers in wells.",
+          "material": "isotope",
+          "icon": "liquid",
+          "status": "specialized",
+          "source": "https://periodic-table.rsc.org/element/98"
+        }
+      ]
+    },
+    "99": {
+      "source": "https://periodic-table.rsc.org/element/99",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Einsteinium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/99"
+        }
+      ]
+    },
+    "100": {
+      "source": "https://periodic-table.rsc.org/element/100",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Fermium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/100"
+        }
+      ]
+    },
+    "101": {
+      "source": "https://periodic-table.rsc.org/element/101",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Mendelevium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/101"
+        }
+      ]
+    },
+    "102": {
+      "source": "https://periodic-table.rsc.org/element/102",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Nobelium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/102"
+        }
+      ]
+    },
+    "103": {
+      "source": "https://periodic-table.rsc.org/element/103",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Lawrencium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/103"
+        }
+      ]
+    },
+    "104": {
+      "source": "https://periodic-table.rsc.org/element/104",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Rutherfordium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/104"
+        }
+      ]
+    },
+    "105": {
+      "source": "https://periodic-table.rsc.org/element/105",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Dubnium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/105"
+        }
+      ]
+    },
+    "106": {
+      "source": "https://periodic-table.rsc.org/element/106",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Seaborgium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/106"
+        }
+      ]
+    },
+    "107": {
+      "source": "https://periodic-table.rsc.org/element/107",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Bohrium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/107"
+        }
+      ]
+    },
+    "108": {
+      "source": "https://periodic-table.rsc.org/element/108",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Hassium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/108"
+        }
+      ]
+    },
+    "109": {
+      "source": "https://periodic-table.rsc.org/element/109",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Meitnerium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/109"
+        }
+      ]
+    },
+    "110": {
+      "source": "https://periodic-table.rsc.org/element/110",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Darmstadtium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/110"
+        }
+      ]
+    },
+    "111": {
+      "source": "https://periodic-table.rsc.org/element/111",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Roentgenium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/111"
+        }
+      ]
+    },
+    "112": {
+      "source": "https://periodic-table.rsc.org/element/112",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Copernicium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/112"
+        }
+      ]
+    },
+    "113": {
+      "source": "https://periodic-table.rsc.org/element/113",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Nihonium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/113"
+        }
+      ]
+    },
+    "114": {
+      "source": "https://periodic-table.rsc.org/element/114",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Flerovium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/114"
+        }
+      ]
+    },
+    "115": {
+      "source": "https://periodic-table.rsc.org/element/115",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Moscovium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/115"
+        }
+      ]
+    },
+    "116": {
+      "source": "https://periodic-table.rsc.org/element/116",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Livermorium is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/116"
+        }
+      ]
+    },
+    "117": {
+      "source": "https://periodic-table.rsc.org/element/117",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Tennessine is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/117"
+        }
+      ]
+    },
+    "118": {
+      "source": "https://periodic-table.rsc.org/element/118",
+      "cards": [
+        {
+          "key": "research",
+          "title": "Research Only",
+          "description": "Oganesson is used only in scientific research. No established everyday or commercial application is listed in the source.",
+          "material": "research",
+          "icon": "research",
+          "status": "research-only",
+          "source": "https://periodic-table.rsc.org/element/118"
+        }
+      ]
+    }
+  }
+}

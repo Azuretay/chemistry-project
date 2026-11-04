@@ -1,0 +1,34 @@
+/* Keep the established Hydrogen/Lithium two-column geometry and typography. */
+@import url("hydrogen-isotopes.css");
+body[data-isotope-listing] { background: #121212; color: #eef2f7; --isotope-surface: color-mix(in srgb, var(--selected-phase-color, #505050) 30%, #11151c); }
+body[data-isotope-listing] .dashboard-topbar { background: #181b20; border-color: var(--selected-phase-accent, #a5a5a5); }
+body[data-isotope-listing] :is(.element-header, .element-isotope-card) { border-color: color-mix(in srgb, var(--selected-phase-accent, #a5a5a5) 55%, #202020); background: var(--isotope-surface); color: #eef2f7; }
+body[data-isotope-listing] .element-tile { background: var(--selected-phase-color, #505050); border-color: var(--selected-phase-accent, #a5a5a5); color: #eef2f7; }
+body[data-isotope-listing] :is(.tile-number, .composition dt, .model-note, .figure-legend, footer) { color: #c6d1df; }
+body[data-isotope-listing] .lab-logo { color: #eef2f7; }
+body[data-isotope-listing] .element-isotope-card:is(:hover, :focus-visible) { border-color: var(--selected-phase-accent, #a5a5a5); background: color-mix(in srgb, var(--selected-phase-color, #505050) 45%, #11151c); }
+body[data-isotope-listing] .element-isotope-card[data-stability="radioactive"],
+body[data-isotope-listing] .element-isotope-card[data-stability="particle-unstable"] { background: linear-gradient(135deg, #421b2b, #29253e); border-color: #87516b; }
+body[data-isotope-listing] .element-isotope-card:is([data-stability="radioactive"], [data-stability="particle-unstable"]):is(:hover, :focus-visible) { background: linear-gradient(135deg, #52243b, #37314e); border-color: #df83b0; }
+/* Nuclear stability is independent of the parent element's bulk phase. */
+body[data-isotope-listing] .isotope-badge.stable { background: #182f50; border-color: #426ca5; color: #b8d8ff; }
+body[data-isotope-listing] .isotope-badge.unknown { background: #35383d; border-color: #777; color: #e0e4eb; }
+.element-isotope-card { min-width: 0; }
+.element-isotope-card h2 { overflow-wrap: anywhere; }
+.listing-orbit { fill: none; stroke: color-mix(in srgb, var(--selected-phase-accent, #a5a5a5) 36%, transparent); stroke-width: 1; }
+.listing-proton { fill: var(--selected-phase-color, #505050); stroke: var(--selected-phase-accent, #a5a5a5); stroke-width: 1; }
+.listing-neutron { fill: #788b9c; stroke: #d5e1eb; stroke-width: 1; }
+.listing-electron { fill: var(--selected-phase-accent, #a5a5a5); stroke: #d5e1eb; stroke-width: 1; }
+.listing-electron-track { transform-origin: 160px 160px; }
+@keyframes listing-electron-orbit { to { transform: rotate(360deg); } }
+@keyframes listing-radioactive-glow { 0%, 100% { box-shadow: 0 0 4px #b379cf10; } 50% { box-shadow: 0 0 10px #c381c526; } }
+@media (prefers-reduced-motion: no-preference) {
+    .listing-electron-track { animation: listing-electron-orbit 8s linear infinite paused; }
+    .element-isotope-card:is(:hover, :focus-visible) .listing-electron-track { animation-play-state: running; }
+    body[data-isotope-listing] .element-isotope-card:is(:hover, :focus-visible) .mini-atom { box-shadow: 0 0 16px color-mix(in srgb, var(--selected-phase-accent, #a5a5a5) 20%, transparent); }
+    .element-isotope-card[data-model-visible="true"]:is([data-stability="radioactive"], [data-stability="particle-unstable"]) { animation: listing-radioactive-glow 5s ease-in-out infinite paused; }
+    .element-isotope-card[data-model-visible="true"]:is([data-stability="radioactive"], [data-stability="particle-unstable"]):is(:hover, :focus-visible) { animation-play-state: running; }
+    .element-isotope-card { content-visibility: auto; contain-intrinsic-size: auto 190px; }
+}
+@media (prefers-reduced-motion: reduce) { .listing-electron-track, .element-isotope-card { animation: none; } }
+@media (max-width: 460px) { .dashboard-topbar { flex-wrap: wrap; } .element-header { align-items: flex-start; } }

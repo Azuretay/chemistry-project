@@ -1,0 +1,29 @@
+/* Shared standalone page navigation; keep native links and their destinations. */
+.navigation-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 8px 14px;
+    border: 1px solid #a85360;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #6c292e, #3f141b);
+    color: #ffe8e8;
+    font: 500 14px/1.4 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+    transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+.navigation-button[hidden] { display: none; }
+.navigation-button:hover {
+    border-color: #e36b6b;
+    background: linear-gradient(145deg, #78333c, #481c22);
+    color: #fff0f0;
+    box-shadow: 0 0 14px #ff74742e;
+}
+.navigation-button:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .navigation-button { transition: none; } }

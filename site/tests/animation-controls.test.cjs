@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),postcss=require('postcss');
+const {createPage}=require('./helpers/preferences.cjs');
+const key='periodic-table:animations:v1';
+const page=createPage();let buttons=page.controls.children.filter(n=>n.className==='animation-toggle');assert.equal(buttons.length,1);
+const button=buttons[0],status=page.controls.children.find(n=>n.id==='animation-status');
+assert.equal(button.tagName,'BUTTON');assert.equal(button.type,'button');assert.equal(button.textContent,'Pause animations');assert.equal(button.getAttribute('aria-pressed'),'false');assert.equal(button.getAttribute('aria-describedby'),status.id);assert.equal(status.getAttribute('role'),'status');assert.equal(status.getAttribute('aria-live'),'polite');
+assert.equal(button.hasAttribute('tabindex'),false);assert.equal(button.hasAttribute('disabled'),false);
+button.emit('click');assert.equal(button.getAttribute('aria-pressed'),'true');assert.equal(page.body.dataset.animationsPaused,'true');assert.equal(page.storage.get(key),'paused');
+assert.equal(button.textContent,'Pause animations');button.emit('click');assert.equal(page.body.dataset.animationsPaused,'false');assert.equal(page.storage.get(key),'running');
+assert.equal(button.listeners.keydown,undefined,'native Enter/Space clicks must not be double handled');
+page.setReduced(true);assert.equal(button.getAttribute('aria-pressed'),'true');assert.equal(button.getAttribute('aria-disabled'),'true');assert.match(status.textContent,/system reduced-motion/);
+assert.equal(button.hasAttribute('disabled'),false,'reduced-motion reason must remain keyboard reachable');
+button.emit('click');assert.equal(page.storage.get(key),'running');assert.equal(page.body.dataset.animationsPaused,'true');
+page.setReduced(false);assert.equal(button.getAttribute('aria-disabled'),'false');assert.equal(page.body.dataset.animationsPaused,'false');
+button.emit('click');page.setReduced(true);page.setReduced(false);assert.equal(page.body.dataset.animationsPaused,'true','system changes must preserve explicit pause');
+page.emitWindow('storage',{key,newValue:'running'});assert.equal(page.body.dataset.animationsPaused,'false');
+page.emitWindow('storage',{key:'some-other-key',newValue:'paused'});assert.equal(page.body.dataset.animationsPaused,'false');
+page.emitWindow('storage',{key:null,newValue:null});assert.equal(page.body.dataset.animationsPaused,'false');
+for(const legacyMedia of [false,true]){
+ const p=createPage({legacyMedia,reduced:true,storage:new Map([[key,'running']])});assert.equal(p.body.dataset.animationsPaused,'true');p.setReduced(false);assert.equal(p.body.dataset.animationsPaused,'false');
+}
+const explanation=createPage({noTemperatureHost:true});assert.equal(explanation.nav.children.filter(n=>n.className==='animation-toggle').length,1);
+const bad=createPage({url:'https://chemistry.test/site/bromine.html?animations=oops',storage:new Map([[key,'paused']])});assert.equal(bad.body.dataset.animationsPaused,'true');
+const one=createPage({deferReady:true});one.ready();one.ready();assert.equal(one.controls.children.filter(n=>n.className==='animation-toggle').length,1);assert.equal(one.media.listeners.length,1);
+const css=postcss.parse(fs.readFileSync('animation-controls.css','utf8'));const pauseRules=[];css.walkDecls('animation-play-state',d=>{assert.equal(d.value,'paused');assert.equal(d.important,true);pauseRules.push(d.parent);});assert.equal(pauseRules.length,3);
+assert(pauseRules[0].selector.includes('body:not([data-isotope-listing]):not([data-isotope-dashboard]):not([data-animations-paused="false"]) *::before'));
+assert(pauseRules[0].selector.includes('body:not([data-isotope-listing]):not([data-isotope-dashboard]):not([data-animations-paused="false"]) *::after'));
+assert(pauseRules[1].selector.includes('body[data-isotope-listing] > .element-atmosphere::after'));
+assert.equal(pauseRules[2].parent.name,'media');assert.match(pauseRules[2].parent.params,/prefers-reduced-motion: reduce/);
+css.walkDecls(d=>assert(!['display','visibility','animation','animation-name','fill','stroke','transition','transition-duration'].includes(d.prop),'pause stylesheet must not erase artwork, scientific colors or interaction transitions'));
+assert(css.toString().includes(':focus-visible'));
+const script=fs.readFileSync('animation-controls.js','utf8');assert(!/requestAnimationFrame|setInterval|setTimeout|keydown/.test(script));
+console.log('PASS: one native keyboard-accessible motion toggle, stable accessible name/pressed state/status, persistence, system reduced-motion changes/legacy listener and CSS freeze without clearing diagrams/colors/transitions.');

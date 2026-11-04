@@ -1,0 +1,64 @@
+/* Mode hook for a future temperature control. Only liquid motion is implemented. */
+.phase-illustration.br2-model {
+    --br2-liquid-duration: 12s; /* Larger duration = slower motion. */
+    position: relative;
+    display: block;
+    height: 56px;
+    overflow: hidden;
+    contain: paint;
+    background: radial-gradient(ellipse at center, #6e302328, transparent 80%), #1c1112;
+}
+.br2-model .br2-liquid-field {
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 50%;
+    width: calc(100% - 24px);
+    max-width: 240px;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+.br2-model .br2-molecule {
+    position: absolute;
+    left: clamp(24px, var(--x), calc(100% - 24px));
+    top: var(--y);
+    width: 24px;
+    height: 11px;
+    margin-left: -12px;
+    margin-top: -5.5px;
+    transform: rotate(var(--angle));
+    pointer-events: none;
+}
+.br2-model .br2-molecule::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 4.5px;
+    height: 2px;
+    border-radius: 2px;
+    background: #a35942;
+}
+.br2-model .br2-atom {
+    position: absolute;
+    top: 0;
+    width: 11px;
+    height: 11px;
+    box-sizing: border-box;
+    border: 1px solid #bd775b;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 26%, #d39470, #873d2b 52%, #3f1b17);
+    box-shadow: inset -1px -1px 2px #28120e66;
+}
+.br2-model .br2-atom:first-child { left: 0; }
+.br2-model .br2-atom:last-child { right: 0; }
+@keyframes br2-liquid-slide {
+    0%, 100% { transform: translate(0, 0) rotate(var(--angle)); }
+    30% { transform: translate(var(--dx), var(--dy)) rotate(calc(var(--angle) + 9deg)); }
+    65% { transform: translate(calc(var(--dx) * -0.6), calc(var(--dy) * -0.5)) rotate(calc(var(--angle) - 8deg)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .br2-model[data-phase="liquid"] .br2-molecule {
+        animation: br2-liquid-slide calc(var(--br2-liquid-duration) * var(--rate)) cubic-bezier(.45, 0, .55, 1) var(--delay) infinite;
+    }
+}

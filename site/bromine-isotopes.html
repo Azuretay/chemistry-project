@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bromine Isotopes — Periodic Table Explorer</title>
+    <link rel="stylesheet" href="bromine-theme.css">
+    <link rel="stylesheet" href="navigation-buttons.css">
+    <link rel="stylesheet" href="bromine-isotopes.css">
+    <link rel="stylesheet" href="isotope-atoms.css">
+    <link rel="stylesheet" href="temperature.css">
+    <script src="data/phase-data.js" defer></script>
+    <script src="temperature.js" defer></script>
+    <script src="element-isotopes.js" defer></script>
+    <link rel="stylesheet" href="animation-controls.css">
+    <script src="animation-controls.js" defer></script>
+</head>
+<body data-element-number="35" data-isotope-listing="authored" data-element-theme="bromine">
+    <main class="bromine-isotope-overview">
+        <a class="navigation-button" href="bromine.html#isotopes-title">← Back to Bromine</a>
+        <h1>Bromine Isotopes</h1>
+        <section class="temperature-controls" data-temperature-controls aria-label="Temperature control">
+    <label for="temperature-slider">Temperature (≈1 atm)</label>
+    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
+    <output data-temperature-output for="temperature-slider">25°C</output>
+    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
+    <span class="temperature-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+</section>
+        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Parent-element phase at selected temperature</p>
+        <p class="temperature-help">Phase colors describe the parent element at approximately 1 atm; isotope-specific phase measurements are not assumed. Stability badges and purple radioactive indicators are independent.</p>
+        <p>Bromine-79 and Bromine-81 are stable. The list below includes experimentally observed ground-state entries in the bundled NUBASE2020 evaluation, through October 30, 2020. Predicted entries and later discoveries are outside this list; missing stability information is labeled rather than guessed.</p>
+        <p class="model-note" id="bromine-model-note">Simplified educational models show each neutral atom with 35 electrons in shells of 2, 8, 18, and 7. Circular paths are schematic, not quantum electron orbitals; sizes and spacing are not to scale. Short-lived nuclei need not persist as neutral atoms.</p>
+        <ul class="isotope-list">
+            <li>
+                <a class="bromine-isotope-card unknown" href="isotope.html?element=35&amp;mass=68" aria-labelledby="br-68-name" aria-describedby="br-68-composition br-68-stability">
+                    <div>
+                        <h2 id="br-68-name">Bromine-68</h2>
+                        <span class="isotope-notation" aria-label="Bromine-68 nuclear symbol">⁶⁸Br</span>
+                        <dl class="composition" id="br-68-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>33</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge unknown" id="br-68-stability">Stability not determined</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="68" role="img" aria-label="Schematic: 35 protons, 33 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=69" aria-labelledby="br-69-name" aria-describedby="br-69-composition br-69-stability">
+                    <div>
+                        <h2 id="br-69-name">Bromine-69</h2>
+                        <span class="isotope-notation" aria-label="Bromine-69 nuclear symbol">⁶⁹Br</span>
+                        <dl class="composition" id="br-69-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>34</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-69-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="69" role="img" aria-label="Schematic: 35 protons, 34 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=70" aria-labelledby="br-70-name" aria-describedby="br-70-composition br-70-stability">
+                    <div>
+                        <h2 id="br-70-name">Bromine-70</h2>
+                        <span class="isotope-notation" aria-label="Bromine-70 nuclear symbol">⁷⁰Br</span>
+                        <dl class="composition" id="br-70-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>35</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-70-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="70" role="img" aria-label="Schematic: 35 protons, 35 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=71" aria-labelledby="br-71-name" aria-describedby="br-71-composition br-71-stability">
+                    <div>
+                        <h2 id="br-71-name">Bromine-71</h2>
+                        <span class="isotope-notation" aria-label="Bromine-71 nuclear symbol">⁷¹Br</span>
+                        <dl class="composition" id="br-71-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>36</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-71-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="71" role="img" aria-label="Schematic: 35 protons, 36 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=72" aria-labelledby="br-72-name" aria-describedby="br-72-composition br-72-stability">
+                    <div>
+                        <h2 id="br-72-name">Bromine-72</h2>
+                        <span class="isotope-notation" aria-label="Bromine-72 nuclear symbol">⁷²Br</span>
+                        <dl class="composition" id="br-72-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>37</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-72-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="72" role="img" aria-label="Schematic: 35 protons, 37 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=73" aria-labelledby="br-73-name" aria-describedby="br-73-composition br-73-stability">
+                    <div>
+                        <h2 id="br-73-name">Bromine-73</h2>
+                        <span class="isotope-notation" aria-label="Bromine-73 nuclear symbol">⁷³Br</span>
+                        <dl class="composition" id="br-73-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>38</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-73-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="73" role="img" aria-label="Schematic: 35 protons, 38 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=74" aria-labelledby="br-74-name" aria-describedby="br-74-composition br-74-stability">
+                    <div>
+                        <h2 id="br-74-name">Bromine-74</h2>
+                        <span class="isotope-notation" aria-label="Bromine-74 nuclear symbol">⁷⁴Br</span>
+                        <dl class="composition" id="br-74-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>39</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-74-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="74" role="img" aria-label="Schematic: 35 protons, 39 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=75" aria-labelledby="br-75-name" aria-describedby="br-75-composition br-75-stability">
+                    <div>
+                        <h2 id="br-75-name">Bromine-75</h2>
+                        <span class="isotope-notation" aria-label="Bromine-75 nuclear symbol">⁷⁵Br</span>
+                        <dl class="composition" id="br-75-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>40</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-75-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="75" role="img" aria-label="Schematic: 35 protons, 40 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=76" aria-labelledby="br-76-name" aria-describedby="br-76-composition br-76-stability">
+                    <div>
+                        <h2 id="br-76-name">Bromine-76</h2>
+                        <span class="isotope-notation" aria-label="Bromine-76 nuclear symbol">⁷⁶Br</span>
+                        <dl class="composition" id="br-76-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>41</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-76-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="76" role="img" aria-label="Schematic: 35 protons, 41 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=77" aria-labelledby="br-77-name" aria-describedby="br-77-composition br-77-stability">
+                    <div>
+                        <h2 id="br-77-name">Bromine-77</h2>
+                        <span class="isotope-notation" aria-label="Bromine-77 nuclear symbol">⁷⁷Br</span>
+                        <dl class="composition" id="br-77-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>42</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-77-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="77" role="img" aria-label="Schematic: 35 protons, 42 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=78" aria-labelledby="br-78-name" aria-describedby="br-78-composition br-78-stability">
+                    <div>
+                        <h2 id="br-78-name">Bromine-78</h2>
+                        <span class="isotope-notation" aria-label="Bromine-78 nuclear symbol">⁷⁸Br</span>
+                        <dl class="composition" id="br-78-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>43</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-78-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="78" role="img" aria-label="Schematic: 35 protons, 43 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card stable" href="isotope.html?element=35&amp;mass=79" aria-labelledby="br-79-name" aria-describedby="br-79-composition br-79-stability">
+                    <div>
+                        <h2 id="br-79-name">Bromine-79</h2>
+                        <span class="isotope-notation" aria-label="Bromine-79 nuclear symbol">⁷⁹Br</span>
+                        <dl class="composition" id="br-79-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>44</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge stable" id="br-79-stability">Stable</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="79" role="img" aria-label="Schematic: 35 protons, 44 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=80" aria-labelledby="br-80-name" aria-describedby="br-80-composition br-80-stability">
+                    <div>
+                        <h2 id="br-80-name">Bromine-80</h2>
+                        <span class="isotope-notation" aria-label="Bromine-80 nuclear symbol">⁸⁰Br</span>
+                        <dl class="composition" id="br-80-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>45</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-80-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="80" role="img" aria-label="Schematic: 35 protons, 45 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card stable" href="isotope.html?element=35&amp;mass=81" aria-labelledby="br-81-name" aria-describedby="br-81-composition br-81-stability">
+                    <div>
+                        <h2 id="br-81-name">Bromine-81</h2>
+                        <span class="isotope-notation" aria-label="Bromine-81 nuclear symbol">⁸¹Br</span>
+                        <dl class="composition" id="br-81-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>46</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge stable" id="br-81-stability">Stable</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="81" role="img" aria-label="Schematic: 35 protons, 46 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=82" aria-labelledby="br-82-name" aria-describedby="br-82-composition br-82-stability">
+                    <div>
+                        <h2 id="br-82-name">Bromine-82</h2>
+                        <span class="isotope-notation" aria-label="Bromine-82 nuclear symbol">⁸²Br</span>
+                        <dl class="composition" id="br-82-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>47</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-82-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="82" role="img" aria-label="Schematic: 35 protons, 47 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=83" aria-labelledby="br-83-name" aria-describedby="br-83-composition br-83-stability">
+                    <div>
+                        <h2 id="br-83-name">Bromine-83</h2>
+                        <span class="isotope-notation" aria-label="Bromine-83 nuclear symbol">⁸³Br</span>
+                        <dl class="composition" id="br-83-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>48</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-83-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="83" role="img" aria-label="Schematic: 35 protons, 48 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=84" aria-labelledby="br-84-name" aria-describedby="br-84-composition br-84-stability">
+                    <div>
+                        <h2 id="br-84-name">Bromine-84</h2>
+                        <span class="isotope-notation" aria-label="Bromine-84 nuclear symbol">⁸⁴Br</span>
+                        <dl class="composition" id="br-84-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>49</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-84-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="84" role="img" aria-label="Schematic: 35 protons, 49 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=85" aria-labelledby="br-85-name" aria-describedby="br-85-composition br-85-stability">
+                    <div>
+                        <h2 id="br-85-name">Bromine-85</h2>
+                        <span class="isotope-notation" aria-label="Bromine-85 nuclear symbol">⁸⁵Br</span>
+                        <dl class="composition" id="br-85-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>50</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-85-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="85" role="img" aria-label="Schematic: 35 protons, 50 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=86" aria-labelledby="br-86-name" aria-describedby="br-86-composition br-86-stability">
+                    <div>
+                        <h2 id="br-86-name">Bromine-86</h2>
+                        <span class="isotope-notation" aria-label="Bromine-86 nuclear symbol">⁸⁶Br</span>
+                        <dl class="composition" id="br-86-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>51</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-86-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="86" role="img" aria-label="Schematic: 35 protons, 51 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=87" aria-labelledby="br-87-name" aria-describedby="br-87-composition br-87-stability">
+                    <div>
+                        <h2 id="br-87-name">Bromine-87</h2>
+                        <span class="isotope-notation" aria-label="Bromine-87 nuclear symbol">⁸⁷Br</span>
+                        <dl class="composition" id="br-87-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>52</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-87-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="87" role="img" aria-label="Schematic: 35 protons, 52 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=88" aria-labelledby="br-88-name" aria-describedby="br-88-composition br-88-stability">
+                    <div>
+                        <h2 id="br-88-name">Bromine-88</h2>
+                        <span class="isotope-notation" aria-label="Bromine-88 nuclear symbol">⁸⁸Br</span>
+                        <dl class="composition" id="br-88-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>53</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-88-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="88" role="img" aria-label="Schematic: 35 protons, 53 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=89" aria-labelledby="br-89-name" aria-describedby="br-89-composition br-89-stability">
+                    <div>
+                        <h2 id="br-89-name">Bromine-89</h2>
+                        <span class="isotope-notation" aria-label="Bromine-89 nuclear symbol">⁸⁹Br</span>
+                        <dl class="composition" id="br-89-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>54</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-89-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="89" role="img" aria-label="Schematic: 35 protons, 54 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=90" aria-labelledby="br-90-name" aria-describedby="br-90-composition br-90-stability">
+                    <div>
+                        <h2 id="br-90-name">Bromine-90</h2>
+                        <span class="isotope-notation" aria-label="Bromine-90 nuclear symbol">⁹⁰Br</span>
+                        <dl class="composition" id="br-90-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>55</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-90-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="90" role="img" aria-label="Schematic: 35 protons, 55 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=91" aria-labelledby="br-91-name" aria-describedby="br-91-composition br-91-stability">
+                    <div>
+                        <h2 id="br-91-name">Bromine-91</h2>
+                        <span class="isotope-notation" aria-label="Bromine-91 nuclear symbol">⁹¹Br</span>
+                        <dl class="composition" id="br-91-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>56</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-91-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="91" role="img" aria-label="Schematic: 35 protons, 56 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=92" aria-labelledby="br-92-name" aria-describedby="br-92-composition br-92-stability">
+                    <div>
+                        <h2 id="br-92-name">Bromine-92</h2>
+                        <span class="isotope-notation" aria-label="Bromine-92 nuclear symbol">⁹²Br</span>
+                        <dl class="composition" id="br-92-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>57</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-92-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="92" role="img" aria-label="Schematic: 35 protons, 57 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=93" aria-labelledby="br-93-name" aria-describedby="br-93-composition br-93-stability">
+                    <div>
+                        <h2 id="br-93-name">Bromine-93</h2>
+                        <span class="isotope-notation" aria-label="Bromine-93 nuclear symbol">⁹³Br</span>
+                        <dl class="composition" id="br-93-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>58</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-93-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="93" role="img" aria-label="Schematic: 35 protons, 58 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=94" aria-labelledby="br-94-name" aria-describedby="br-94-composition br-94-stability">
+                    <div>
+                        <h2 id="br-94-name">Bromine-94</h2>
+                        <span class="isotope-notation" aria-label="Bromine-94 nuclear symbol">⁹⁴Br</span>
+                        <dl class="composition" id="br-94-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>59</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-94-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="94" role="img" aria-label="Schematic: 35 protons, 59 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=95" aria-labelledby="br-95-name" aria-describedby="br-95-composition br-95-stability">
+                    <div>
+                        <h2 id="br-95-name">Bromine-95</h2>
+                        <span class="isotope-notation" aria-label="Bromine-95 nuclear symbol">⁹⁵Br</span>
+                        <dl class="composition" id="br-95-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>60</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-95-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="95" role="img" aria-label="Schematic: 35 protons, 60 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=96" aria-labelledby="br-96-name" aria-describedby="br-96-composition br-96-stability">
+                    <div>
+                        <h2 id="br-96-name">Bromine-96</h2>
+                        <span class="isotope-notation" aria-label="Bromine-96 nuclear symbol">⁹⁶Br</span>
+                        <dl class="composition" id="br-96-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>61</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-96-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="96" role="img" aria-label="Schematic: 35 protons, 61 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=97" aria-labelledby="br-97-name" aria-describedby="br-97-composition br-97-stability">
+                    <div>
+                        <h2 id="br-97-name">Bromine-97</h2>
+                        <span class="isotope-notation" aria-label="Bromine-97 nuclear symbol">⁹⁷Br</span>
+                        <dl class="composition" id="br-97-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>62</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-97-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="97" role="img" aria-label="Schematic: 35 protons, 62 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+            <li>
+                <a class="bromine-isotope-card radioactive" href="isotope.html?element=35&amp;mass=98" aria-labelledby="br-98-name" aria-describedby="br-98-composition br-98-stability">
+                    <div>
+                        <h2 id="br-98-name">Bromine-98</h2>
+                        <span class="isotope-notation" aria-label="Bromine-98 nuclear symbol">⁹⁸Br</span>
+                        <dl class="composition" id="br-98-composition"><dt>Protons</dt><dd>35</dd><dt>Neutrons</dt><dd>63</dd><dt>Electrons</dt><dd>35</dd></dl>
+                        <span class="isotope-badge radioactive" id="br-98-stability">Radioactive</span>
+                    </div>
+                    <div class="mini-atom" data-isotope-model data-mass="98" role="img" aria-label="Schematic: 35 protons, 63 neutrons, 35 electrons" aria-describedby="bromine-model-note"></div>
+                </a>
+            </li>
+        </ul>
+        <p>Sources: <a href="https://www-nds.iaea.org/amdc/ame2020/NUBASE2020.pdf">NUBASE2020</a> and <a href="https://www.ciaaw.org/bromine.htm">CIAAW Bromine</a>.</p>
+        <a class="navigation-button" href="chem%20table.html">← Back to Periodic Table</a>
+        <noscript><p>Enable JavaScript to display the miniature atomic diagrams. All isotope names, compositions, stability labels and detail links remain available.</p></noscript>
+        <script type="application/json" id="isotope-model-data">{"number":35,"shells":[2,8,18,7],"theme":"bromine"}</script>
+    </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Occurrence panels
+
+The 115 generated element pages use the established Hydrogen/Lithium/Bromine Occurrence layout: titled entries in a definition list, with an illustration area after the text. The original three panels and illustrations remain unchanged.
+
+`occurrence.json` centralizes **248 entries across all 118 elements**: 236 rendered entries on the shared pages, plus the original 12 entries retained as custom-content records. Entries cover the available natural mineral, water, atmosphere, native-element and practical preparation information. They are concise educational descriptions, not extraction instructions or estimates of current production volume.
+
+Each entry carries its source URL. The references are the corresponding [Royal Society of Chemistry element profiles](https://periodic-table.rsc.org/), particularly their Natural abundance sections, which were already consulted for the bundled source summaries. The original sourced summaries are retained and expanded into useful headings where supported. Examples include [Helium](https://periodic-table.rsc.org/element/2/helium), [Titanium](https://periodic-table.rsc.org/element/22/titanium), [Lead](https://periodic-table.rsc.org/element/82/lead), and [Neptunium](https://periodic-table.rsc.org/element/93/neptunium).
+
+The descriptions distinguish natural traces from usable production sources. They do not claim that elements with laboratory-produced supplies are necessarily completely absent from nature. Rare synthetic elements may have only one research-supply entry; no natural deposit, abundance percentage or detailed synthesis reaction is invented to fill space. Existing abundance numbers in the original summaries retain their source context; no new production statistics or regional rankings are added.
+
+`build_element_pages.py` renders the entries with the existing `occurrence-details` styles. Each title and description remains editable with a distinct browser-storage key, and each entry uses the existing Learn More/double-click/Back interaction. The old `learn-more-element-Z-occurrence` anchor remains on the group for existing explanation links. Prior locally saved single-summary text is not erased. No new explanation files are created; unauthored topics use the existing coming-soon renderer.
+
+Each generated panel ends with an empty `occurrence-illustration-placeholder`, 80px high and full available width, with the same rounded corners and shared phase-colored border/surface. It has no image, text, stars, icon or animation, and is hidden from accessibility APIs while empty. Future illustrations can replace it independently. The existing three scenes and their animations are untouched.
+
+Run `python3 scripts/build_element_pages.py` to regenerate pages. `python3 tests/verify_occurrence.py` checks coverage, entry content, sources, editing/topic hooks, legacy anchors and empty illustration boxes. Existing content, layout, Learn More, temperature, atom and isotope tests provide regression coverage. Changes to generated HTML are confined to Occurrence panels.

@@ -1,0 +1,74 @@
+/* Reusable fixed atmosphere: a static cloud texture plus two slow star layers. */
+[data-element-atmosphere="hydrogen"] {
+    --atmosphere-primary: 145, 49, 66;
+    --atmosphere-secondary: 151, 75, 109;
+    --atmosphere-accent: 82, 48, 110;
+    --atmosphere-star: 223, 179, 202;
+    --atmosphere-nebula: url("assets/hydrogen-nebula.webp");
+}
+body[data-element-atmosphere] { isolation: isolate; }
+body[data-element-atmosphere] > .element-atmosphere {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    /* Darken the static image gently; retain low-cost gradient fallbacks. */
+    background-image:
+        linear-gradient(180deg, #1212124d, #12121273),
+        var(--atmosphere-nebula, none),
+        radial-gradient(ellipse at 12% 16%, rgba(var(--atmosphere-primary, 145, 49, 66), 0.34), transparent 48%),
+        radial-gradient(ellipse at 79% 38%, rgba(var(--atmosphere-accent, 82, 48, 110), 0.30), transparent 46%),
+        radial-gradient(ellipse at 34% 73%, rgba(var(--atmosphere-secondary, 151, 75, 109), 0.24), transparent 42%);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.element-atmosphere::before,
+.element-atmosphere::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.65;
+    background-repeat: no-repeat;
+}
+.element-atmosphere::before {
+    background-image:
+        radial-gradient(circle at 18% 24%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 68% 12%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at calc(100% - 8px) 72%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 8% 14%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 29% 7%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 48% 29%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 83% 18%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 12% 49%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 59% 54%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 34% 83%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 71% 93%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 93% 58%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at calc(100% - 9px) 16%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px);
+}
+.element-atmosphere::after {
+    background-image:
+        radial-gradient(circle at 42% 62%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at calc(100% - 10px) 38%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 22% 38%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 54% 16%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 77% 34%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 6% 78%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 38% 56%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at 64% 76%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at 89% 91%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px),
+        radial-gradient(circle at 47% 96%, rgba(var(--atmosphere-star, 223, 179, 202), 0.6) 0 0.5px, transparent 1.4px),
+        radial-gradient(circle at calc(100% - 12px) 53%, rgba(var(--atmosphere-star, 223, 179, 202), 0.7) 0 0.6px, transparent 1.4px),
+        radial-gradient(circle at calc(100% - 7px) 89%, rgba(var(--atmosphere-star, 223, 179, 202), 0.55) 0 0.7px, transparent 1.4px);
+}
+@keyframes element-atmosphere-starlight {
+    0%, 100% { opacity: 0.50; }
+    50% { opacity: 0.80; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    /* Only star opacity changes. The textured nebula never animates. */
+    .element-atmosphere::before { animation: element-atmosphere-starlight 17s ease-in-out -5s infinite; }
+    .element-atmosphere::after { animation: element-atmosphere-starlight 23s ease-in-out -13s infinite; }
+}

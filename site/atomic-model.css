@@ -1,0 +1,30 @@
+/* Shared main-page atom artwork copied from Lithium's restored SVG model. */
+.element-atom { display: block; width: 100%; height: 100%; }
+.element-atom[data-atom-scale="1.44"] { overflow: visible; transform: translateY(8px); }
+/* Give the enlarged atoms room before the counts and educational caption. */
+.information-panels .atom-stage:has(> .element-atom[data-atom-scale="1.44"]) { margin-bottom: 38px; }
+.element-atom .model-shell { fill: none; stroke: #83b9f15c; stroke-width: 1; }
+.element-atom .nucleus-proton { fill: #427bc4; stroke: #b7d7ff; stroke-width: 1; }
+.element-atom .nucleus-neutron { fill: #788b9c; stroke: #d5e1eb; stroke-width: 1; }
+.element-atom .model-electron { fill: #d3e9ff; stroke: #75b4f3; stroke-width: 1; }
+.element-atom .model-shell-electrons { transform-origin: 160px 160px; }
+.element-atom .model-nucleus[data-nucleus-hover] {
+    transform-box: view-box;
+    transform-origin: 160px 160px;
+}
+@media (hover: hover) {
+    .element-atom .model-nucleus[data-nucleus-hover]:hover { transform: scale(1.4); }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .element-atom .model-nucleus[data-nucleus-hover] { transition: transform 200ms ease; }
+}
+@keyframes element-shell-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: no-preference) {
+    .atom-panel .element-atom .model-shell-electrons { animation: element-shell-turn 6s linear infinite; }
+    .atom-panel:is(:hover, :focus-within) .element-atom .model-shell-electrons { animation-play-state: paused; }
+    /* Isotope details share the drawing, but animate only during interaction. */
+    body[data-isotope-dashboard] .atom-panel .element-atom .model-shell-electrons { animation-play-state: paused; }
+    body[data-isotope-dashboard] .atom-panel:is(:hover, :focus-within) .element-atom .model-shell-electrons { animation-play-state: running; }
+}
+body[data-isotope-dashboard] .atom-panel:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .element-atom .model-shell-electrons { animation: none; } }

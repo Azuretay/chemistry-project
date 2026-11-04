@@ -1,0 +1,46 @@
+/* Opt in one tile at a time; future themes only need an asset and glow color. */
+.element[data-atmosphere="hydrogen"] {
+    --tile-atmosphere-image: url("assets/hydrogen-nebula.webp");
+    --tile-atmosphere-glow: #d275a04d;
+}
+.element[data-atmosphere]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    /* The original tile color stays underneath; this layer never covers the text. */
+    background-image: linear-gradient(#210c1033, #210c1066), var(--tile-atmosphere-image, none);
+    background-position: 30% center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 10px 2px var(--tile-atmosphere-glow, #d275a04d);
+    opacity: 0;
+    transition: opacity 300ms ease;
+}
+/* Hover never becomes a prerequisite for tapping or opening the dropdown. */
+@media (hover: hover) and (pointer: fine) {
+    .element[data-atmosphere]:hover::before { opacity: 0.65; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .element[data-atmosphere]::before { transition: none; }
+}
+
+/* Lithium reuses the page's circuit asset and metallic palette at tile scale. */
+.element[data-atmosphere="lithium"] { --tile-atmosphere-glow: #80bfff88; }
+.element[data-atmosphere="lithium"]::before {
+    background-image:
+        url("assets/lithium-circuit.svg"),
+        linear-gradient(132deg, transparent 35%, #b1dcff35 35.5%, #1f456655 58%, transparent 58.5%),
+        radial-gradient(ellipse at 82% 18%, #408bc085, transparent 68%),
+        linear-gradient(112deg, #101d2b, #294b64 35%, #112435 58%, #305472 80%, #101d2b);
+    background-size: 310px 207px, cover, cover, cover;
+    background-position: 14% 10%, center, center, center;
+    filter: brightness(1.35) contrast(1.2);
+    box-shadow: 0 0 12px 3px var(--tile-atmosphere-glow);
+}
+.element[data-atmosphere="lithium"] :is(.atomic-number, .element-symbol, .element-name) { text-shadow: 0 1px 3px #050d18; }
+@media (hover: hover) and (pointer: fine) {
+    .element[data-atmosphere="lithium"]:hover::before { opacity: 0.95; }
+}

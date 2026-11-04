@@ -1,0 +1,2087 @@
+{
+  "reviewed": "2026-11-01",
+  "scope": "Concise natural occurrence and preparation information; no inferred abundance values or newly invented source deposits.",
+  "elements": {
+    "1": {
+      "source": "https://periodic-table.rsc.org/element/1",
+      "preservedCustom": true,
+      "entries": [
+        {
+          "key": "universe",
+          "title": "Universe",
+          "description": "Hydrogen is the most abundant element, accounting for approximately 75% of ordinary matter by mass.",
+          "source": "https://periodic-table.rsc.org/element/1"
+        },
+        {
+          "key": "stars",
+          "title": "Stars",
+          "description": "Hydrogen is the primary fuel for nuclear fusion in many stars.",
+          "source": "https://periodic-table.rsc.org/element/1"
+        },
+        {
+          "key": "earth",
+          "title": "Earth",
+          "description": "Most hydrogen is chemically bound in water, organic compounds, and other substances.",
+          "source": "https://periodic-table.rsc.org/element/1"
+        },
+        {
+          "key": "atmosphere",
+          "title": "Atmosphere",
+          "description": "Molecular hydrogen (H₂) occurs only in trace amounts in Earth's atmosphere.",
+          "source": "https://periodic-table.rsc.org/element/1"
+        }
+      ]
+    },
+    "2": {
+      "source": "https://periodic-table.rsc.org/element/2",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Present in stars; terrestrial supplies are recovered from helium-bearing natural gas.",
+          "source": "https://periodic-table.rsc.org/element/2"
+        },
+        {
+          "key": "space",
+          "title": "Stars",
+          "description": "Helium is common in stars and is the second most abundant element in the universe.",
+          "source": "https://periodic-table.rsc.org/element/2"
+        },
+        {
+          "key": "formation",
+          "title": "Formation on Earth",
+          "description": "Radioactive elements in Earth's rocks release helium as they decay.",
+          "source": "https://periodic-table.rsc.org/element/2"
+        }
+      ]
+    },
+    "3": {
+      "source": "https://periodic-table.rsc.org/element/3",
+      "preservedCustom": true,
+      "entries": [
+        {
+          "key": "minerals",
+          "title": "Minerals",
+          "description": "Lithium occurs in minerals including spodumene, petalite, and lepidolite.",
+          "source": "https://periodic-table.rsc.org/element/3"
+        },
+        {
+          "key": "brines",
+          "title": "Brines",
+          "description": "Very salty water, called brine, can contain dissolved lithium in inland basins and areas heated from inside the Earth.",
+          "source": "https://periodic-table.rsc.org/element/3"
+        },
+        {
+          "key": "clays",
+          "title": "Clays",
+          "description": "Some clay deposits also contain lithium.",
+          "source": "https://periodic-table.rsc.org/element/3"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical form",
+          "description": "Lithium reacts easily, so it occurs naturally joined to other elements in compounds rather than as pure metal.",
+          "source": "https://periodic-table.rsc.org/element/3"
+        }
+      ]
+    },
+    "4": {
+      "source": "https://periodic-table.rsc.org/element/4",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Beryl and bertrandite are important source minerals.",
+          "source": "https://periodic-table.rsc.org/element/4"
+        },
+        {
+          "key": "gemstones",
+          "title": "Gemstones",
+          "description": "Emerald and aquamarine are colored varieties of beryl, a beryllium-containing mineral.",
+          "source": "https://periodic-table.rsc.org/element/4"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Industry separates beryllium from its mineral compounds to obtain the metal.",
+          "source": "https://periodic-table.rsc.org/element/4"
+        }
+      ]
+    },
+    "5": {
+      "source": "https://periodic-table.rsc.org/element/5",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Borate deposits include borax and colemanite.",
+          "source": "https://periodic-table.rsc.org/element/5"
+        },
+        {
+          "key": "spring-waters",
+          "title": "Natural Waters",
+          "description": "Some volcanic spring waters contain dissolved boron compounds.",
+          "source": "https://periodic-table.rsc.org/element/5"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Natural sources contain borates and other boron compounds, rather than supplies of pure boron.",
+          "source": "https://periodic-table.rsc.org/element/5"
+        }
+      ]
+    },
+    "6": {
+      "source": "https://periodic-table.rsc.org/element/6",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in graphite and diamond deposits, carbonates and organic compounds.",
+          "source": "https://periodic-table.rsc.org/element/6"
+        },
+        {
+          "key": "rocks",
+          "title": "Carbonate Rocks",
+          "description": "Carbon is part of carbonate minerals found in rocks such as limestone and dolomite.",
+          "source": "https://periodic-table.rsc.org/element/6"
+        },
+        {
+          "key": "living-material",
+          "title": "Living Things",
+          "description": "Carbon compounds occur in living things and in fossil materials such as coal, oil and natural gas.",
+          "source": "https://periodic-table.rsc.org/element/6"
+        }
+      ]
+    },
+    "7": {
+      "source": "https://periodic-table.rsc.org/element/7",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "About 78% of air by volume; also present in biological compounds.",
+          "source": "https://periodic-table.rsc.org/element/7"
+        },
+        {
+          "key": "living-things",
+          "title": "Living Things",
+          "description": "Nitrogen also occurs in compounds in living organisms and their remains.",
+          "source": "https://periodic-table.rsc.org/element/7"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Nitrogen is separated from air, including by cooling air to a liquid and separating its gases.",
+          "source": "https://periodic-table.rsc.org/element/7"
+        }
+      ]
+    },
+    "8": {
+      "source": "https://periodic-table.rsc.org/element/8",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "About 21% of air by volume; abundant in water and crustal minerals.",
+          "source": "https://periodic-table.rsc.org/element/8"
+        },
+        {
+          "key": "water-rocks",
+          "title": "Water and Rocks",
+          "description": "Oxygen is chemically joined to other elements in water and many rock-forming minerals.",
+          "source": "https://periodic-table.rsc.org/element/8"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Oxygen is separated from air, either from liquid air or by processes that separate nitrogen from oxygen.",
+          "source": "https://periodic-table.rsc.org/element/8"
+        }
+      ]
+    },
+    "9": {
+      "source": "https://periodic-table.rsc.org/element/9",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Fluoride minerals include fluorite and cryolite.",
+          "source": "https://periodic-table.rsc.org/element/9"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Fluorine occurs naturally in fluoride compounds; pure fluorine gas is produced from these compounds.",
+          "source": "https://periodic-table.rsc.org/element/9"
+        }
+      ]
+    },
+    "10": {
+      "source": "https://periodic-table.rsc.org/element/10",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "A trace constituent of air, separated by distilling liquefied air.",
+          "source": "https://periodic-table.rsc.org/element/10"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Neon is collected while the gases in cooled, liquefied air are separated.",
+          "source": "https://periodic-table.rsc.org/element/10"
+        },
+        {
+          "key": "space",
+          "title": "Space",
+          "description": "Neon is much more abundant in the universe than its small share of Earth's atmosphere might suggest.",
+          "source": "https://periodic-table.rsc.org/element/10"
+        }
+      ]
+    },
+    "11": {
+      "source": "https://periodic-table.rsc.org/element/11",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs as compounds, including sodium chloride in seawater and salt deposits.",
+          "source": "https://periodic-table.rsc.org/element/11"
+        },
+        {
+          "key": "salt-deposits",
+          "title": "Salt Deposits",
+          "description": "Salt beds can remain where ancient seas or lakes dried up.",
+          "source": "https://periodic-table.rsc.org/element/11"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Sodium reacts easily, so natural deposits contain sodium compounds rather than free sodium metal.",
+          "source": "https://periodic-table.rsc.org/element/11"
+        }
+      ]
+    },
+    "12": {
+      "source": "https://periodic-table.rsc.org/element/12",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Magnesite, dolomite and seawater provide magnesium compounds.",
+          "source": "https://periodic-table.rsc.org/element/12"
+        },
+        {
+          "key": "seawater",
+          "title": "Seawater",
+          "description": "Seawater contains dissolved magnesium compounds and is another important source.",
+          "source": "https://periodic-table.rsc.org/element/12"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Natural magnesium is found joined to other elements, rather than as free metal.",
+          "source": "https://periodic-table.rsc.org/element/12"
+        }
+      ]
+    },
+    "13": {
+      "source": "https://periodic-table.rsc.org/element/13",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Bauxite is the principal commercial source.",
+          "source": "https://periodic-table.rsc.org/element/13"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Aluminium metal is obtained from aluminium oxide using an industrial process powered by electricity.",
+          "source": "https://periodic-table.rsc.org/element/13"
+        }
+      ]
+    },
+    "14": {
+      "source": "https://periodic-table.rsc.org/element/14",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Common in silica and silicate minerals, including quartz.",
+          "source": "https://periodic-table.rsc.org/element/14"
+        },
+        {
+          "key": "rock-minerals",
+          "title": "Rock Minerals",
+          "description": "Silicates are silicon-containing minerals that form much of many rocks, clays and sands.",
+          "source": "https://periodic-table.rsc.org/element/14"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Silicon is generally found combined with oxygen and other elements, not as pure silicon deposits.",
+          "source": "https://periodic-table.rsc.org/element/14"
+        }
+      ]
+    },
+    "15": {
+      "source": "https://periodic-table.rsc.org/element/15",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in phosphate minerals, especially apatite-bearing phosphate rock.",
+          "source": "https://periodic-table.rsc.org/element/15"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Phosphorus occurs naturally in compounds rather than as deposits of free phosphorus.",
+          "source": "https://periodic-table.rsc.org/element/15"
+        }
+      ]
+    },
+    "16": {
+      "source": "https://periodic-table.rsc.org/element/16",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found near volcanoes and combined in sulfide and sulfate minerals.",
+          "source": "https://periodic-table.rsc.org/element/16"
+        },
+        {
+          "key": "volcanic-deposits",
+          "title": "Volcanic Deposits",
+          "description": "Sulfur can occur as the free element in volcanic areas.",
+          "source": "https://periodic-table.rsc.org/element/16"
+        },
+        {
+          "key": "industrial-recovery",
+          "title": "Industrial Recovery",
+          "description": "Much sulfur is recovered when sulfur-containing substances are removed from oil and natural gas.",
+          "source": "https://periodic-table.rsc.org/element/16"
+        }
+      ]
+    },
+    "17": {
+      "source": "https://periodic-table.rsc.org/element/17",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Chloride in seawater and halite deposits is a major source.",
+          "source": "https://periodic-table.rsc.org/element/17"
+        },
+        {
+          "key": "seawater",
+          "title": "Seawater",
+          "description": "Seawater contains chloride dissolved in salts, especially sodium chloride.",
+          "source": "https://periodic-table.rsc.org/element/17"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Chlorine commonly occurs as chloride compounds in nature; chlorine gas is produced industrially from them.",
+          "source": "https://periodic-table.rsc.org/element/17"
+        }
+      ]
+    },
+    "18": {
+      "source": "https://periodic-table.rsc.org/element/18",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered from air; naturally replenished by potassium-40 decay.",
+          "source": "https://periodic-table.rsc.org/element/18"
+        },
+        {
+          "key": "natural-formation",
+          "title": "Natural Formation",
+          "description": "Some argon forms when radioactive potassium-40 decays in rocks.",
+          "source": "https://periodic-table.rsc.org/element/18"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Argon is collected by separating the gases in liquefied air.",
+          "source": "https://periodic-table.rsc.org/element/18"
+        }
+      ]
+    },
+    "19": {
+      "source": "https://periodic-table.rsc.org/element/19",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Potassium compounds occur in mineral deposits, including chloride salts.",
+          "source": "https://periodic-table.rsc.org/element/19"
+        },
+        {
+          "key": "salt-deposits",
+          "title": "Salt Deposits",
+          "description": "Minerals such as sylvite and carnallite occur in deposits left by evaporating seas or lakes.",
+          "source": "https://periodic-table.rsc.org/element/19"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Natural sources contain potassium salts; pure potassium metal must be produced from compounds.",
+          "source": "https://periodic-table.rsc.org/element/19"
+        }
+      ]
+    },
+    "20": {
+      "source": "https://periodic-table.rsc.org/element/20",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in limestone, gypsum, fluorite and apatite.",
+          "source": "https://periodic-table.rsc.org/element/20"
+        },
+        {
+          "key": "natural-waters",
+          "title": "Natural Waters",
+          "description": "Some calcium compounds dissolve in water, contributing to hard water.",
+          "source": "https://periodic-table.rsc.org/element/20"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Calcium is found naturally in compounds such as carbonates, sulfates and phosphates, not as free metal.",
+          "source": "https://periodic-table.rsc.org/element/20"
+        }
+      ]
+    },
+    "21": {
+      "source": "https://periodic-table.rsc.org/element/21",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Dispersed through many minerals; thortveitite is a concentrated source.",
+          "source": "https://periodic-table.rsc.org/element/21"
+        },
+        {
+          "key": "main-mineral",
+          "title": "Concentrated Mineral",
+          "description": "Thortveitite is a rare mineral that contains a relatively high proportion of scandium.",
+          "source": "https://periodic-table.rsc.org/element/21"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Scandium can also be recovered as a secondary product when some other mineral materials are processed.",
+          "source": "https://periodic-table.rsc.org/element/21"
+        }
+      ]
+    },
+    "22": {
+      "source": "https://periodic-table.rsc.org/element/22",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Ilmenite and rutile are important ores.",
+          "source": "https://periodic-table.rsc.org/element/22"
+        },
+        {
+          "key": "rocks",
+          "title": "Rocks and Sediments",
+          "description": "Titanium is widely distributed through igneous rocks and the sediments formed from them.",
+          "source": "https://periodic-table.rsc.org/element/22"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Titanium compounds from mineral sources are processed to obtain titanium metal.",
+          "source": "https://periodic-table.rsc.org/element/22"
+        }
+      ]
+    },
+    "23": {
+      "source": "https://periodic-table.rsc.org/element/23",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Sources include vanadinite, carnotite and patronite.",
+          "source": "https://periodic-table.rsc.org/element/23"
+        },
+        {
+          "key": "other-sources",
+          "title": "Other Sources",
+          "description": "Vanadium also occurs in some phosphate rock, iron ores and crude oils.",
+          "source": "https://periodic-table.rsc.org/element/23"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Vanadium-bearing materials are processed into compounds from which the metal can be obtained.",
+          "source": "https://periodic-table.rsc.org/element/23"
+        }
+      ]
+    },
+    "24": {
+      "source": "https://periodic-table.rsc.org/element/24",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Chromite is the main source ore.",
+          "source": "https://periodic-table.rsc.org/element/24"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Chromite is processed to separate chromium from the other elements in the ore.",
+          "source": "https://periodic-table.rsc.org/element/24"
+        }
+      ]
+    },
+    "25": {
+      "source": "https://periodic-table.rsc.org/element/25",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Pyrolusite and rhodochrosite are common source minerals.",
+          "source": "https://periodic-table.rsc.org/element/25"
+        },
+        {
+          "key": "ocean-floor",
+          "title": "Ocean Floor",
+          "description": "Some ocean-floor nodules contain manganese minerals along with other metals.",
+          "source": "https://periodic-table.rsc.org/element/25"
+        }
+      ]
+    },
+    "26": {
+      "source": "https://periodic-table.rsc.org/element/26",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Hematite and magnetite are important iron ores.",
+          "source": "https://periodic-table.rsc.org/element/26"
+        },
+        {
+          "key": "earth-core",
+          "title": "Earth's Interior",
+          "description": "Earth's core is thought to consist largely of iron, with nickel and other elements.",
+          "source": "https://periodic-table.rsc.org/element/26"
+        },
+        {
+          "key": "industrial-source",
+          "title": "Industrial Source",
+          "description": "Iron-bearing ores are processed to make iron and steel.",
+          "source": "https://periodic-table.rsc.org/element/26"
+        }
+      ]
+    },
+    "27": {
+      "source": "https://periodic-table.rsc.org/element/27",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in cobaltite and other minerals, often recovered during nickel processing.",
+          "source": "https://periodic-table.rsc.org/element/27"
+        },
+        {
+          "key": "ocean-floor",
+          "title": "Ocean Floor",
+          "description": "Cobalt also occurs in some mineral nodules on the deep ocean floor.",
+          "source": "https://periodic-table.rsc.org/element/27"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Cobalt is often collected as a secondary product during the processing of other metal ores.",
+          "source": "https://periodic-table.rsc.org/element/27"
+        }
+      ]
+    },
+    "28": {
+      "source": "https://periodic-table.rsc.org/element/28",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Nickel-bearing sulfides such as pentlandite are major ores.",
+          "source": "https://periodic-table.rsc.org/element/28"
+        },
+        {
+          "key": "other-minerals",
+          "title": "Other Minerals",
+          "description": "Garnierite is another nickel-bearing mineral material.",
+          "source": "https://periodic-table.rsc.org/element/28"
+        },
+        {
+          "key": "meteorites",
+          "title": "Meteorites",
+          "description": "Nickel occurs in meteorites, and some terrestrial nickel deposits are associated with ancient impacts.",
+          "source": "https://periodic-table.rsc.org/element/28"
+        }
+      ]
+    },
+    "29": {
+      "source": "https://periodic-table.rsc.org/element/29",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs as native copper and in minerals including chalcopyrite and bornite.",
+          "source": "https://periodic-table.rsc.org/element/29"
+        },
+        {
+          "key": "native-metal",
+          "title": "Native Metal",
+          "description": "Some copper occurs naturally as metal, although mineral ores are the larger source.",
+          "source": "https://periodic-table.rsc.org/element/29"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Copper ores are processed to separate copper from the other substances they contain.",
+          "source": "https://periodic-table.rsc.org/element/29"
+        }
+      ]
+    },
+    "30": {
+      "source": "https://periodic-table.rsc.org/element/30",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Sphalerite is a principal source; zinc also occurs in silicate ores.",
+          "source": "https://periodic-table.rsc.org/element/30"
+        },
+        {
+          "key": "associated-minerals",
+          "title": "Associated Minerals",
+          "description": "Zinc-bearing minerals can contain smaller amounts of other metals that are recovered during processing.",
+          "source": "https://periodic-table.rsc.org/element/30"
+        }
+      ]
+    },
+    "31": {
+      "source": "https://periodic-table.rsc.org/element/31",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered from other mineral processing, including zinc refining.",
+          "source": "https://periodic-table.rsc.org/element/31"
+        },
+        {
+          "key": "trace-occurrence",
+          "title": "Trace Occurrence",
+          "description": "Small amounts of gallium occur in minerals such as diaspore, sphalerite and germanite, and in bauxite and coal.",
+          "source": "https://periodic-table.rsc.org/element/31"
+        }
+      ]
+    },
+    "32": {
+      "source": "https://periodic-table.rsc.org/element/32",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Associated with zinc ores; germanite and argyrodite are germanium minerals.",
+          "source": "https://periodic-table.rsc.org/element/32"
+        },
+        {
+          "key": "coal-residues",
+          "title": "Coal Residues",
+          "description": "Some coal-processing residues also contain recoverable germanium.",
+          "source": "https://periodic-table.rsc.org/element/32"
+        }
+      ]
+    },
+    "33": {
+      "source": "https://periodic-table.rsc.org/element/33",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Arsenopyrite is a common ore; realgar and orpiment are other sources.",
+          "source": "https://periodic-table.rsc.org/element/33"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Form",
+          "description": "Small quantities can occur as free arsenic, but most arsenic is found in compounds.",
+          "source": "https://periodic-table.rsc.org/element/33"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Arsenic is often recovered while copper and lead ores are processed.",
+          "source": "https://periodic-table.rsc.org/element/33"
+        }
+      ]
+    },
+    "34": {
+      "source": "https://periodic-table.rsc.org/element/34",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Often recovered from residues of electrolytic copper refining.",
+          "source": "https://periodic-table.rsc.org/element/34"
+        },
+        {
+          "key": "natural-minerals",
+          "title": "Natural Minerals",
+          "description": "Selenium occurs in a small number of uncommon mineral sources.",
+          "source": "https://periodic-table.rsc.org/element/34"
+        }
+      ]
+    },
+    "35": {
+      "source": "https://periodic-table.rsc.org/element/35",
+      "preservedCustom": true,
+      "entries": [
+        {
+          "key": "brines",
+          "title": "Brines",
+          "description": "Concentrated underground brines are important natural sources of bromide.",
+          "source": "https://periodic-table.rsc.org/element/35"
+        },
+        {
+          "key": "seawater",
+          "title": "Seawater",
+          "description": "Seawater contains dissolved bromide ions.",
+          "source": "https://periodic-table.rsc.org/element/35"
+        },
+        {
+          "key": "salt-lakes",
+          "title": "Salt Lakes",
+          "description": "Evaporitic salt lakes can concentrate bromide in their saline waters.",
+          "source": "https://periodic-table.rsc.org/element/35"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Bromine commonly occurs naturally as bromide in salts and waters, rather than free Br₂.",
+          "source": "https://periodic-table.rsc.org/element/35"
+        }
+      ]
+    },
+    "36": {
+      "source": "https://periodic-table.rsc.org/element/36",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "A trace constituent of air, recovered by liquefaction and distillation.",
+          "source": "https://periodic-table.rsc.org/element/36"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Krypton is collected by separating the gases in liquefied air.",
+          "source": "https://periodic-table.rsc.org/element/36"
+        }
+      ]
+    },
+    "37": {
+      "source": "https://periodic-table.rsc.org/element/37",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in lepidolite, pollucite and potassium-bearing deposits.",
+          "source": "https://periodic-table.rsc.org/element/37"
+        },
+        {
+          "key": "brines",
+          "title": "Brines",
+          "description": "Rubidium also occurs in some potassium-bearing minerals and very salty waters called brines.",
+          "source": "https://periodic-table.rsc.org/element/37"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Rubidium can be recovered while lithium-bearing mineral materials are processed.",
+          "source": "https://periodic-table.rsc.org/element/37"
+        }
+      ]
+    },
+    "38": {
+      "source": "https://periodic-table.rsc.org/element/38",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Celestite and strontianite are its principal minerals.",
+          "source": "https://periodic-table.rsc.org/element/38"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Strontium is obtained from compounds in its mineral sources rather than from deposits of pure metal.",
+          "source": "https://periodic-table.rsc.org/element/38"
+        }
+      ]
+    },
+    "39": {
+      "source": "https://periodic-table.rsc.org/element/39",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Xenotime, monazite and bastnaesite contain yttrium.",
+          "source": "https://periodic-table.rsc.org/element/39"
+        },
+        {
+          "key": "associated-elements",
+          "title": "Associated Elements",
+          "description": "Yttrium is often found in the same minerals as the rare-earth metals.",
+          "source": "https://periodic-table.rsc.org/element/39"
+        },
+        {
+          "key": "separation",
+          "title": "Separation",
+          "description": "Yttrium compounds are separated from the other materials in the ore before the metal is produced.",
+          "source": "https://periodic-table.rsc.org/element/39"
+        }
+      ]
+    },
+    "40": {
+      "source": "https://periodic-table.rsc.org/element/40",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Zircon and baddeleyite are principal source minerals.",
+          "source": "https://periodic-table.rsc.org/element/40"
+        },
+        {
+          "key": "associated-hafnium",
+          "title": "Associated Hafnium",
+          "description": "Zirconium ores commonly also contain hafnium, which must be separated for some applications.",
+          "source": "https://periodic-table.rsc.org/element/40"
+        }
+      ]
+    },
+    "41": {
+      "source": "https://periodic-table.rsc.org/element/41",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Columbite-bearing ores often contain both niobium and tantalum.",
+          "source": "https://periodic-table.rsc.org/element/41"
+        },
+        {
+          "key": "associated-tantalum",
+          "title": "Associated Tantalum",
+          "description": "Niobium and tantalum often occur together and must be separated during processing.",
+          "source": "https://periodic-table.rsc.org/element/41"
+        },
+        {
+          "key": "secondary-source",
+          "title": "Secondary Recovery",
+          "description": "Some niobium is recovered as a secondary product of tin production.",
+          "source": "https://periodic-table.rsc.org/element/41"
+        }
+      ]
+    },
+    "42": {
+      "source": "https://periodic-table.rsc.org/element/42",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Molybdenite is the main ore; some production accompanies copper processing.",
+          "source": "https://periodic-table.rsc.org/element/42"
+        },
+        {
+          "key": "secondary-source",
+          "title": "Secondary Recovery",
+          "description": "Molybdenum can also be recovered during copper and tungsten production.",
+          "source": "https://periodic-table.rsc.org/element/42"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Molybdenite contains molybdenum joined to sulfur; processing separates the metal from its compounds.",
+          "source": "https://periodic-table.rsc.org/element/42"
+        }
+      ]
+    },
+    "43": {
+      "source": "https://periodic-table.rsc.org/element/43",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Recovered from uranium-fission products in irradiated nuclear fuel.",
+          "source": "https://periodic-table.rsc.org/element/43"
+        }
+      ]
+    },
+    "44": {
+      "source": "https://periodic-table.rsc.org/element/44",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs with platinum-group metals and is recovered during nickel refining.",
+          "source": "https://periodic-table.rsc.org/element/44"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Metal",
+          "description": "Small amounts occur as free metal, usually associated with other platinum-group elements.",
+          "source": "https://periodic-table.rsc.org/element/44"
+        }
+      ]
+    },
+    "45": {
+      "source": "https://periodic-table.rsc.org/element/45",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found with other platinum-group metals and in nickel-copper ores.",
+          "source": "https://periodic-table.rsc.org/element/45"
+        },
+        {
+          "key": "river-deposits",
+          "title": "River Deposits",
+          "description": "Rhodium can occur with other platinum-group metals in river sediments.",
+          "source": "https://periodic-table.rsc.org/element/45"
+        }
+      ]
+    },
+    "46": {
+      "source": "https://periodic-table.rsc.org/element/46",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in sulfide minerals and is recovered during other metal refining.",
+          "source": "https://periodic-table.rsc.org/element/46"
+        },
+        {
+          "key": "mineral-source",
+          "title": "Mineral Source",
+          "description": "Braggite is one example of a palladium-bearing sulfide mineral.",
+          "source": "https://periodic-table.rsc.org/element/46"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Metal",
+          "description": "Small amounts of palladium can occur naturally as metal.",
+          "source": "https://periodic-table.rsc.org/element/46"
+        }
+      ]
+    },
+    "47": {
+      "source": "https://periodic-table.rsc.org/element/47",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found as native silver and in ores such as argentite.",
+          "source": "https://periodic-table.rsc.org/element/47"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Much silver is obtained while ores of other metals, such as lead, zinc and copper, are processed.",
+          "source": "https://periodic-table.rsc.org/element/47"
+        }
+      ]
+    },
+    "48": {
+      "source": "https://periodic-table.rsc.org/element/48",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Associated with zinc ores; greenockite contains cadmium sulfide.",
+          "source": "https://periodic-table.rsc.org/element/48"
+        }
+      ]
+    },
+    "49": {
+      "source": "https://periodic-table.rsc.org/element/49",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Usually recovered as a by-product of zinc refining.",
+          "source": "https://periodic-table.rsc.org/element/49"
+        },
+        {
+          "key": "associated-ores",
+          "title": "Associated Ores",
+          "description": "Small amounts of indium occur with zinc minerals and some iron, lead and copper ores.",
+          "source": "https://periodic-table.rsc.org/element/49"
+        }
+      ]
+    },
+    "50": {
+      "source": "https://periodic-table.rsc.org/element/50",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Cassiterite is the main tin ore.",
+          "source": "https://periodic-table.rsc.org/element/50"
+        },
+        {
+          "key": "industrial-source",
+          "title": "Industrial Source",
+          "description": "Tin metal is obtained by processing tin-bearing ore.",
+          "source": "https://periodic-table.rsc.org/element/50"
+        }
+      ]
+    },
+    "51": {
+      "source": "https://periodic-table.rsc.org/element/51",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs chiefly in sulfide ores, including antimony(III) sulfide.",
+          "source": "https://periodic-table.rsc.org/element/51"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Metal",
+          "description": "Antimony can also occur naturally as free metal.",
+          "source": "https://periodic-table.rsc.org/element/51"
+        }
+      ]
+    },
+    "52": {
+      "source": "https://periodic-table.rsc.org/element/52",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in telluride minerals and recovered from copper-refining residues.",
+          "source": "https://periodic-table.rsc.org/element/52"
+        },
+        {
+          "key": "rare-minerals",
+          "title": "Rare Minerals",
+          "description": "Tellurium minerals include calaverite, sylvanite and tellurite.",
+          "source": "https://periodic-table.rsc.org/element/52"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Form",
+          "description": "Small amounts of tellurium can occur uncombined, but this is uncommon.",
+          "source": "https://periodic-table.rsc.org/element/52"
+        }
+      ]
+    },
+    "53": {
+      "source": "https://periodic-table.rsc.org/element/53",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Obtained from iodine-bearing brines and iodate deposits.",
+          "source": "https://periodic-table.rsc.org/element/53"
+        },
+        {
+          "key": "seawater",
+          "title": "Seawater and Seaweed",
+          "description": "Seawater contains small amounts of iodide, which seaweeds can concentrate.",
+          "source": "https://periodic-table.rsc.org/element/53"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Natural iodine sources contain compounds such as iodides and iodates rather than supplies of pure iodine.",
+          "source": "https://periodic-table.rsc.org/element/53"
+        }
+      ]
+    },
+    "54": {
+      "source": "https://periodic-table.rsc.org/element/54",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "A very small fraction of air; recovered from liquefied air.",
+          "source": "https://periodic-table.rsc.org/element/54"
+        },
+        {
+          "key": "mineral-springs",
+          "title": "Mineral Springs",
+          "description": "Small amounts of xenon can occur in gases released by some mineral springs.",
+          "source": "https://periodic-table.rsc.org/element/54"
+        },
+        {
+          "key": "commercial-source",
+          "title": "Commercial Supply",
+          "description": "Xenon is separated from liquefied air for industrial use.",
+          "source": "https://periodic-table.rsc.org/element/54"
+        }
+      ]
+    },
+    "55": {
+      "source": "https://periodic-table.rsc.org/element/55",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Pollucite and lepidolite are source minerals.",
+          "source": "https://periodic-table.rsc.org/element/55"
+        },
+        {
+          "key": "associated-production",
+          "title": "Associated Production",
+          "description": "Cesium can also be recovered during processing of lithium-bearing minerals.",
+          "source": "https://periodic-table.rsc.org/element/55"
+        }
+      ]
+    },
+    "56": {
+      "source": "https://periodic-table.rsc.org/element/56",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Barite and witherite are the major ores.",
+          "source": "https://periodic-table.rsc.org/element/56"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Barium occurs naturally combined with other elements, not as deposits of free barium metal.",
+          "source": "https://periodic-table.rsc.org/element/56"
+        }
+      ]
+    },
+    "57": {
+      "source": "https://periodic-table.rsc.org/element/57",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in monazite and bastnaesite with other rare-earth elements.",
+          "source": "https://periodic-table.rsc.org/element/57"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Lanthanum is separated from other rare-earth metals that occur in the same mineral materials.",
+          "source": "https://periodic-table.rsc.org/element/57"
+        }
+      ]
+    },
+    "58": {
+      "source": "https://periodic-table.rsc.org/element/58",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Bastnaesite and monazite are important source minerals.",
+          "source": "https://periodic-table.rsc.org/element/58"
+        },
+        {
+          "key": "relative-abundance",
+          "title": "Relative Abundance",
+          "description": "Cerium is the most abundant of the lanthanide elements.",
+          "source": "https://periodic-table.rsc.org/element/58"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Cerium-bearing minerals are processed into compounds before cerium metal is obtained.",
+          "source": "https://periodic-table.rsc.org/element/58"
+        }
+      ]
+    },
+    "59": {
+      "source": "https://periodic-table.rsc.org/element/59",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs alongside other lanthanides in monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/59"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Praseodymium is separated from the other rare-earth elements in its source minerals.",
+          "source": "https://periodic-table.rsc.org/element/59"
+        }
+      ]
+    },
+    "60": {
+      "source": "https://periodic-table.rsc.org/element/60",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered from rare-earth minerals including monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/60"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Neodymium is separated from other rare-earth metals during mineral processing.",
+          "source": "https://periodic-table.rsc.org/element/60"
+        }
+      ]
+    },
+    "61": {
+      "source": "https://periodic-table.rsc.org/element/61",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by nuclear irradiation or separated from reactor products.",
+          "source": "https://periodic-table.rsc.org/element/61"
+        }
+      ]
+    },
+    "62": {
+      "source": "https://periodic-table.rsc.org/element/62",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs with other rare-earth elements in monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/62"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Samarium is separated from other rare-earth elements during processing of its mineral sources.",
+          "source": "https://periodic-table.rsc.org/element/62"
+        }
+      ]
+    },
+    "63": {
+      "source": "https://periodic-table.rsc.org/element/63",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in rare-earth ores such as monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/63"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Europium compounds are separated from mineral materials before the metal is obtained.",
+          "source": "https://periodic-table.rsc.org/element/63"
+        }
+      ]
+    },
+    "64": {
+      "source": "https://periodic-table.rsc.org/element/64",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered from monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/64"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Gadolinium is separated from other rare-earth elements during mineral processing.",
+          "source": "https://periodic-table.rsc.org/element/64"
+        }
+      ]
+    },
+    "65": {
+      "source": "https://periodic-table.rsc.org/element/65",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in monazite, bastnaesite and euxenite.",
+          "source": "https://periodic-table.rsc.org/element/65"
+        },
+        {
+          "key": "other-minerals",
+          "title": "Other Minerals",
+          "description": "Euxenite is another mineral that can contain terbium.",
+          "source": "https://periodic-table.rsc.org/element/65"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Terbium is separated from related rare-earth elements during processing.",
+          "source": "https://periodic-table.rsc.org/element/65"
+        }
+      ]
+    },
+    "66": {
+      "source": "https://periodic-table.rsc.org/element/66",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in monazite, bastnaesite and xenotime.",
+          "source": "https://periodic-table.rsc.org/element/66"
+        },
+        {
+          "key": "other-minerals",
+          "title": "Other Minerals",
+          "description": "Smaller amounts of dysprosium also occur in minerals such as xenotime and fergusonite.",
+          "source": "https://periodic-table.rsc.org/element/66"
+        }
+      ]
+    },
+    "67": {
+      "source": "https://periodic-table.rsc.org/element/67",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "A minor constituent of monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/67"
+        },
+        {
+          "key": "associated-yttrium",
+          "title": "Associated Yttrium",
+          "description": "Holmium can be recovered while yttrium-bearing ores are processed.",
+          "source": "https://periodic-table.rsc.org/element/67"
+        }
+      ]
+    },
+    "68": {
+      "source": "https://periodic-table.rsc.org/element/68",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found with other rare-earth elements in monazite and bastnaesite.",
+          "source": "https://periodic-table.rsc.org/element/68"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Erbium is separated from the other rare-earth metals found in its source minerals.",
+          "source": "https://periodic-table.rsc.org/element/68"
+        }
+      ]
+    },
+    "69": {
+      "source": "https://periodic-table.rsc.org/element/69",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Monazite is an important source mineral.",
+          "source": "https://periodic-table.rsc.org/element/69"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Thulium is separated from other rare-earth elements during processing of monazite.",
+          "source": "https://periodic-table.rsc.org/element/69"
+        }
+      ]
+    },
+    "70": {
+      "source": "https://periodic-table.rsc.org/element/70",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered principally from monazite.",
+          "source": "https://periodic-table.rsc.org/element/70"
+        },
+        {
+          "key": "separation",
+          "title": "Separating Related Elements",
+          "description": "Ytterbium is separated from the other rare-earth elements present in monazite.",
+          "source": "https://periodic-table.rsc.org/element/70"
+        }
+      ]
+    },
+    "71": {
+      "source": "https://periodic-table.rsc.org/element/71",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Monazite contains small quantities of lutetium.",
+          "source": "https://periodic-table.rsc.org/element/71"
+        },
+        {
+          "key": "metal-production",
+          "title": "Metal Production",
+          "description": "Lutetium is obtained from compounds separated during processing of rare-earth minerals.",
+          "source": "https://periodic-table.rsc.org/element/71"
+        }
+      ]
+    },
+    "72": {
+      "source": "https://periodic-table.rsc.org/element/72",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs alongside zirconium in zirconium ores.",
+          "source": "https://periodic-table.rsc.org/element/72"
+        },
+        {
+          "key": "associated-zirconium",
+          "title": "Associated Zirconium",
+          "description": "Hafnium occurs with zirconium and is recovered when zirconium-bearing materials are processed.",
+          "source": "https://periodic-table.rsc.org/element/72"
+        }
+      ]
+    },
+    "73": {
+      "source": "https://periodic-table.rsc.org/element/73",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Columbite-tantalite ores contain tantalum and niobium.",
+          "source": "https://periodic-table.rsc.org/element/73"
+        },
+        {
+          "key": "associated-niobium",
+          "title": "Associated Niobium",
+          "description": "Tantalum and niobium commonly share mineral sources and require separation.",
+          "source": "https://periodic-table.rsc.org/element/73"
+        },
+        {
+          "key": "secondary-source",
+          "title": "Secondary Recovery",
+          "description": "Some tantalum is recovered while tin-bearing materials are processed.",
+          "source": "https://periodic-table.rsc.org/element/73"
+        }
+      ]
+    },
+    "74": {
+      "source": "https://periodic-table.rsc.org/element/74",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Scheelite and wolframite are important ores.",
+          "source": "https://periodic-table.rsc.org/element/74"
+        },
+        {
+          "key": "chemical-form",
+          "title": "Chemical Form",
+          "description": "Tungsten is obtained by processing its ore minerals into compounds and then into metal.",
+          "source": "https://periodic-table.rsc.org/element/74"
+        }
+      ]
+    },
+    "75": {
+      "source": "https://periodic-table.rsc.org/element/75",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered mainly from residues of molybdenum processing.",
+          "source": "https://periodic-table.rsc.org/element/75"
+        },
+        {
+          "key": "natural-distribution",
+          "title": "Natural Distribution",
+          "description": "Rhenium occurs in very small amounts dispersed through Earth's crust rather than as common deposits of pure metal.",
+          "source": "https://periodic-table.rsc.org/element/75"
+        }
+      ]
+    },
+    "76": {
+      "source": "https://periodic-table.rsc.org/element/76",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in platinum-group deposits and is recovered during nickel refining.",
+          "source": "https://periodic-table.rsc.org/element/76"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Metal",
+          "description": "Osmium can occur as free metal and in naturally occurring mixtures with iridium.",
+          "source": "https://periodic-table.rsc.org/element/76"
+        }
+      ]
+    },
+    "77": {
+      "source": "https://periodic-table.rsc.org/element/77",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in native deposits and accompanies nickel and platinum-group ores.",
+          "source": "https://periodic-table.rsc.org/element/77"
+        },
+        {
+          "key": "river-deposits",
+          "title": "River Deposits",
+          "description": "Small amounts of native iridium occur in some sediments deposited by rivers.",
+          "source": "https://periodic-table.rsc.org/element/77"
+        }
+      ]
+    },
+    "78": {
+      "source": "https://periodic-table.rsc.org/element/78",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found in native deposits and minerals such as cooperite.",
+          "source": "https://periodic-table.rsc.org/element/78"
+        },
+        {
+          "key": "main-mineral",
+          "title": "Main Mineral",
+          "description": "Cooperite is an important platinum-containing mineral.",
+          "source": "https://periodic-table.rsc.org/element/78"
+        },
+        {
+          "key": "secondary-source",
+          "title": "Secondary Recovery",
+          "description": "Some platinum is recovered during copper and nickel processing.",
+          "source": "https://periodic-table.rsc.org/element/78"
+        }
+      ]
+    },
+    "79": {
+      "source": "https://periodic-table.rsc.org/element/79",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Found as native metal in veins and alluvial deposits.",
+          "source": "https://periodic-table.rsc.org/element/79"
+        },
+        {
+          "key": "native-form",
+          "title": "Native Metal",
+          "description": "Gold is one of the elements commonly found in nature as free metal rather than only in compounds.",
+          "source": "https://periodic-table.rsc.org/element/79"
+        },
+        {
+          "key": "river-deposits",
+          "title": "River Deposits",
+          "description": "Flowing water can concentrate gold from eroded rocks into sand and gravel deposits.",
+          "source": "https://periodic-table.rsc.org/element/79"
+        }
+      ]
+    },
+    "80": {
+      "source": "https://periodic-table.rsc.org/element/80",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Cinnabar, a mercury sulfide mineral, is the main ore.",
+          "source": "https://periodic-table.rsc.org/element/80"
+        },
+        {
+          "key": "native-drops",
+          "title": "Native Mercury",
+          "description": "Small droplets of metallic mercury can occasionally occur in mercury-bearing ores.",
+          "source": "https://periodic-table.rsc.org/element/80"
+        },
+        {
+          "key": "main-ore",
+          "title": "Main Ore",
+          "description": "Cinnabar is mercury sulfide and is the main mineral source of mercury.",
+          "source": "https://periodic-table.rsc.org/element/80"
+        }
+      ]
+    },
+    "81": {
+      "source": "https://periodic-table.rsc.org/element/81",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Recovered during processing of copper, zinc and lead ores.",
+          "source": "https://periodic-table.rsc.org/element/81"
+        },
+        {
+          "key": "ocean-floor",
+          "title": "Ocean Floor",
+          "description": "Thallium also occurs in some manganese-rich nodules on the ocean floor.",
+          "source": "https://periodic-table.rsc.org/element/81"
+        }
+      ]
+    },
+    "82": {
+      "source": "https://periodic-table.rsc.org/element/82",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Lead is obtained mainly from galena, a lead-containing mineral.",
+          "source": "https://periodic-table.rsc.org/element/82"
+        },
+        {
+          "key": "recycling",
+          "title": "Recycling",
+          "description": "Used lead products, especially batteries, provide an important secondary source of lead.",
+          "source": "https://periodic-table.rsc.org/element/82"
+        }
+      ]
+    },
+    "83": {
+      "source": "https://periodic-table.rsc.org/element/83",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs native and in bismuth minerals; also recovered during other metal refining.",
+          "source": "https://periodic-table.rsc.org/element/83"
+        },
+        {
+          "key": "native-minerals",
+          "title": "Native Metal and Minerals",
+          "description": "Bismuth can occur as free metal and in minerals such as bismuthinite and bismite.",
+          "source": "https://periodic-table.rsc.org/element/83"
+        }
+      ]
+    },
+    "84": {
+      "source": "https://periodic-table.rsc.org/element/84",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Trace amounts of polonium occur naturally in uranium ores.",
+          "source": "https://periodic-table.rsc.org/element/84"
+        },
+        {
+          "key": "research-supplies",
+          "title": "Research and Industrial Supplies",
+          "description": "Polonium supplies can be produced by nuclear reactions involving bismuth.",
+          "source": "https://periodic-table.rsc.org/element/84"
+        }
+      ]
+    },
+    "85": {
+      "source": "https://periodic-table.rsc.org/element/85",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared in extremely small quantities for research.",
+          "source": "https://periodic-table.rsc.org/element/85"
+        }
+      ]
+    },
+    "86": {
+      "source": "https://periodic-table.rsc.org/element/86",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Formed naturally by radium decay in rocks and minerals.",
+          "source": "https://periodic-table.rsc.org/element/86"
+        },
+        {
+          "key": "air",
+          "title": "Air",
+          "description": "Small amounts of radon enter the atmosphere after forming from radioactive decay in rocks.",
+          "source": "https://periodic-table.rsc.org/element/86"
+        }
+      ]
+    },
+    "87": {
+      "source": "https://periodic-table.rsc.org/element/87",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared by nuclear irradiation for research.",
+          "source": "https://periodic-table.rsc.org/element/87"
+        }
+      ]
+    },
+    "88": {
+      "source": "https://periodic-table.rsc.org/element/88",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in uranium ores and can be separated from nuclear materials.",
+          "source": "https://periodic-table.rsc.org/element/88"
+        },
+        {
+          "key": "recovery",
+          "title": "Recovery",
+          "description": "Radium can be separated from uranium-bearing materials and other nuclear materials.",
+          "source": "https://periodic-table.rsc.org/element/88"
+        }
+      ]
+    },
+    "89": {
+      "source": "https://periodic-table.rsc.org/element/89",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Small amounts of actinium occur naturally in uranium ores.",
+          "source": "https://periodic-table.rsc.org/element/89"
+        },
+        {
+          "key": "research-supplies",
+          "title": "Research Supplies",
+          "description": "Actinium used in research can be produced through nuclear reactions involving radium.",
+          "source": "https://periodic-table.rsc.org/element/89"
+        }
+      ]
+    },
+    "90": {
+      "source": "https://periodic-table.rsc.org/element/90",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Thorite, thorianite and monazite are sources.",
+          "source": "https://periodic-table.rsc.org/element/90"
+        }
+      ]
+    },
+    "91": {
+      "source": "https://periodic-table.rsc.org/element/91",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Small amounts of protactinium occur naturally in uranium ores.",
+          "source": "https://periodic-table.rsc.org/element/91"
+        },
+        {
+          "key": "nuclear-materials",
+          "title": "Nuclear Materials",
+          "description": "Protactinium also occurs in some used nuclear fuel and can be separated for research.",
+          "source": "https://periodic-table.rsc.org/element/91"
+        }
+      ]
+    },
+    "92": {
+      "source": "https://periodic-table.rsc.org/element/92",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Occurs in minerals including uraninite and carnotite.",
+          "source": "https://periodic-table.rsc.org/element/92"
+        },
+        {
+          "key": "other-sources",
+          "title": "Other Sources",
+          "description": "Smaller amounts of uranium also occur in some phosphate rock and monazite sands.",
+          "source": "https://periodic-table.rsc.org/element/92"
+        }
+      ]
+    },
+    "93": {
+      "source": "https://periodic-table.rsc.org/element/93",
+      "entries": [
+        {
+          "key": "natural-sources",
+          "title": "Natural Sources",
+          "description": "Neptunium can be collected from used uranium fuel from nuclear reactors.",
+          "source": "https://periodic-table.rsc.org/element/93"
+        },
+        {
+          "key": "natural-traces",
+          "title": "Natural Traces",
+          "description": "Very small quantities of neptunium occur naturally in uranium ores.",
+          "source": "https://periodic-table.rsc.org/element/93"
+        }
+      ]
+    },
+    "94": {
+      "source": "https://periodic-table.rsc.org/element/94",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Mainly produced through uranium irradiation in nuclear reactors.",
+          "source": "https://periodic-table.rsc.org/element/94"
+        }
+      ]
+    },
+    "95": {
+      "source": "https://periodic-table.rsc.org/element/95",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Mainly produced by neutron irradiation of plutonium.",
+          "source": "https://periodic-table.rsc.org/element/95"
+        }
+      ]
+    },
+    "96": {
+      "source": "https://periodic-table.rsc.org/element/96",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced in small amounts by irradiating plutonium with neutrons.",
+          "source": "https://periodic-table.rsc.org/element/96"
+        }
+      ]
+    },
+    "97": {
+      "source": "https://periodic-table.rsc.org/element/97",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Made through neutron irradiation in nuclear reactors.",
+          "source": "https://periodic-table.rsc.org/element/97"
+        }
+      ]
+    },
+    "98": {
+      "source": "https://periodic-table.rsc.org/element/98",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced in small quantities by neutron irradiation of heavy nuclei.",
+          "source": "https://periodic-table.rsc.org/element/98"
+        }
+      ]
+    },
+    "99": {
+      "source": "https://periodic-table.rsc.org/element/99",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by neutron irradiation of plutonium.",
+          "source": "https://periodic-table.rsc.org/element/99"
+        }
+      ]
+    },
+    "100": {
+      "source": "https://periodic-table.rsc.org/element/100",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by neutron irradiation of heavy nuclei.",
+          "source": "https://periodic-table.rsc.org/element/100"
+        }
+      ]
+    },
+    "101": {
+      "source": "https://periodic-table.rsc.org/element/101",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by bombarding einsteinium with helium nuclei.",
+          "source": "https://periodic-table.rsc.org/element/101"
+        }
+      ]
+    },
+    "102": {
+      "source": "https://periodic-table.rsc.org/element/102",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including curium bombardment with carbon nuclei.",
+          "source": "https://periodic-table.rsc.org/element/102"
+        }
+      ]
+    },
+    "103": {
+      "source": "https://periodic-table.rsc.org/element/103",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Synthesized in nuclear reactions involving heavy-element targets.",
+          "source": "https://periodic-table.rsc.org/element/103"
+        }
+      ]
+    },
+    "104": {
+      "source": "https://periodic-table.rsc.org/element/104",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced in accelerator reactions involving heavy nuclei.",
+          "source": "https://periodic-table.rsc.org/element/104"
+        }
+      ]
+    },
+    "105": {
+      "source": "https://periodic-table.rsc.org/element/105",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including californium and nitrogen nuclei.",
+          "source": "https://periodic-table.rsc.org/element/105"
+        }
+      ]
+    },
+    "106": {
+      "source": "https://periodic-table.rsc.org/element/106",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including californium and oxygen nuclei.",
+          "source": "https://periodic-table.rsc.org/element/106"
+        }
+      ]
+    },
+    "107": {
+      "source": "https://periodic-table.rsc.org/element/107",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including bismuth and chromium nuclei.",
+          "source": "https://periodic-table.rsc.org/element/107"
+        }
+      ]
+    },
+    "108": {
+      "source": "https://periodic-table.rsc.org/element/108",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including lead and iron nuclei.",
+          "source": "https://periodic-table.rsc.org/element/108"
+        }
+      ]
+    },
+    "109": {
+      "source": "https://periodic-table.rsc.org/element/109",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including bismuth and iron nuclei.",
+          "source": "https://periodic-table.rsc.org/element/109"
+        }
+      ]
+    },
+    "110": {
+      "source": "https://periodic-table.rsc.org/element/110",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by fusing heavy nuclei, including nickel and lead.",
+          "source": "https://periodic-table.rsc.org/element/110"
+        }
+      ]
+    },
+    "111": {
+      "source": "https://periodic-table.rsc.org/element/111",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by fusing heavy nuclei, including nickel and bismuth.",
+          "source": "https://periodic-table.rsc.org/element/111"
+        }
+      ]
+    },
+    "112": {
+      "source": "https://periodic-table.rsc.org/element/112",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced by fusing heavy nuclei, including zinc and lead.",
+          "source": "https://periodic-table.rsc.org/element/112"
+        }
+      ]
+    },
+    "113": {
+      "source": "https://periodic-table.rsc.org/element/113",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+          "source": "https://periodic-table.rsc.org/element/113"
+        }
+      ]
+    },
+    "114": {
+      "source": "https://periodic-table.rsc.org/element/114",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+          "source": "https://periodic-table.rsc.org/element/114"
+        }
+      ]
+    },
+    "115": {
+      "source": "https://periodic-table.rsc.org/element/115",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+          "source": "https://periodic-table.rsc.org/element/115"
+        }
+      ]
+    },
+    "116": {
+      "source": "https://periodic-table.rsc.org/element/116",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Produced through nuclear reactions, including curium and calcium nuclei.",
+          "source": "https://periodic-table.rsc.org/element/116"
+        }
+      ]
+    },
+    "117": {
+      "source": "https://periodic-table.rsc.org/element/117",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+          "source": "https://periodic-table.rsc.org/element/117"
+        }
+      ]
+    },
+    "118": {
+      "source": "https://periodic-table.rsc.org/element/118",
+      "entries": [
+        {
+          "key": "research-supply",
+          "title": "Research and Production Sources",
+          "description": "Prepared atom by atom in nuclear research; source details are not included in this dataset.",
+          "source": "https://periodic-table.rsc.org/element/118"
+        }
+      ]
+    }
+  }
+}

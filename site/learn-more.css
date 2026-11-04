@@ -1,0 +1,36 @@
+/* Controls sit on entry edges without adding grid tracks or changing row sizes. */
+[data-learn-more] { position: relative; cursor: pointer; }
+.learn-more-action {
+    position: absolute;
+    inset-inline-end: 6px;
+    bottom: 0;
+    z-index: 2;
+    transform: translateY(50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 24px;
+    max-width: calc(100% - 12px);
+    padding: 3px 8px;
+    border: 1px solid #a85360;
+    border-radius: 7px;
+    background: #481c22;
+    color: #ffc5d2;
+    font: 500 11px/1.4 system-ui, sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+[data-learn-more]:hover .learn-more-action,
+[data-learn-more]:focus-within .learn-more-action { opacity: 1; pointer-events: auto; }
+.learn-more-action:hover { border-color: #e36b6b; box-shadow: 0 0 9px #ff747426; }
+.learn-more-action:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+/* Touch users can activate the control directly, without emulating hover. */
+@media (hover: none), (any-pointer: coarse) {
+    .learn-more-action { opacity: 1; pointer-events: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .learn-more-action { transition: none; } }

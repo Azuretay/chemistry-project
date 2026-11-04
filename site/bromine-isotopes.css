@@ -1,0 +1,69 @@
+/* Hydrogen isotope-card geometry and typography; scoped to Bromine's overview. */
+body[data-element-theme="bromine"] { margin: 0; }
+.bromine-isotope-overview { max-width: 1120px; font: 15px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.bromine-isotope-overview h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; }
+.bromine-isotope-overview .isotope-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; }
+.bromine-isotope-overview .isotope-list > li { min-width: 0; display: grid; }
+.bromine-isotope-overview .bromine-isotope-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(100px, 140px);
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #4b8b65;
+    border-radius: 16px;
+    background: #143522;
+    color: #e8fff0;
+    text-decoration: none;
+    transition: border-color 180ms ease, background-color 180ms ease;
+}
+.bromine-isotope-overview .bromine-isotope-card:hover,
+.bromine-isotope-overview .bromine-isotope-card:focus-visible { background: #1a432d; border-color: #87d5a5; }
+.bromine-isotope-overview .bromine-isotope-card:focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.bromine-isotope-card h2 { margin: 0 0 4px; font-size: 17px; line-height: 1.4; }
+.bromine-isotope-card .isotope-notation { display: block; margin-bottom: 6px; font-size: 30px; line-height: 1.2; font-weight: 600; }
+.bromine-isotope-card .composition { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 0; font-size: 14px; }
+.bromine-isotope-card .composition dt { color: #bdd8c9; }
+.bromine-isotope-card .composition dd { margin: 0; }
+.bromine-isotope-card .isotope-badge { display: inline-block; margin-top: 8px; padding: 3px 8px; border: 1px solid #4b8b65; border-radius: 999px; background: #1c4a30; color: #c5f7d7; font-size: 12px; }
+/* Use Hydrogen's pink/plum palette, keeping confirmed stable cards green. */
+.bromine-isotope-overview .bromine-isotope-card.radioactive { border-color: #87516b; background: linear-gradient(135deg, #492039, #322041); }
+.bromine-isotope-overview .bromine-isotope-card.radioactive:hover,
+.bromine-isotope-overview .bromine-isotope-card.radioactive:focus-visible { border-color: #df83b0; background: linear-gradient(135deg, #52243b, #3d294d); }
+.bromine-isotope-card.radioactive .isotope-badge { border-color: #8053aa; background: #39234f; color: #e0baff; }
+.bromine-isotope-card.radioactive .composition dt { color: #e5bebe; }
+.bromine-isotope-card.radioactive::before { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 13px #c077d74d; opacity: .25; pointer-events: none; }
+.bromine-isotope-overview .bromine-isotope-card.unknown { border-color: #6c7c86; background: #202b32; }
+.bromine-isotope-overview .bromine-isotope-card.unknown:hover,
+.bromine-isotope-overview .bromine-isotope-card.unknown:focus-visible { border-color: #a3b4c0; background: #2a363e; }
+.bromine-isotope-card.unknown .isotope-badge { border-color: #71818d; background: #303a44; color: #dce7ee; }
+.bromine-isotope-card .mini-atom { width: 100%; aspect-ratio: 1; border-radius: 50%; transition: box-shadow 250ms ease; }
+.bromine-isotope-card .mini-atom svg { display: block; width: 100%; height: 100%; transform: translateX(-12px) scale(1.15); transform-origin: center; transition: transform 250ms ease; }
+.bromine-isotope-card:focus-visible .mini-atom svg { transform: translateX(-12px) scale(1.61); }
+@media (hover: hover) and (pointer: fine) {
+    .bromine-isotope-card:hover .mini-atom svg { transform: translateX(-12px) scale(1.61); }
+}
+.bromine-isotope-card.radioactive .bromine-shell { stroke: #ff96c455; }
+.bromine-isotope-card.radioactive .nucleus-proton { fill: #c7689d; stroke: #ffc6e3; }
+.bromine-isotope-card.radioactive .bromine-electron { fill: #ffd1e6; stroke: #be7ee0; }
+.bromine-isotope-card.unknown .nucleus-proton { fill: #728ca3; stroke: #c4d8e5; }
+.bromine-isotope-card.unknown .bromine-electron { fill: #d4e1e9; stroke: #9fb4c4; }
+.bromine-isotope-overview .model-note { margin: 0 0 16px; color: #bdd8c9; font-size: 13px; }
+@keyframes bromine-isotope-glow { 0%, 100% { opacity: .2; } 50% { opacity: .55; } }
+@media (prefers-reduced-motion: no-preference) {
+    .bromine-isotope-card .bromine-shell-electrons { animation: bromine-shell-turn 8s linear infinite paused; }
+    .bromine-isotope-card .bromine-shell-electrons.shell-2 { animation-duration: 10s; }
+    .bromine-isotope-card .bromine-shell-electrons.shell-3 { animation-duration: 12s; }
+    .bromine-isotope-card .bromine-shell-electrons.shell-4 { animation-duration: 14s; }
+    .bromine-isotope-card:is(:hover, :focus-visible) .bromine-shell-electrons { animation-play-state: running; }
+    .bromine-isotope-card:is(:hover, :focus-visible) .mini-atom { box-shadow: 0 0 16px #8bcda524; }
+    .bromine-isotope-card.radioactive:is(:hover, :focus-visible) .mini-atom { box-shadow: 0 0 16px #ff94d52e; }
+    .bromine-isotope-card.radioactive::before { animation: bromine-isotope-glow 5s ease-in-out infinite paused; }
+    .bromine-isotope-card.radioactive:is(:hover, :focus-visible)::before { animation-play-state: running; }
+    .isotope-list > li:nth-child(3n + 1) .bromine-isotope-card.radioactive::before { animation-delay: -1.6s; }
+    .isotope-list > li:nth-child(3n + 2) .bromine-isotope-card.radioactive::before { animation-delay: -3.2s; }
+}
+@media (prefers-reduced-motion: reduce) { .bromine-isotope-overview .bromine-isotope-card, .bromine-isotope-card .mini-atom, .bromine-isotope-card .mini-atom svg { transition: none; } }
+@media (max-width: 640px) { .bromine-isotope-overview { padding: 12px; } .bromine-isotope-overview .isotope-list { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 380px) { .bromine-isotope-overview .bromine-isotope-card { padding: 12px; gap: 8px; grid-template-columns: minmax(0, 1fr) 100px; } }

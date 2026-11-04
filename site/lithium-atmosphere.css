@@ -1,0 +1,23 @@
+/* Reference-inspired metallic image, independent of the live content and layout. */
+body[data-element-atmosphere="lithium"] { isolation: isolate; }
+body[data-element-atmosphere="lithium"] > .element-atmosphere {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+    background-color: #07121d;
+    background-image: linear-gradient(180deg, #030b1414, #030b1426), url("assets/lithium-metallic-background.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* Only a faint reflection changes; the photographic-style metal never moves. */
+body[data-element-atmosphere="lithium"] > .element-atmosphere::after {
+    content: ""; position: absolute; inset: -12%; pointer-events: none;
+    background: linear-gradient(116deg, transparent 35%, #d5e9f602 45%, #dceaf307 49%, #a3c7e402 53%, transparent 65%);
+}
+@keyframes lithium-metal-shimmer { from { transform: translateX(-4%); opacity: 0.4; } to { transform: translateX(4%); opacity: 0.7; } }
+@media (prefers-reduced-motion: no-preference) {
+    body[data-element-atmosphere="lithium"] > .element-atmosphere::after { animation: lithium-metal-shimmer 36s ease-in-out infinite alternate; }
+}
+@media (max-width: 600px) {
+    /* Keep the metal along the right edge when the landscape asset is cropped. */
+    body[data-element-atmosphere="lithium"] > .element-atmosphere { background-position: center, 72% center; }
+}
