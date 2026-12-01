@@ -128,20 +128,30 @@ const phaseContext={window:{}};vm.runInNewContext(fs.readFileSync('data/phase-da
 const records=phaseContext.window.ELEMENT_PHASE_DATA.elements;
 let pageChecks=0,componentChecks=0;
 const source=fs.readFileSync('temperature.js','utf8');
+const pilotSource=fs.readFileSync('data/phase-models.js','utf8');
 for(const page of pages){
  const {nodes,doc,paints}=hydrate(page),select=s=>doc.querySelectorAll(s);
  assert.equal(doc.body.dataset.elementNumber,String(page.number),page.file);
- for(const sel of ['[data-temperature-input]','[data-temperature-output]','[data-temperature-reset]','[data-phase-indicator]'])assert.equal(select(sel).length,1,`${page.file} ${sel}`);
+ assert.equal(select('[data-pressure-input]').length,0,page.file);
+ for(const sel of ['[data-temperature-input]','[data-temperature-number]','[data-pressure-number]','[data-temperature-reset]','[data-phase-indicator]'])assert.equal(select(sel).length,1,`${page.file} ${sel}`);
  const scripts=nodes.filter(n=>n.tag==='script'&&n.attrs.src).map(n=>n.attrs.src);
  assert(scripts.indexOf('data/phase-data.js')>=0&&scripts.indexOf('data/phase-data.js')<scripts.indexOf('temperature.js'),page.file);
  const shared=new Map([['periodic-table:temperature-c:v1','200']]),window={addEventListener(){}};
  const context=vm.createContext({window,document:doc,localStorage:{getItem:k=>shared.get(k)??null,setItem:(k,v)=>shared.set(k,v)},CustomEvent:class {constructor(type,options){this.type=type;this.detail=options.detail;}}});
- vm.runInContext(fs.readFileSync('data/phase-data.js','utf8'),context);vm.runInContext(source,context);doc.listeners.DOMContentLoaded();
+ vm.runInContext(fs.readFileSync('data/phase-data.js','utf8'),context);vm.runInContext(pilotSource,context);vm.runInContext(source,context);doc.listeners.DOMContentLoaded();
  const api=window.ChemistryTemperature;
  assert.equal(api.getTemperature(),200,page.file);
  const record=records[page.number];
+ const modeledNormalTransitions = {
+  7: {meltingC: 63.171 - 273.15, boilingC: 77.355 - 273.15},
+  9: {meltingC: 53.491 - 273.15, boilingC: 84.950 - 273.15},
+  10: {meltingC: 24.563 - 273.15, boilingC: 27.10 - 273.15}
+ };
+ const referenceRecord = {...record, ...modeledNormalTransitions[page.number]};
+ const stateAtReference = t => t > ([1, 8].includes(page.number) ? 726.85 : 6000)
+  ? 'unknown' : stateAt(referenceRecord,t);
  // Exhaustively verify every selectable degree against a separate reference resolver.
- for(let t=-273;t<=6000;t++)assert.equal(api.determinePhysicalState(page.number,t),stateAt(record,t),`${page.file} ${t}`);
+ for(let t=-273;t<=6000;t++)assert.equal(api.determinePhysicalState(page.number,t),stateAtReference(t),`${page.file} ${t}`);
  const temps=new Set([-273,-260,-255,-20,25,200,1400,6000]);
  for(const key of ['meltingC','boilingC','sublimationC','solidBelowC'])if(Number.isFinite(record[key]))for(const t of [Math.floor(record[key])-1,Math.floor(record[key]),Math.ceil(record[key]),Math.ceil(record[key])+1])if(t>=-273&&t<=6000)temps.add(t);
  const badges=select('.isotope-badge'),classifiedCards=select('.element-isotope-card[data-stability="radioactive"], .element-isotope-card[data-stability="particle-unstable"], .bromine-isotope-card.radioactive, .bromine-isotope-card.unknown, .hydrogen-isotope-card:has(.isotope-badge.radioactive), .lithium-isotope-card:has(.isotope-badge.radioactive)');
@@ -160,7 +170,8 @@ for(const page of pages){
  const proton=select('.listing-proton, .atom-panel .nucleus-proton, .mini-atom .atom-proton, .mini-atom .lithium-atom .nucleus-proton, .bromine-isotope-card:not(.radioactive, .unknown) .nucleus-proton')[0];
  for(const t of temps){
   const input=select('[data-temperature-input]')[0];input.value=String(t);input.listeners.input[0]();
-  const state=stateAt(record,t),color=api.COLORS[state];
+  const state=stateAtReference(t);
+  const color={solid:'#305080',liquid:'#236440',gas:'#943535',unknown:'#505050'}[state];
   assert.equal(doc.body.dataset.physicalState,state,`${page.file} ${t}`);
   assert.equal(shared.get(api.STORAGE_KEY),String(t));
   assert.equal(select('[data-phase-indicator]')[0].dataset.state,state);

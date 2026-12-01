@@ -2,11 +2,9 @@
 @import url("element-layout.css");
 body[data-element-template="shared"] { background: #121212; }
 /* Only paints and generated scientific content differ from the reference layout. */
-body[data-element-template="shared"] :is(.dashboard-topbar, .dashboard-sidebar, .sidebar-expanded .sidebar-inner) { background: var(--phase-surface, #1b2027); border-color: var(--phase-border, #505862); }
-body[data-element-template="shared"] :is(.nav-control, .dashboard-search input, .text-editor, .text-editor textarea, .editor-toolbar .editor-indicator:not(:empty)) { background: var(--phase-surface, #1b2027); border-color: var(--phase-border, #505862); color: #eef2f7; }
-body[data-element-template="shared"] :is(.header-description, .sidebar-link, .lab-logo, .property-note, .atom-panel figcaption, .isotope-mass, .isotope-particles, .reference-note, .source-notes, .use-card p) { color: #c8d2df; }
+body[data-element-template="shared"] :is(.text-editor, .text-editor textarea, .editor-toolbar .editor-indicator:not(:empty)) { background: var(--phase-surface, #1b2027); border-color: var(--phase-border, #505862); color: #eef2f7; }
+body[data-element-template="shared"] :is(.header-description, .property-note, .atom-panel figcaption, .isotope-mass, .isotope-particles, .reference-note, .source-notes, .use-card p) { color: #c8d2df; }
 body[data-element-template="shared"] :is(.element-header h1, .property-card dd, .appearance-item dd, .occurrence-details dd) { color: #f0f4f8; }
-body[data-element-template="shared"] :is(.nav-control, .sidebar-link):is(:hover, :focus-visible) { background: var(--phase-hover, #29313b); border-color: var(--selected-phase-accent, #a5a5a5); color: var(--selected-phase-accent, #e0e4eb); }
 body[data-element-template="shared"] .isotope-card { text-decoration: none; }
 .isotope-badge.particle-unstable { border-color: #8053aa; background: #39234f; color: #e0baff; }
 .isotope-badge.unknown { border-color: #777; background: #35383d; color: #e0e4eb; }

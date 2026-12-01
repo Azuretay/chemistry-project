@@ -50,16 +50,18 @@ function environment(z,mass,storage=new Map()){
   if(s==='[data-temperature-input]')return [input];
   if(s==='[data-temperature-output], [data-temperature-display]')return [output];
   if(s==='[data-temperature-reset]')return [reset];
+  if(s==='[data-plasma-preview]')return [];
   if(s==='[data-edit-id]')return created.filter(n=>n.dataset.editId);
   if(s==='[data-sidebar-toggle]')return toggles;
   if(s==='.sidebar-link[href^="#"]')return links;
+  if (/^\[data-(?:temperature-number|pressure-[a-z]+)\]$/.test(s))return [];
   throw Error(s);
  }};
  const loaded=[];let enhanced=false;
  window.LearnMore={enhance(root){assert.equal(root.id,'isotope-content');enhanced=true;}};
  const context=vm.createContext({window,document,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URLSearchParams,CustomEvent:class{},console});
  const append=head.append.bind(head);head.append=script=>{append(script);loaded.push(script.src);vm.runInContext(fs.readFileSync(script.src,'utf8'),context);script.onload?.();};
- for(const script of ['data/isotopes.js','isotope-page.js','data/phase-data.js','temperature.js','element-isotopes.js','isotope-dashboard.js'])vm.runInContext(fs.readFileSync(script,'utf8'),context);
+ for(const script of ['data/isotopes.js','isotope-page.js','data/phase-data.js','data/phase-models.js','temperature.js','element-isotopes.js','isotope-dashboard.js'])vm.runInContext(fs.readFileSync(script,'utf8'),context);
  for(const fn of listeners.DOMContentLoaded||[])fn();
  return {window,body,ids,input,reset,badge,toggles,storage,loaded,created,get enhanced(){return enhanced;}};
 }

@@ -41,7 +41,7 @@ for key, element in records['elements'].items():
     assert {'atom-title','properties-title','appearance-title','occurrence-title','isotopes-title','facts-title','uses-title'} <= set(page.ids)
     assert sum('data-phase-indicator' in a for _, a in page.tags) == 1
     inputs = [a for tag, a in page.tags if tag == 'input' and 'data-temperature-input' in a]
-    assert len(inputs) == 1 and inputs[0]['min'] == '-273' and inputs[0]['max'] == '6000'
+    assert len(inputs) == 1 and inputs[0]['min'] == '-273.15' and inputs[0]['max'] == '6000'
     electrons = [a for tag, a in page.tags if tag == 'circle' and a.get('class') == 'model-electron']
     assert len(electrons) == element['number'], element['name']
     model_mass = isotopes[key]['initial'][0]

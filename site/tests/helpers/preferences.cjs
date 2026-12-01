@@ -46,6 +46,7 @@ function createPage(options={}){
    if(s==='[data-temperature-input]')return [input];
    if(s==='[data-temperature-output], [data-temperature-display]')return [output];
    if(s==='[data-temperature-reset]')return [reset];
+   if(s==='[data-plasma-preview]')return [];
    return [...walk(body),...walk(head)].filter(n=>n.matches(s));
   }
  };

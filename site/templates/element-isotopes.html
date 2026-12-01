@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="navigation-buttons.css">
     <link rel="stylesheet" href="temperature.css">
     <script src="data/phase-data.js" defer></script>
+    <script src="data/phase-models.js" defer></script>
     <script src="temperature.js" defer></script>
     <script src="element-isotopes.js" defer></script>
     <link rel="stylesheet" href="animation-controls.css">
@@ -22,8 +23,8 @@
             <div class="header-copy"><h1>$name Isotopes</h1><a class="navigation-button" href="$element_page">← Back to $name</a></div>
         </header>
         $temperature_control
-        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Parent-element phase at selected temperature</p>
-        <p class="temperature-help">Phase colors describe the parent element at approximately 1 atm; isotope-specific phase measurements are not assumed. Stability badges and purple radioactive indicators are independent.</p>
+        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Parent-element phase at selected conditions</p>
+        <p class="temperature-help">Phase colors describe the parent element at the selected temperature and pressure. Stability badges and purple radioactive indicators are independent.</p>
         <p class="model-note" id="model-note">$observed_count experimentally observed ground-state isotopes in NUBASE2020 (data through October 30, 2020). Later discoveries and unobserved estimates are outside this list. Each simplified model shows $number protons and $number electrons for a neutral atom; the neutron count changes with the isotope. Circular paths are not quantum orbitals, and very short-lived nuclei may not form lasting neutral atoms. $configuration_note</p>
         <div class="isotope-grid" aria-label="$name isotopes in NUBASE2020">$cards</div>
         <noscript><p>Enable JavaScript to display the miniature atomic diagrams. All isotope names, compositions, stability labels and detail links remain available.</p></noscript>

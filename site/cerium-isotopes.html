@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="navigation-buttons.css">
     <link rel="stylesheet" href="temperature.css">
     <script src="data/phase-data.js" defer></script>
+    <script src="data/phase-models.js" defer></script>
     <script src="temperature.js" defer></script>
     <script src="element-isotopes.js" defer></script>
     <link rel="stylesheet" href="animation-controls.css">
@@ -21,15 +22,30 @@
             <div class="element-tile" aria-label="Cerium, symbol Ce, atomic number 58"><span class="tile-number">58</span><span class="tile-symbol">Ce</span></div>
             <div class="header-copy"><h1>Cerium Isotopes</h1><a class="navigation-button" href="cerium.html">← Back to Cerium</a></div>
         </header>
-        <section class="temperature-controls" data-temperature-controls aria-label="Temperature control">
-    <label for="temperature-slider">Temperature (≈1 atm)</label>
-    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
-    <output data-temperature-output for="temperature-slider">25°C</output>
-    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
-    <span class="temperature-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+        <section class="temperature-controls" data-temperature-controls aria-label="Thermodynamic controls">
+    <div class="condition-control">
+        <label for="temperature-number" data-temperature-label>Temperature (°C)</label>
+        <input id="temperature-number" data-temperature-number type="number" min="-273.15" step="any" value="25" required aria-describedby="temperature-help">
+        <input id="temperature-slider" data-temperature-input type="range" min="-273.15" max="6000" step="any" value="25" aria-label="Temperature slider (degrees Celsius)" aria-describedby="temperature-help">
+    </div>
+    <div class="condition-control">
+        <label for="pressure-number">Pressure (atm)</label>
+        <input id="pressure-number" data-pressure-number type="number" step="any" value="1" required aria-describedby="pressure-help">
+    </div>
+    <label class="temperature-unit-control" for="temperature-unit">Temperature unit
+        <select id="temperature-unit" data-temperature-unit>
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+    </label>
+    <button type="button" data-temperature-reset aria-label="Reset to 25 degrees Celsius and 1 atmosphere">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help" data-temperature-help>Enter a temperature at or above −273.15 °C. The slider extends to include temperatures above 6000 °C.</span>
+    <span class="temperature-navigation-help" id="pressure-help">Enter a positive absolute pressure.</span>
+    <span class="temperature-navigation-help" data-condition-error role="status"></span>
 </section>
-        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Parent-element phase at selected temperature</p>
-        <p class="temperature-help">Phase colors describe the parent element at approximately 1 atm; isotope-specific phase measurements are not assumed. Stability badges and purple radioactive indicators are independent.</p>
+        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Parent-element phase at selected conditions</p>
+        <p class="temperature-help">Phase colors describe the parent element at the selected temperature and pressure. Stability badges and purple radioactive indicators are independent.</p>
         <p class="model-note" id="model-note">38 experimentally observed ground-state isotopes in NUBASE2020 (data through October 30, 2020). Later discoveries and unobserved estimates are outside this list. Each simplified model shows 58 protons and 58 electrons for a neutral atom; the neutron count changes with the isotope. Circular paths are not quantum orbitals, and very short-lived nuclei may not form lasting neutral atoms. </p>
         <div class="isotope-grid" aria-label="Cerium isotopes in NUBASE2020"><a class="hydrogen-isotope-card element-isotope-card" data-mass="121" data-stability="radioactive" href="isotope.html?element=58&amp;mass=121" aria-labelledby="isotope-58-121-title" aria-describedby="isotope-58-121-composition isotope-58-121-stability">
                 <div><h2 id="isotope-58-121-title">Cerium-121</h2><span class="isotope-notation">¹²¹Ce</span><dl class="composition" id="isotope-58-121-composition"><dt>Protons</dt><dd>58</dd><dt>Neutrons</dt><dd>63</dd><dt>Electrons</dt><dd>58</dd></dl><span class="isotope-badge radioactive" id="isotope-58-121-stability">Radioactive</span></div>

@@ -68,6 +68,6 @@ assert 'prefers-reduced-motion: no-preference' in css and 'prefers-reduced-motio
 assert 'linear-gradient(135deg, #492039, #322041)' in css
 assert 'animation: bromine-isotope-glow 5s' in css
 assert 'pointer-events: none' in css
-assert re.findall(r'<script src="([^"]+)" defer></script>', html) == ['data/phase-data.js', 'temperature.js', 'element-isotopes.js', 'animation-controls.js']
+assert re.findall(r'<script src="([^"]+)" defer></script>', html) == ['data/phase-data.js', 'data/phase-models.js', 'temperature.js', 'element-isotopes.js', 'animation-controls.js']
 assert html.count('data-temperature-input') == 1 and html.count('data-phase-indicator') == 1
 print('PASS: all 31 existing isotopes and links, actual lazy-model 35p/35e per atom, exact neutron counts, shell populations, accessible slots, stable/unknown labels, source scope, Hydrogen card geometry, responsive rules, and reduced-motion gating.')

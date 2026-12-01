@@ -1,12 +1,8 @@
 /* The same temperature controls, placed beside search without changing panels. */
 .dashboard-topbar { flex-wrap: wrap; }
 .dashboard-topbar .dashboard-search { flex: 1 1 210px; width: min(320px, 100%); }
-.dashboard-topbar .temperature-controls[data-temperature-location="topbar"] { display: flex; flex: 1 1 340px; align-items: center; gap: 8px; min-width: 0; margin: 0; padding: 4px 8px; border: 0; background: transparent; font: 12px/1.4 system-ui, sans-serif; }
-.dashboard-topbar .temperature-controls label { flex: 0 0 auto; }
-.dashboard-topbar .temperature-controls input[type="range"] { flex: 1 1 90px; width: 90px; min-width: 70px; }
-.dashboard-topbar .temperature-controls output { min-width: 64px; white-space: nowrap; }
-.dashboard-topbar .temperature-controls button { min-height: 36px; padding: 6px 8px; }
-.temperature-navigation-help { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dashboard-topbar .temperature-controls[data-temperature-location="topbar"] { display: flex; flex: 1 1 495px; align-items: center; gap: 8px; min-width: 0; margin: 0; padding: 4px 8px; border: 0; background: transparent; font: 12px/1.4 system-ui, sans-serif; }
+.dashboard-topbar .temperature-controls button { min-height: 44px; padding: 6px 8px; }
 .table-topbar { display: flex; align-items: center; gap: 12px; padding: 8px 16px; border-bottom: 1px solid #555; background: #1c1c1c; color: #eee; font: 14px system-ui, sans-serif; }
 .table-topbar .lab-logo { color: #eee; text-decoration: none; font-weight: 600; }
 .table-topbar .dashboard-search { display: flex; gap: 8px; min-width: 0; }
@@ -15,5 +11,27 @@
 .table-topbar :is(input, button):focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
 @media (max-width: 700px) {
     .dashboard-topbar .temperature-controls[data-temperature-location="topbar"] { flex-basis: 100%; order: 5; padding: 0; }
-    .dashboard-topbar .temperature-controls label { flex-basis: auto; }
+}
+
+/* The sidebar's mobile overlay needs an opaque fill of its own. */
+body[data-element-number][data-physical-state] :is(.dashboard-topbar, .dashboard-sidebar, .sidebar-expanded .sidebar-inner) {
+    background: var(--selected-phase-color);
+    border-color: var(--selected-phase-accent);
+    color: #fff;
+}
+body[data-element-number][data-physical-state] :is(.nav-control, .dashboard-search input, .temperature-controls button) {
+    background: var(--phase-surface);
+    border-color: var(--selected-phase-accent);
+    color: #fff;
+}
+body[data-element-number][data-physical-state] :is(.sidebar-link, .lab-logo) { color: #fff; }
+body[data-element-number][data-physical-state] .dashboard-search input::placeholder { color: #c8d2df; }
+body[data-element-number][data-physical-state] :is(.sidebar-link, .nav-control, .temperature-controls button):is(:hover, :focus-visible) {
+    background: var(--phase-hover);
+    border-color: var(--selected-phase-accent);
+    color: #fff;
+}
+body[data-element-number][data-physical-state] :is(.sidebar-link, .nav-control, .lab-logo, .dashboard-search input, .temperature-controls :is(input, button)):focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
 }

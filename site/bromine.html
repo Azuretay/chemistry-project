@@ -665,9 +665,12 @@
     <link rel="stylesheet" href="temperature-navigation.css">
     <link rel="stylesheet" href="atomic-model.css">
     <script src="data/phase-data.js" defer></script>
+    <script src="data/phase-models.js" defer></script>
     <script src="temperature.js" defer></script>
     <link rel="stylesheet" href="animation-controls.css">
     <script src="animation-controls.js" defer></script>
+    <script src="element-illustrations.js" defer></script>
+    <link rel="stylesheet" href="element-illustrations.css">
 </head>
 <body data-element-number="35" data-element-theme="bromine">
     <a class="skip-dashboard" href="#bromine-dashboard">Skip to dashboard</a>
@@ -679,12 +682,27 @@
             <datalist id="dashboard-sections"><option value="Bromine overview"></option><option value="Atomic model"></option><option value="Key Properties"></option><option value="Isotopes"></option><option value="Physical Appearance"></option><option value="Quick Facts"></option><option value="Common Uses"></option><option value="Occurrence"></option></datalist>
             <button class="nav-control" type="submit" aria-label="Find dashboard section"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
         </form>
-<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Temperature control">
-    <label for="temperature-slider">Temperature (≈1 atm)</label>
-    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
-    <output data-temperature-output for="temperature-slider">25°C</output>
-    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
-    <span class="temperature-navigation-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Thermodynamic controls">
+    <div class="condition-control">
+        <label for="temperature-number" data-temperature-label>Temperature (°C)</label>
+        <input id="temperature-number" data-temperature-number type="number" min="-273.15" step="any" value="25" required aria-describedby="temperature-help">
+        <input id="temperature-slider" data-temperature-input type="range" min="-273.15" max="6000" step="any" value="25" aria-label="Temperature slider (degrees Celsius)" aria-describedby="temperature-help">
+    </div>
+    <div class="condition-control">
+        <label for="pressure-number">Pressure (atm)</label>
+        <input id="pressure-number" data-pressure-number type="number" step="any" value="1" required aria-describedby="pressure-help">
+    </div>
+    <label class="temperature-unit-control" for="temperature-unit">Temperature unit
+        <select id="temperature-unit" data-temperature-unit>
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+    </label>
+    <button type="button" data-temperature-reset aria-label="Reset to 25 degrees Celsius and 1 atmosphere">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help" data-temperature-help>Enter a temperature at or above −273.15 °C. The slider extends to include temperatures above 6000 °C.</span>
+    <span class="temperature-navigation-help" id="pressure-help">Enter a positive absolute pressure.</span>
+    <span class="temperature-navigation-help" data-condition-error role="status"></span>
 </section>
 
         <div class="editor-toolbar">
@@ -725,7 +743,7 @@
                     <li>Group 17</li>
                     <li>Period 4</li>
                     <li>p-block</li>
-                    <li class="temperature-state-indicator" data-phase-indicator aria-live="polite">State at selected temperature</li>
+                    <li class="temperature-state-indicator" data-phase-indicator aria-live="polite">Phase at selected conditions</li>
                 </ul>
             </div>
         </header>
@@ -788,7 +806,11 @@
                     <div class="appearance-item" data-learn-more="bromine-odor" data-learn-more-href="bromine-explanation.html?topic=bromine-odor" data-learn-more-title="Odor"><dt>Odor</dt><dd><span data-edit-id="physical-odor" data-edit-label="Odor">Sharp and irritating</span></dd></div>
                     <div class="appearance-item" data-learn-more="bromine-appearance" data-learn-more-href="bromine-explanation.html?topic=bromine-appearance" data-learn-more-title="Appearance"><dt>Appearance</dt><dd><span data-edit-id="physical-appearance" data-edit-label="Appearance">Volatile liquid that releases reddish-brown vapor.</span></dd></div>
                 </dl>
-                <figure class="gas-illustration">
+                <figure class="gas-illustration" data-pilot-appearance hidden>
+                    <canvas class="pilot-particles" width="320" height="112" aria-hidden="true"></canvas>
+                    <figcaption aria-live="polite"></figcaption>
+                </figure>
+                <figure class="gas-illustration" data-pilot-fallback>
                     <div class="phase-illustration br2-model" data-phase="liquid" role="img" aria-label="Schematic liquid bromine at 25°C and 1 atmosphere: 12 closely spaced Br2 molecules, each a pair of reddish-brown spheres, moving gently past one another.">
                         <div class="br2-liquid-field" aria-hidden="true">
                             <span class="br2-molecule" style="--x: 8%; --y: 32%; --angle: -18deg; --dx: 10px; --dy: 2px; --rate: 0.86; --delay: 0.00s;"><i class="br2-atom"></i><i class="br2-atom"></i></span>
@@ -829,12 +851,21 @@
                     </div>
                 </dl>
                 <figure class="space-illustration">
-                    <div class="occurrence-sources">
-                        <figure class="occurrence-source" tabindex="0" aria-label="Brines: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Brines</figcaption></figure>
-                        <figure class="occurrence-source" tabindex="0" aria-label="Seawater: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Seawater</figcaption></figure>
-                        <figure class="occurrence-source" tabindex="0" aria-label="Salt Lakes: illustration coming soon"><div class="source-placeholder" aria-hidden="true">Br⁻</div><figcaption>Salt Lakes</figcaption></figure>
+                    <div class="pilot-occurrence-scenes">
+                        <figure tabindex="0">
+                            <svg viewBox="0 0 120 56" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A subsurface rock cross-section with bromide dissolved in brine"><rect width="120" height="56" fill="#84665a"/><path d="M0 15Q25 10 55 19T120 15V26Q88 31 58 24T0 23Z" fill="#b29476"/><path d="M0 34Q30 22 60 32T120 29V48Q90 51 60 44T0 46Z" fill="#3e8292"/><path class="pilot-scene-motion" d="M11 39Q31 31 48 37T78 41" fill="none" stroke="#b6e5dc" stroke-width="2"/><text x="87" y="43" fill="#fff" font-size="11">Br⁻</text></svg>
+                            <figcaption>Brines</figcaption>
+                        </figure>
+                        <figure tabindex="0">
+                            <svg viewBox="0 0 120 56" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An ocean cross-section with dissolved bromide ions"><rect width="120" height="56" fill="#213c61"/><path class="pilot-scene-motion" d="M-12 21Q0 14 12 21T36 21T60 21T84 21T108 21T132 21V56H-12Z" fill="#378ca0"/><path d="M0 46Q35 50 72 45T120 43V56H0Z" fill="#485775"/><text x="51" y="40" fill="#fff" font-size="11">Br⁻</text></svg>
+                            <figcaption>Seawater</figcaption>
+                        </figure>
+                        <figure tabindex="0">
+                            <svg viewBox="0 0 120 56" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An evaporitic lake with a pale salt rim and dissolved bromide"><rect width="120" height="56" fill="#b9997f"/><path d="M0 22L24 8L45 21L68 13L92 22L120 11V33H0Z" fill="#8c6e70"/><ellipse cx="63" cy="38" rx="44" ry="13" fill="#eee4cd"/><ellipse cx="63" cy="38" rx="38" ry="9" fill="#5b9b9a"/><path class="pilot-scene-motion" d="M34 39Q50 43 64 40" fill="none" stroke="#d1f4ec"/><text x="71" y="42" fill="#fff" font-size="11">Br⁻</text></svg>
+                            <figcaption>Salt lakes</figcaption>
+                        </figure>
                     </div>
-                    <figcaption><span data-edit-id="occurrence-illustration-caption" data-edit-label="Natural source illustration caption">Natural source illustration slots; Bromine-specific images will be added during the visual design pass.</span></figcaption>
+                    <figcaption><span data-edit-id="occurrence-illustration-caption" data-edit-label="Natural source illustration caption">Bromide dissolved in underground brine, seawater, and salt lakes. These scenes are educational illustrations.</span></figcaption>
                 </figure>
             </section>
             <section class="isotopes-panel" aria-labelledby="isotopes-title">

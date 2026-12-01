@@ -1,17 +1,71 @@
+:root {
+    --solid: #305080;
+    --solid-accent: #7fb6ff;
+    --liquid: #236440;
+    --liquid-accent: #7bd7a0;
+    --gas: #943535;
+    --gas-accent: #ef9292;
+    --supercritical: #19595b;
+    --supercritical-accent: #76d9d9;
+    --unknown: #505050;
+    --unknown-accent: #a5a5a5;
+    --plasma: #623c91;
+    --plasma-accent: #d5b2ff;
+}
+
 /* Shared state controls and accents; element identity/artwork is never recolored. */
 .temperature-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 16px 0; padding: 12px 14px; border: 1px solid #666; border-radius: 10px; background: #1c1c1c; color: #eee; font: 14px/1.4 system-ui, sans-serif; }
+.condition-control { flex: 1 1 220px; min-width: 0; display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) minmax(90px, 1fr); gap: 4px 8px; }
 .temperature-controls label { font-weight: 500; }
-.temperature-controls input[type="range"] { flex: 1 1 220px; min-width: 100px; min-height: 32px; margin: 0; accent-color: var(--selected-phase-accent, #8cbbef); }
-.temperature-controls output { min-width: 76px; font-variant-numeric: tabular-nums; }
-.temperature-controls button { min-height: 36px; padding: 6px 12px; border: 1px solid #888; border-radius: 8px; background: #303030; color: #fff; font: inherit; cursor: pointer; }
+.temperature-controls input[type="number"] { box-sizing: border-box; width: 100%; min-width: 0; min-height: 44px; padding: 4px 8px; border: 1px solid #888; border-radius: 8px; background: #171717; color: #fff; font: 16px system-ui, sans-serif; }
+.temperature-controls input[aria-invalid="true"] { border-color: #ffaaaa; outline: 2px solid #ffaaaa; }
+.temperature-controls input[type="range"] { grid-column: 1 / -1; box-sizing: border-box; width: 100%; min-width: 0; min-height: 44px; margin: 0; accent-color: var(--selected-phase-accent, #8cbbef); }
+.temperature-controls [data-condition-error]:not(:empty) { flex-basis: 100%; position: static; width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; color: #fff; }
+.temperature-controls button { min-height: 44px; padding: 6px 12px; border: 1px solid #888; border-radius: 8px; background: #303030; color: #fff; font: inherit; cursor: pointer; }
 .temperature-controls button:hover { background: #404040; }
-.temperature-controls :is(input, button):focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.temperature-unit-control { display: grid; gap: 4px; }
+.temperature-unit-control select { min-height: 44px; padding: 4px 8px; border: 1px solid #888; border-radius: 8px; background: var(--phase-surface, #303030); color: #fff; color-scheme: dark; font: inherit; cursor: pointer; }
+.temperature-controls :is(input, button, select):focus-visible { outline: 2px solid #a9cfff; outline-offset: 3px; }
+.temperature-navigation-help { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .temperature-help { flex-basis: 100%; margin: 0; color: #ccc; font-size: 12px; }
-.temperature-state-indicator[data-state] { display: inline-block; width: fit-content; padding: 6px 10px; border: 1px solid var(--selected-phase-accent, #a5a5a5); border-radius: 999px; background: var(--selected-phase-color, #505050); color: white; font: 500 13px/1.4 system-ui, sans-serif; }
-.element-labels .temperature-state-indicator[data-state] { background: var(--selected-phase-color, #505050); color: white; border-color: var(--selected-phase-accent, #a5a5a5); }
+.temperature-state-indicator[data-state] { display: inline-block; width: fit-content; max-width: 100%; box-sizing: border-box; overflow-wrap: anywhere; padding: 6px 10px; border: 1px solid var(--calculated-phase-accent, #a5a5a5); border-radius: 10px; background: var(--calculated-phase-color, #505050); color: white; font: 500 13px/1.4 system-ui, sans-serif; }
+.phase-picker { min-width: 0; max-width: 100%; }
+.phase-picker > summary { cursor: pointer; list-style: none; }
+.phase-picker > summary::-webkit-details-marker { display: none; }
+.phase-picker > summary::after { content: ''; display: inline-block; width: .45em; height: .45em; margin: 0 .15em .15em .65em; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); }
+.phase-picker[open] > summary::after { transform: rotate(225deg); margin-bottom: -.05em; }
+.phase-picker > summary:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+body[data-element-number][data-physical-state] .element-labels > .phase-picker-item {
+    background: transparent;
+    border: 0;
+    padding: 0;
+}
+.phase-picker .phase-picker-list {
+    box-sizing: border-box;
+    width: fit-content;
+    max-width: 100%;
+    margin: .45rem 0 0;
+    padding: .45rem .75rem;
+    border: 1px solid #617083;
+    border-radius: 10px;
+    background: #172230;
+    color: #fff;
+    font: 500 13px/1.5 system-ui, sans-serif;
+    list-style: none;
+}
+body[data-element-number][data-physical-state] .phase-picker-list > li {
+    padding: .15rem 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+}
+
 body[data-element-number] .element-tile { border-color: var(--selected-phase-accent); }
 body[data-element-number] > main:not(.dashboard-main) { border-color: var(--selected-phase-accent); }
-@media (max-width: 600px) { .temperature-controls { gap: 8px; padding: 10px; } .temperature-controls label { flex-basis: 100%; } }
+@media (max-width: 600px) {
+    .temperature-controls { gap: 8px; padding: 10px; }
+    .condition-control { flex-basis: 140px; }
+}
 
 /* Reusable landing-page theme. Only interface paints follow bulk state;
    atmosphere layers, illustrations, atoms and isotope stability badges do not. */
@@ -71,13 +125,8 @@ body[data-element-number][data-physical-state] :is(.isotope-card, .quick-facts-l
 }
 
 body[data-element-number][data-physical-state] .element-labels .temperature-state-indicator {
-    background: var(--selected-phase-color);
-    border-color: var(--selected-phase-accent);
-}
-body[data-element-number][data-physical-state] :is(.sidebar-link, .nav-control):is(:hover, :focus-visible) {
-    color: var(--selected-phase-accent);
-    border-color: var(--selected-phase-accent);
-    box-shadow: 0 0 12px var(--phase-glow);
+    background: var(--calculated-phase-color);
+    border-color: var(--calculated-phase-accent);
 }
 
 /* Authored listing geometry, artwork and classified cards stay intact.

@@ -6,13 +6,6 @@
     <title>Periodic Table Explorer</title>
     <link rel="icon" type="image/svg+xml" href="assets/periodic-table-icon.svg">
     <style>
-        :root {
-            --solid: #305080;
-            --liquid: #236440;
-            --gas: #943535;
-            --unknown: #505050;
-        }
-
         body {
             background-color: #121212;
             color: white;
@@ -42,6 +35,7 @@
             background-color: var(--solid);
         }
         .liquid { background-color: var(--liquid); }
+        .swatch.supercritical, .element.supercritical { background-color: var(--supercritical); }
         .gas { background-color: var(--gas); }
         .unknown { background-color: var(--unknown); }
 
@@ -198,6 +192,7 @@
         .element.expanded:hover:not(:has(.hydrogen-isotopes:hover)) { background-color: var(--element-hover, #3b6194); }
         .element.gas { --element-hover: #a63e3e; }
         .element.liquid { --element-hover: #2c784e; }
+        .element.supercritical { --element-hover: #216e70; }
         .element.unknown { --element-hover: #606060; }
         .isotope-dropdown {
             position: absolute; z-index: 10;
@@ -239,23 +234,40 @@
             <input id="element-search" type="search" placeholder="Find an element…" autocomplete="off">
             <button class="nav-control" type="submit">Find</button>
         </form>
-<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Temperature control">
-    <label for="temperature-slider">Temperature (≈1 atm)</label>
-    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
-    <output data-temperature-output for="temperature-slider">25°C</output>
-    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
-    <span class="temperature-navigation-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+<section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Thermodynamic controls">
+    <div class="condition-control">
+        <label for="temperature-number" data-temperature-label>Temperature (°C)</label>
+        <input id="temperature-number" data-temperature-number type="number" min="-273.15" step="any" value="25" required aria-describedby="temperature-help">
+        <input id="temperature-slider" data-temperature-input type="range" min="-273.15" max="6000" step="any" value="25" aria-label="Temperature slider (degrees Celsius)" aria-describedby="temperature-help">
+    </div>
+    <div class="condition-control">
+        <label for="pressure-number">Pressure (atm)</label>
+        <input id="pressure-number" data-pressure-number type="number" step="any" value="1" required aria-describedby="pressure-help">
+    </div>
+    <label class="temperature-unit-control" for="temperature-unit">Temperature unit
+        <select id="temperature-unit" data-temperature-unit>
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+    </label>
+    <button type="button" data-temperature-reset aria-label="Reset to 25 degrees Celsius and 1 atmosphere">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help" data-temperature-help>Enter a temperature at or above −273.15 °C. The slider extends to include temperatures above 6000 °C.</span>
+    <span class="temperature-navigation-help" id="pressure-help">Enter a positive absolute pressure.</span>
+    <span class="temperature-navigation-help" data-condition-error role="status"></span>
 </section>
         <span class="temperature-navigation-help" data-table-search-status role="status"></span>
     </header>
     <main>
         <h1>Periodic Table of Elements</h1>
-        <p>All 118 elements, arranged by group and period. Physical states at <span data-temperature-display>25°C</span> and approximately 1 atmosphere.</p>
+        <p>All 118 elements, arranged by group and period. Physical states at <span data-temperature-display>25°C</span> and <span data-pressure-display>1 atm</span>. Select or focus a tile to see its predicted phase.</p>
+        <p id="table-phase-summary" role="status" hidden></p>
         <ul class="legend" aria-label="Physical state color key">
             <li><span class="swatch" aria-hidden="true"></span>Solid</li>
             <li><span class="swatch liquid" aria-hidden="true"></span>Liquid</li>
             <li><span class="swatch gas" aria-hidden="true"></span>Gas</li>
-            <li><span class="swatch unknown" aria-hidden="true"></span>Unknown or uncertain</li>
+            <li><span class="swatch unknown" aria-hidden="true"></span>Unavailable or phase boundary</li>
+            <li><span class="swatch supercritical" aria-hidden="true"></span>Supercritical fluid (above both critical temperature and pressure)</li>
         </ul>
         <p class="notes">Click an element to see isotopes; click it again to open its page. Use Enter or Space on a focused element, or Escape to close its dropdown.</p>
         <p id="scroll-help">Groups 1–18 run across the top; periods 1–7 run down the left. The complete table scales to fit your window.</p>
@@ -264,13 +276,14 @@
         </div>
         <noscript><p>Enable JavaScript to display the periodic table.</p></noscript>
         <div class="notes">
-            <p id="state-note">Colors reflect the selected temperature at approximately 1 atm. Carbon and arsenic use sublimation; helium has no solid phase in this pressure model. Astatine, francium, and elements 100–118 remain unknown; phosphorus and some actinides become uncertain where transition data are insufficient. Element artwork is independent of state colors.</p>
+            <p id="state-note">Phase coverage varies by element, temperature, and pressure. Phase labels identify experimental correlations, low-pressure estimates, and 1 atm reference data. <a href="data/phase-models.md">Phase model sources and limits</a>.</p>
             <p>The two detached rows contain elements 57–71 (lanthanides) and 89–103 (actinides); the dashed boxes show their positions in periods 6 and 7.</p>
             <p>Isotopes: <a href="https://www-nds.iaea.org/amdc/ame2020/NUBASE2020.pdf">NUBASE2020 evaluation</a>, covering data through October 30, 2020. Complete lists include estimated/unobserved entries identified on their isotope pages and exclude excited isomers; they do not include later discoveries. <a href="data/README.md">Dataset scope and provenance</a>.</p>
             <p>References: <a href="https://iupac.org/what-we-do/periodic-table-of-elements/">IUPAC element names and periodic table</a>, <a href="https://periodic-table.rsc.org/">Royal Society of Chemistry element properties</a>, and <a href="https://pdg.lbl.gov/2022/AtomicNuclearProperties/HTML/francium_Fr.html">Particle Data Group francium data</a>.</p>
         </div>
     </main>
     <script src="data/phase-data.js"></script>
+    <script src="data/phase-models.js"></script>
     <script src="temperature.js"></script>
     <script src="data/isotope-routes.js"></script>
     <script src="isotope-explorer.js"></script>
@@ -321,8 +334,9 @@
             [87, 88, null, ...Array.from({ length: 15 }, (_, i) => i + 104)]
         ];
         const initialTemperature = ChemistryTemperature.readTemperature();
+        const initialPressure = ChemistryTemperature.getPressure();
         function physicalState(number) {
-            return ChemistryTemperature.determinePhysicalState(number, initialTemperature);
+            return ChemistryTemperature.determinePhysicalState(number, initialTemperature, initialPressure);
         }
         const elements = elementData.map(([symbol, name], index) => ({
             number: index + 1, symbol, name, state: physicalState(index + 1)
@@ -340,8 +354,7 @@
             card.dataset.atomicNumber = element.number;
             if (element.number === 1) card.dataset.atmosphere = 'hydrogen';
             if (element.number === 3) card.dataset.atmosphere = 'lithium';
-            const stateLabel = element.state === 'unknown' ? 'unknown or uncertain' : element.state;
-            card.setAttribute('aria-label', `${element.number}, ${element.name}, ${element.symbol}, ${stateLabel} at ${initialTemperature}°C and approximately 1 atmosphere`);
+
             for (const [tag, className, text] of [
                 ['span', 'atomic-number', element.number],
                 ['strong', 'element-symbol', element.symbol],

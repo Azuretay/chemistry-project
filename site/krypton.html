@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="atomic-model.css">
     
     <script src="data/phase-data.js" defer></script>
+    <script src="data/phase-models.js" defer></script>
     <script src="temperature.js" defer></script>
     <script src="element-page.js" defer></script>
     <link rel="stylesheet" href="animation-controls.css">
@@ -29,12 +30,27 @@
             <datalist id="dashboard-sections"><option value="Krypton overview"></option><option value="Atomic model"></option><option value="Key Properties"></option><option value="Isotopes"></option><option value="Physical Appearance"></option><option value="Quick Facts"></option><option value="Common Uses"></option><option value="Occurrence"></option></datalist>
             <button class="nav-control" type="submit" aria-label="Find dashboard section"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
         </form>
-        <section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Temperature control">
-    <label for="temperature-slider">Temperature (≈1 atm)</label>
-    <input id="temperature-slider" data-temperature-input type="range" min="-273" max="6000" step="1" value="25" aria-describedby="temperature-help">
-    <output data-temperature-output for="temperature-slider">25°C</output>
-    <button type="button" data-temperature-reset aria-label="Reset temperature to 25 degrees Celsius" title="Reset to 25°C">Reset</button>
-    <span class="temperature-navigation-help" id="temperature-help">Approximate physical states at one atmosphere. Gray means unknown or uncertain. Reference properties and illustrations stay unchanged.</span>
+        <section class="temperature-controls" data-temperature-controls data-temperature-location="topbar" aria-label="Thermodynamic controls">
+    <div class="condition-control">
+        <label for="temperature-number" data-temperature-label>Temperature (°C)</label>
+        <input id="temperature-number" data-temperature-number type="number" min="-273.15" step="any" value="25" required aria-describedby="temperature-help">
+        <input id="temperature-slider" data-temperature-input type="range" min="-273.15" max="6000" step="any" value="25" aria-label="Temperature slider (degrees Celsius)" aria-describedby="temperature-help">
+    </div>
+    <div class="condition-control">
+        <label for="pressure-number">Pressure (atm)</label>
+        <input id="pressure-number" data-pressure-number type="number" step="any" value="1" required aria-describedby="pressure-help">
+    </div>
+    <label class="temperature-unit-control" for="temperature-unit">Temperature unit
+        <select id="temperature-unit" data-temperature-unit>
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+            <option value="K">Kelvin (K)</option>
+        </select>
+    </label>
+    <button type="button" data-temperature-reset aria-label="Reset to 25 degrees Celsius and 1 atmosphere">Reset</button>
+    <span class="temperature-navigation-help" id="temperature-help" data-temperature-help>Enter a temperature at or above −273.15 °C. The slider extends to include temperatures above 6000 °C.</span>
+    <span class="temperature-navigation-help" id="pressure-help">Enter a positive absolute pressure.</span>
+    <span class="temperature-navigation-help" data-condition-error role="status"></span>
 </section>
 
         <div class="editor-toolbar">
@@ -65,7 +81,7 @@
                 <span class="tile-number">36</span><span class="tile-symbol">Kr</span><span class="tile-name">Krypton</span><span class="tile-mass">83.80</span>
             </div>
             <div class="header-copy"><h1>Krypton</h1><p class="header-description"><span data-edit-id="header-description" data-edit-label="Header description">Element 36 · Noble gas</span></p>
-                <ul class="element-labels"><li>Noble gas</li><li>Group 18</li><li>p-block</li><li>Period 4</li><li class="temperature-state-indicator" data-phase-indicator aria-live="polite">State at selected temperature</li></ul>
+                <ul class="element-labels"><li>Noble gas</li><li>Group 18</li><li>p-block</li><li>Period 4</li><li class="temperature-state-indicator" data-phase-indicator aria-live="polite">Phase at selected conditions</li></ul>
             </div>
         </header>
         <div class="information-panels">

@@ -16,7 +16,8 @@ def build(only=None):
     elements = json.loads((ROOT/'data/elements.json').read_text())['elements']
     isotopes = json.loads((ROOT/'data/isotopes.js').read_text().split('=',1)[1].strip().rstrip(';'))['elements']
     template = Template((ROOT/'templates/element-isotopes.html').read_text())
-    temperature_control = (ROOT/'templates/temperature-control.html').read_text().strip().replace(' data-temperature-location="topbar"', '').replace('class="temperature-navigation-help"', 'class="temperature-help"')
+    control = (ROOT/'templates/temperature-control.html').read_text().strip()
+    temperature_control = control.replace(' data-temperature-location="topbar"', '')
     created = 0
     for key,e in elements.items():
         if only is not None and int(key)!=only: continue

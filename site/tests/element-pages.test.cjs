@@ -34,9 +34,11 @@ function loadPage(filename,storage) {
             if(selector==='[data-temperature-input]')return [input];
             if(selector==='[data-temperature-output], [data-temperature-display]')return [output];
             if(selector==='[data-temperature-reset]')return [reset];
+            if(selector==='[data-plasma-preview]')return [];
             if(selector==='[data-edit-id]')return edits;
             if(selector==='[data-sidebar-toggle]')return [toggle,toggle2];
             if(selector==='.sidebar-link[href^="#"]')return links;
+            if (/^\[data-(?:temperature-number|pressure-[a-z]+)\]$/.test(selector))return [];
             throw Error(selector);
         },
         querySelector:selector=>selector==='.temperature-controls'?motionHost:selector==='[data-sidebar-toggle]'?toggle:null,
@@ -49,7 +51,7 @@ function loadPage(filename,storage) {
     const window={matchMedia:()=>({matches:false}),listeners:{},addEventListener(type,fn){(callbacks[type] ||= []).push(fn);this.listeners[type]=event=>callbacks[type].forEach(callback=>callback(event));}};
     const context=vm.createContext({window,document,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},URL,URLSearchParams,CustomEvent:class{},console});
     const scripts=[...html.matchAll(/<script src="([^"]+)" defer><\/script>/g)].map(m=>m[1]);
-    assert.deepEqual(scripts,['learn-more.js','data/phase-data.js','temperature.js','element-page.js','animation-controls.js']);
+    assert.deepEqual(scripts,['learn-more.js','data/phase-data.js','data/phase-models.js','temperature.js','element-page.js','animation-controls.js']);
     // Learn More is exercised against the generated topics in learn-more.test.cjs.
     for(const script of scripts.filter(s=>s!=='learn-more.js'))vm.runInContext(fs.readFileSync(script,'utf8'),context);
     return {body,input,output,reset,indicator,toggle,toggle2,ids,edits,links,document,window,api:window.ChemistryTemperature};

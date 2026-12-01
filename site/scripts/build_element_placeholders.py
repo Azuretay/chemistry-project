@@ -28,7 +28,7 @@ def build():
     <main>
         <h1>{name} ({symbol})</h1>
         <p>Atomic number {number}</p>
-        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">State at selected temperature</p>
+        <p class="temperature-state-indicator" data-phase-indicator aria-live="polite">Phase at selected conditions</p>
         <p class="placeholder-label">Element page coming soon</p>
         <p>A dedicated information page for {name} has not been written yet. Its isotope list is available from the periodic table.</p>
         <p><a class="navigation-button" href="chem%20table.html">← Back to Periodic Table</a></p>

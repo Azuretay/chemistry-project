@@ -42,8 +42,8 @@ assert '.hydrogen-isotope-card:hover .atom-electron-track' in css
 assert '.hydrogen-isotope-card:focus-visible .atom-electron-track' in css
 assert 'quantum electron orbitals' in html and 'unbound nuclear resonances' in html
 assert 'href="hydrogen-isotopes.html"' in (ROOT / 'hydrogen.html').read_text()
-assert html.count('<script') == 4
-for script in ['learn-more.js', 'data/phase-data.js', 'temperature.js', 'animation-controls.js']:
+assert html.count('<script') == 5
+for script in ['learn-more.js', 'data/phase-data.js', 'data/phase-models.js', 'temperature.js', 'animation-controls.js']:
     assert f'<script src="{script}" defer></script>' in html
 assert html.count('data-temperature-input') == 1 and html.count('data-phase-indicator') == 1
 assert 'percentages are approximate' in html and 'vary between natural samples' in html
