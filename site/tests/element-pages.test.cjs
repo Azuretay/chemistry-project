@@ -77,8 +77,9 @@ for(const [file,temp,state] of [
     page.ids['dashboard-sidebar'].emit('keydown',{key:'Escape'});
     assert.equal(page.body.dataset.sidebarExpanded,'false');assert.equal(page.toggle.focused,true);
 }
-// Titanium pilot: synchronized controls, section search and per-element editor storage.
-const titaniumStorage=new Map();const titanium=loadPage('titanium.html',titaniumStorage);
+// Titanium pilot: synchronized controls, section search and disabled editing.
+const titaniumStorage=new Map([['element-22-page:editor:v1:header-description','Local draft']]);
+const titanium=loadPage('titanium.html',titaniumStorage);
 titanium.toggle2.emit('click');assert.equal(titanium.toggle.getAttribute('aria-expanded'),'true');
 titanium.ids['section-search'].value='Key Properties';
 const preventDefault=()=>{};
@@ -87,13 +88,11 @@ assert.equal(titanium.ids['properties-title'].focused,true);assert.equal(titaniu
 assert.match(titanium.ids['navigation-status'].textContent,/Showing Key Properties/);
 titanium.ids['section-search'].value='No such section';titanium.ids['dashboard-search'].emit('submit',{preventDefault});
 assert.match(titanium.ids['navigation-status'].textContent,/No matching section/);
-titanium.ids['edit-mode-toggle'].emit('click');assert.equal(titanium.body.classList.contains('edit-mode'),true);
-titanium.edits[0].editButton.emit('click');assert.equal(titanium.ids['text-editor'].open,true);
-titanium.ids['editor-value'].value='Local draft';titanium.ids['text-editor-form'].emit('submit',{preventDefault});
-assert.equal(titanium.edits[0].textContent,'Local draft');assert.equal(titanium.ids['text-editor'].open,false);
+assert.equal(titanium.ids['edit-mode-toggle'],undefined);
+assert.equal(titanium.body.classList.contains('edit-mode'),false);
+assert.equal(titanium.edits[0].editButton,undefined);
+assert.equal(titanium.edits[0].textContent,'Original');
 assert.equal(titaniumStorage.get('element-22-page:editor:v1:header-description'),'Local draft');
-const reloaded=loadPage('titanium.html',titaniumStorage);assert.equal(reloaded.edits[0].textContent,'Local draft');
-const otherElement=loadPage('iron.html',titaniumStorage);assert.equal(otherElement.edits[0].textContent,'Original');
 const shared=new Map();const iron=loadPage('iron.html',shared);
 iron.input.value='200';iron.input.emit('input');
 const mercury=loadPage('mercury.html',shared);
@@ -101,4 +100,4 @@ assert.equal(mercury.input.value,'200');assert.equal(mercury.body.dataset.physic
 mercury.input.value='6000';mercury.input.emit('input');
 iron.window.listeners.pageshow();assert.equal(iron.input.value,'6000');assert.equal(iron.body.dataset.physicalState,'gas');
 assert.equal(iron.body.props.backgroundImage,undefined,'temperature must not assign background artwork');
-console.log('PASS: actual shared-page script order, initial saved states, sliders/reset, cross-page/Back persistence, solids/liquids/gases/unknown exceptions, synchronized sidebar toggles, Escape focus, section search, editing/save/reload and isolated editor storage.');
+console.log('PASS: actual shared-page script order, initial saved states, sliders/reset, cross-page/Back persistence, solids/liquids/gases/unknown exceptions, synchronized sidebar toggles, Escape focus, section search, disabled editing.');

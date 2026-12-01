@@ -25,7 +25,7 @@ for key, element in records.items():
     assert html.count('class="property-card"') == hydrogen.count('class="property-card"') == 8
     assert html.count('class="appearance-item"') == hydrogen.count('class="appearance-item"') == 4
     assert html.count('data-sidebar-toggle') == 2
-    assert 'id="dashboard-search"' in html and 'id="edit-mode-toggle"' in html
+    assert 'id="dashboard-search"' in html and 'id="edit-mode-toggle"' not in html
     assert html.count('data-learn-more=') == 12 + len(json.loads((ROOT/'data/common-uses.json').read_text())['elements'][key]['cards']) + len(json.loads((ROOT/'data/occurrence.json').read_text())['elements'][key]['entries'])
     assert 'src="learn-more.js"' in html
     assert 'element-atmosphere' not in html and 'data-element-atmosphere' not in html

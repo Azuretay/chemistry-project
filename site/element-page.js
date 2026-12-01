@@ -1,7 +1,8 @@
-/* Reused Hydrogen editor, section search and sidebar behavior. Element-scoped storage. */
+/* Optional editor, section search and sidebar behavior. */
 (() => {
-    const storagePrefix = document.body.dataset.editorPrefix || `element-${document.body.dataset.elementNumber}-page:editor:v1:`;
     const toggle = document.getElementById('edit-mode-toggle');
+    if (!toggle) return;
+    const storagePrefix = document.body.dataset.editorPrefix || `element-${document.body.dataset.elementNumber}-page:editor:v1:`;
     const status = document.getElementById('edit-mode-status');
     const dialog = document.getElementById('text-editor');
     const input = document.getElementById('editor-value');
